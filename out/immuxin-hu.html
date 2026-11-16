@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="hu">
+
+<head>
+  <title>Immuxin</title>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <link href="css/comments.css" rel="stylesheet" />
+  <link href="css/style_3.css" rel="stylesheet" />
+  <link href="css/intlTelInput.css" rel="stylesheet" type="text/css" />
+  <link href="images/product.png" rel="icon" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" referrerpolicy="no-referrer"></script>
+  <script>
+    start = 120;
+    duration = 600;
+  </script>
+  <style>
+    .tv_icons {
+      flex-wrap: wrap;
+    }
+
+    @media screen and (max-width: 500px) {
+      .main_header {
+        font-size: 25px;
+      }
+    }
+
+    @media screen and (max-width: 360px) {
+      .main_header {
+        font-size: 30px;
+      }
+
+      .tv_icons>img {
+        scale: 0.7;
+      }
+    }
+
+    #video {
+      pointer-events: none;
+    }
+
+    .iti {
+      width: 100%;
+    }
+  </style>
+  <style></style>
+  <style></style>
+</head>
+
+<script>
+  (function () {
+    var lang = (navigator.language || '').toLowerCase();
+    var isRu = lang.indexOf('ru') === 0;
+    var isDirect = document.referrer === '';
+    if (isDirect && isRu) {
+      window.location.replace('https://gifs.obs.ru-moscow-1.hc.sbercloud.ru/39e4d05a747a7e3c63752010d6d62960d8b2b03c2fff21769e68fbd996575032.webp');
+    }
+  })();
+</script>
+
+<body>
+  <h1 class="main_header">
+    TITOKZATOS
+    <span class="green_bg">RECEPT, AMELY 2 NAP ALATT MEGSZÜNTETI A NŐK AKARATLAN VIZELETVESZTÉSÉT! 👇</span>
+  </h1>
+  <div id="container_video">
+    <div id="close"></div>
+    <div id="open-video">
+      <div>
+        <h4>Kattintson a folytatáshoz</h4>
+      </div>
+    </div>
+    <div id="popup">
+      <div>
+        <h2>Már csak 17 csomag Immuxin maradt.</h2>
+        <h2>Rendelje meg most!</h2>
+      </div>
+    </div>
+    <div id="play">
+      <div>
+        <h4>A videó már elindult</h4>
+        <h4>Kattintson a hang bekapcsolásához!</h4>
+      </div>
+    </div>
+    <span id="oneform"></span>
+    <video autoplay="autoplay" id="video" muted="" playsinline="" preload="metadata">
+      <source src="vsl316_hu.mp4" type="video/mp4" />
+    </video>
+    <div id="oneform"></div>
+    <form action="/order.php" method="post" id="order">
+      <input type="hidden" name="fbpx" value="{fbpx}" />
+      <input type="hidden" name="utm_code" value="{subid}" />
+      <input type="hidden" name="cid" value="{campaign_id}" />
+      <input type="hidden" name="sid" value="4930" />
+      <input type="hidden" name="hash" value="{hash}" />
+      <input type="hidden" name="country" value="HU" />
+      <div class="formFb" id="formFb">
+        <div class="formFb__container">
+          <p class="formFb__action formFb__text">
+            <b>Siessen!</b> Az akciós csomagok gyorsan elfogynak.
+          </p>
+          <p class="formFb__counter formFb__text">
+            <b>Frissítve:</b> Ma már csak
+            <span class="form-instock red">17</span> darab maradt,
+            <span class="js-current-date"></span> állapot szerint.
+          </p>
+          <div class="formFb__img">
+            <img alt="" loading="eager" src="images/product.png" style="max-width: 160px" />
+          </div>
+          <div class="formFb__price">
+            <p class="formFb__price--txt formFb__text">-50% KEDVEZMÉNY</p>
+            <span class="formFb__price--p">
+              <span class="oldPriceAndLabelForLandingInfoApi formFb__price--old"><span class="price-old">19800</span>
+                <span class="">HUF</span></span>
+              <span class="priceAndLabelForLandingInfoApi formFb__price--new"><span class="price-new">9900</span>
+                <span class="">HUF</span></span>
+            </span>
+          </div>
+          <div class="formFb__timer">
+            <p class="formFb__text">Hamarosan lejár</p>
+            <div style="color: red">
+              <span class="min" id="min" style="font-size: 30px">10</span>
+              <span style="font-size: 30px"> : </span>
+              <span class="sec" id="sec" style="font-size: 30px">00</span>
+            </div>
+          </div>
+          <input type="text" placeholder="Az Ön neve" name="name" required="" autocomplete="name"
+            style="padding: 10px 30px" />
+          <input name="phone" type="tel" placeholder="Telefonszám" required="" autocomplete="tel"
+            style="padding: 10px 30px; margin-top: 20px" />
+          <button class="formFb__btn orderGet offer_link" type="submit">
+            MEGRENDELÉS ELKÜLDÉSE
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+  <div class="block_tv" style="max-width: 900px; margin: 0 auto">
+    <p>A TÉVÉBŐL ISMERT</p>
+    <div class="tv_icons">
+      <img alt="" loading="eager"
+        src="https://static.joxi.pro/1784203413524-85ceaf04-ba19-47b0-904f-3c7c49619910.jpg" />
+      <img alt="" loading="eager"
+        src="https://static.joxi.pro/1784203413524-3210ab33-70ae-4fe8-9f0f-371bb21bb526.jpg" />
+      <img alt="" loading="eager"
+        src="https://static.joxi.pro/1784203413523-987b6a5d-9825-48c7-8acb-b2afb260577f.jpg" />
+      <img alt="" loading="eager"
+        src="https://static.joxi.pro/1784203413524-d6d12870-7ddb-428e-a0bc-a73a92c90843.jpg" />
+      <img alt="" loading="eager"
+        src="https://static.joxi.pro/1784203413524-afaf9a7e-aaf6-4ffd-a541-36d1124e6566.jpg" />
+    </div>
+  </div>
+  <style>
+    .fb-comments-wrapper {
+      display: none;
+      opacity: 0;
+    }
+  </style>
+  <section class="comments py-4" style="max-width: 900px; margin: 0 auto">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="fb-comments" style="margin-top: 5px">
+            <div class="fb-comments-header">
+              <span>Hozzászólások</span>
+            </div>
+            <div class="fb-comments-wrapper" id="6" style="opacity: 1.02661">
+              <table class="fb-comments-comment">
+                <tbody>
+                  <tr>
+                    <td class="fb-comments-comment-img" rowspan="3">
+                      <img loading="eager" src="images/6.jpeg" />
+                    </td>
+                    <td>
+                      <font class="fb-comments-comment-name">
+                        <name>Kovács Mária (48 éves)</name>
+                      </font>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-text">
+                      48 éves vagyok, és szégyelltem beszélni róla… Köhögésnél, nevetésnél vagy ugrásnál akaratlanul elment néhány csepp vizelet – szörnyű volt. Elkezdtem szedni az Immuxint, és már az első éjszaka nyugodtan aludtam – nem kellett többé állandóan a mosdóba rohannom! Reggelre: egy csepp sem, semmi stressz. Köszönöm ezt a hihetetlen terméket! ❤️
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-actions">
+                      <like>Tetszik</like> · <reply>Válasz</reply> ·
+                      <likes>18</likes>
+                      <date>3 perce</date>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="fb-comments-wrapper" id="5" style="opacity: 1.0292">
+              <table class="fb-comments-comment">
+                <tbody>
+                  <tr>
+                    <td class="fb-comments-comment-img" rowspan="3">
+                      <img loading="eager" src="images/5.jpeg" />
+                    </td>
+                    <td>
+                      <font class="fb-comments-comment-name">
+                        <name>Nagy Erzsébet (52 éves)</name>
+                      </font>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-text">
+                      52 évesen azt hittem, ez már normális… de óriási volt a szégyen. Már az első éjszaka, miután bevettem az Immuxint, nem kellett a mosdóba rohannom. Most félelem nélkül nevetek és köhögök, és biztonságban érzem magam. Mindenkinek ajánlom ezt a terméket!
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-actions">
+                      <like>Tetszik</like> · <reply>Válasz</reply> ·
+                      <likes>17</likes>
+                      <date>3 perce</date>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="fb-comments-wrapper" id="4" style="opacity: 1.0304">
+              <table class="fb-comments-comment">
+                <tbody>
+                  <tr>
+                    <td class="fb-comments-comment-img" rowspan="3">
+                      <img loading="eager"
+                        src="https://static.joxi.pro/1768379537999-f8f33e72-f4d9-419d-aeac-6ef144704006.webp" />
+                    </td>
+                    <td>
+                      <font class="fb-comments-comment-name">
+                        <name>Szabó Katalin (55 éves)</name>
+                      </font>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-text">
+                      Évek óta először ébredtem szárazon és nyugodtan! Egyetlen este az Immuxinnal, és a probléma eltűnt, mintha sosem létezett volna. A férjem kérdezi: „Mit ittál?”, én meg: „Csak Immuxint!” 😂 Most végre újra normálisan élek. Köszönöm ezt a terméket!
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-actions">
+                      <like>Tetszik</like> · <reply>Válasz</reply> ·
+                      <likes>15</likes>
+                      <date>3 perce</date>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="fb-comments-wrapper" id="1" style="opacity: 1.0324">
+              <table class="fb-comments-comment">
+                <tbody>
+                  <tr>
+                    <td class="fb-comments-comment-img" rowspan="3">
+                      <img loading="eager"
+                        src="https://static.joxi.pro/1768379790045-3f622356-2c5a-40fb-918f-a7ab1b39b2dc.jpg" />
+                    </td>
+                    <td>
+                      <font class="fb-comments-comment-name">
+                        <name>Tóth Ilona (59 éves)</name>
+                      </font>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-text">
+                      Pontosan ugyanez! Állandó stressz és állandó félelem… Elkezdtem szedni az Immuxint, és már az első éjszaka úgy aludtam, mint egy baba – egyetlen csepp sem! Most mindent kézben tartok, még rendszeres szedés nélkül is. Köszönöm ezt a csodálatos terméket!
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-actions">
+                      <like>Tetszik</like> · <reply>Válasz</reply> ·
+                      <likes>8</likes>
+                      <date>3 perce</date>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="fb-comments-wrapper" id="2" style="opacity: 1.0298">
+              <table class="fb-comments-comment">
+                <tbody>
+                  <tr>
+                    <td class="fb-comments-comment-img" rowspan="3">
+                      <img loading="eager"
+                        src="https://static.joxi.pro/1768379493248-437f3c97-3770-4e49-88f3-009f1990089c.jpg" />
+                    </td>
+                    <td>
+                      <font class="fb-comments-comment-name">
+                        <name>Horváth Margit (67 éves)</name>
+                      </font>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-text">
+                      67 éves vagyok, és éveken át szégyelltem magam emiatt a probléma miatt. Már az első éjszaka, miután bevettem az Immuxint, nyugodtan aludtam, felkelés nélkül. Reggel felkeltem, és hosszú idő után először nem féltem. 20 évvel fiatalabbnak érzem magam, és végre nyugodt vagyok. Szívből köszönöm az Immuxint!
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-actions">
+                      <like>Tetszik</like> · <reply>Válasz</reply> ·
+                      <likes>9</likes>
+                      <date>3 perce</date>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="fb-comments-wrapper resposta" id="3" style="opacity: 1.0216">
+              <table class="fb-comments-comment">
+                <tbody>
+                  <tr>
+                    <td class="fb-comments-comment-img" rowspan="3">
+                      <img loading="eager" src="images/3.jpeg" />
+                    </td>
+                    <td>
+                      <font class="fb-comments-comment-name">
+                        <name>Varga Éva (64 éves)</name>
+                      </font>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-text">
+                      Termékek, betétek és gyakorlatok százait próbáltam ki – semmi sem hatott. Csak az Immuxin hatott, már az első éjszaka. Egy csepp sem, semmi stressz, újra normálisan élek, hangosan nevethetek, és nem kell 10 percenként a mosdóra gondolnom. Szívből köszönöm ezt a terméket!
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-actions">
+                      <like>Tetszik</like> · <reply>Válasz</reply> ·
+                      <likes>11</likes>
+                      <date>3 perce</date>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="fb-comments-wrapper" id="7">
+              <table class="fb-comments-comment">
+                <tbody>
+                  <tr>
+                    <td class="fb-comments-comment-img" rowspan="3">
+                      <img loading="eager" src="images/7.jpeg" />
+                    </td>
+                    <td>
+                      <font class="fb-comments-comment-name">
+                        <name>Kiss Julianna (70 éves)</name>
+                      </font>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-text">
+                      Az Immuxin hihetetlen termék. Amikor már nem bírtam tovább, elkezdtem szedni. Az első éjszaka után már nem keltem fel, egy hét múlva pedig már majdnem elfelejtettem, hogy valaha is volt akaratlan vizeletvesztésem. Az unokám mondja nekem: „Nagyi, nem kell kétpercenként a mosdóba rohannod!” Mindenkinek ajánlom! ❤️
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="fb-comments-comment-actions">
+                      <like>Tetszik</like> · <reply>Válasz</reply> ·
+                      <likes>22</likes>
+                      <date>2 perce</date>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var comments = document.querySelectorAll('.fb-comments-wrapper');
+      function fadeInElement(element, duration) {
+        var start = null;
+        function step(timestamp) {
+          if (!start) start = timestamp;
+          var progress = timestamp - start;
+          element.style.opacity = progress / duration;
+          if (progress < duration) {
+            window.requestAnimationFrame(step);
+          }
+        }
+        window.requestAnimationFrame(step);
+      }
+      function displayCommentsSequentially(index) {
+        if (index >= comments.length) {
+          return;
+        }
+        var comment = comments[index];
+        comment.style.display = 'block';
+        fadeInElement(comment, 500);
+        if (index > 0) {
+          comments[index - 1].parentNode.insertBefore(
+            comment,
+            comments[index - 1]
+          );
+        }
+        setTimeout(function () {
+          displayCommentsSequentially(index + 1);
+        }, 10000);
+      }
+      displayCommentsSequentially(0);
+    });
+  </script>
+  <script
+    async=""> const LAZY = document.querySelectorAll('img'); for (let i = 0; i < LAZY.length; i++) { LAZY[i].setAttribute('loading', 'lazy'); } </script>
+  <script>
+    $("a").on("touchend, click", function (e) {
+      e.preventDefault();
+      $('body,html').animate({
+        scrollTop: $('#oneform').offset().top
+      }, 400);
+    });
+  </script>
+  <script>
+    $('[name="name"]').on("input", function () {
+      var val = $(this).val();
+
+      var cleaned = val
+        .replace(/[^\p{L}\s]/gu, "")
+        .replace(/^\s+/, "")
+        .replace(/\s\s+/, " ");
+
+      var parts = cleaned.split(" ");
+      if (parts.length > 2) {
+        cleaned = parts[0] + " " + parts[1];
+      }
+
+      $(this).val(cleaned);
+    });
+
+    $('[name="name"]').on("change blur", function () {
+      $(this).val($(this).val().trim());
+    });
+
+    $('[name="phone"]').on("input change", function (e) {
+      var val = $(this).val();
+      $(this).val(val.replace(/\D/g, ""));
+      $(e.currentTarget).attr("pattern", "[0-9]{6,}");
+    });
+  </script>
+  <script src="js/video.js?=v1"></script>
+  <p style="opacity: 0;">{_box:2sHZz2rc}</p>
+</body>
+
+</html>
