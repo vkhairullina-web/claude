@@ -1,6 +1,6 @@
   <style id="geo-theme">
     :root{
-      --bg:#faf5ef; --paper:#fffaf5; --ink:#352c2a; --ink-soft:#5c4f4a;
+      --bg:#faf5ef; --paper:#f7ece1; --ink:#352c2a; --ink-soft:#5c4f4a;
       --rose:#c08a86; --rose-deep:#9c5f5c; --rose-pale:#f3dfdb; --line:#e6d3c9;
     }
     html{ -webkit-text-size-adjust:100%; }
@@ -97,4 +97,31 @@
     .obertk512 li{ margin-bottom:16px!important; }
     ul,ol{ padding-left:24px!important; }
     li{ margin-bottom:10px!important; }
+    .pachinoform_price_old,.price_old{ text-decoration:line-through!important; }
+    .pachinoform_title_text,.pachinoform_value,.blc-pck,.nowrap{ white-space:nowrap!important; }
+    .pachinoform_title_text{ white-space:normal!important; }
+    .masthead-rubric{ white-space:nowrap!important; }
+    .trust-strip{ display:grid!important; grid-template-columns:1fr 1fr!important; gap:10px 14px!important; }
+    .trust-item{ text-align:left!important; }
+    figure img,.doc-block img,.bg-image img{ min-height:90px!important; background:var(--rose-pale)!important;
+      font-style:italic!important; color:var(--ink-soft)!important; font-size:16px!important; }
+    .tdate,.head-main-date{ margin:12px 0 16px!important; color:var(--ink-soft)!important; font-size:17px!important; }
+    .custom-form__ava-block,.custom-form__photo-block{ display:flex!important; flex-direction:column-reverse!important;
+      align-items:flex-start!important; gap:6px!important; margin:10px 0!important; }
+    .custom-form__ava-label,.custom-form__photo-label{ color:var(--rose-deep)!important; font-size:17px!important; }
+    .custom-form__ava-input,.custom-form__photo-input{ font-size:15px!important; }
+    .custom-form__top-field,.custom-form__bottom-field{ display:block!important; }
+    .comments__header-title{ color:var(--rose-deep)!important; }
+    @media (max-width:600px){ .trust-strip{ grid-template-columns:1fr!important; } }
+    /* голубое -> розовое: эмблема и разделитель */
+    .masthead-emblem svg circle{ stroke:var(--rose)!important; }
+    .masthead-emblem svg circle[fill="#fff"]{ fill:#fdf6ef!important; }
+    .masthead-emblem svg path{ stroke:var(--rose-deep)!important; }
+    .masthead-emblem svg text{ fill:var(--rose-deep)!important; }
+    .masthead-divider-line svg path{ stroke:var(--rose)!important; }
+    /* белое -> бежевое */
+    input,textarea,select{ background:#fdf7f1!important; }
+    table,.table{ background:transparent!important; }
+    .comments__item{ background:transparent!important; }
+    .custom-form,.form-container{ background:var(--paper)!important; }
   </style>
