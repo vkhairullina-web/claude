@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="tr"   data-scrapbook-create="20260806193832030">
+
+<head>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" referrerpolicy="no-referrer"></script>
+  <style>
+    body {
+      transition: opacity ease-in 0.2s;
+    }
+
+    body[unresolved] {
+      opacity: 0;
+      display: block;
+      overflow: hidden;
+      position: relative;
+    }
+  </style>
+ 
+  <meta charset="UTF-8">
+
+  <title>„Anneannem derdi ki: beden konuşmayı bilmez, ama onu dinlersen iltihabın nerede başladığını sana gösterir.” — 175 yıllık Çin hanedanının yedinci hekimi, kadınlarda zayıf mesane için formülü Türkiye’ye getirdi</title>
+
+  <meta content="IE=edge" http-equiv="X-UA-Compatible">
+  <meta content="no-cache" http-equiv="Cache-Control">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="telephone=no" name="format-detection">
+  <meta content="no-referrer" name="referrer">
+  <meta content="noindex, nofollow" name="robots">
+
+  <link rel="icon" href="images/product.png?=v1">
+  <link rel="stylesheet" href="css/0f48de1ccc38_58d8bbf1.css">
+  <link rel="stylesheet" href="css/27383201384e_bc2110dc.css">
+  <link rel="stylesheet" href="css/457a226dba67_c1df1ff6.css">
+  <link rel="stylesheet" href="css/710e8f4e4d09_c70f68a4.css">
+  <link rel="stylesheet" href="css/9239fd85eb2b_866a2cbe.css">
+
+  <script src="js/jquery.min.js" referrerpolicy="no-referrer"></script>
+  <script src="js/dtime.js"></script>
+  <style id="rose-accent">
+    :root{
+      --color-primary:#c4737f;
+      --color-primary-dark:#a3545f;
+      --color-primary-light:#fbeef1;
+      --color-accent:#e0a0ac;
+      --color-accent-light:#fbe8ec;
+      --color-on-dark:#fdf2f4;
+      --color-bg-alt:#fbeef1;
+      --color-bg-soft:#fdf6f8;
+      --color-border:#f0d8de;
+      --color-border-soft:#f7e7eb;
+    }
+    main a{ color:#c0616f; }
+    a:hover{ color:#a3545f; }
+    .comments__item-replay:hover{ color:#c0616f !important; }
+    .comments-fb .comments__item.reply{ background:#fbeef1; }
+    .masthead-emblem svg circle[stroke="#1e4d8b"],
+    .masthead-emblem svg path[stroke="#1e4d8b"]{ stroke:#c4737f; }
+    .masthead-emblem svg circle[stroke="#2b7ec7"],
+    .masthead-emblem svg path[stroke="#2b7ec7"],
+    .masthead-divider-line svg path[stroke="#2b7ec7"]{ stroke:#e0a0ac; }
+    .masthead-emblem svg text[fill="#0d2f5a"]{ fill:#a3545f; }
+    .masthead-emblem svg text[fill="#435168"]{ fill:#9c7a80; }
+    /* в css ленда два правила main img подряд: 100% и 700px — побеждает 700px,
+       из-за чего на телефоне картинки вылезают за экран */
+    main img{ max-width:100%!important; height:auto!important; }
+  </style>
+  <style id="readable">
+    /* читабельность: крупнее, темнее, без курсива в длинных кусках */
+    html{ -webkit-text-size-adjust:100%; }
+    body{ color:#141414!important; }
+    main p, main li, .main-subtitle, .bg-image-caption,
+    .pachino-ramka312 .obertka-1, .pachino-ramka2, .pachino-ramka,
+    .comments__item-content, .doc-block p{
+      font-size:21px!important; line-height:1.62!important; color:#141414!important;
+      font-style:normal!important; }
+    main ul li{ margin-bottom:12px!important; }
+    .main-subtitle{ font-size:22px!important; }
+    .recept li b, .obertk512 li font{
+      font-size:22px!important; line-height:1.4!important; color:#8e2f3c!important;
+      font-style:normal!important; display:block!important; margin-bottom:6px!important; }
+    .recept li font, .obertk512 li span{
+      font-size:20px!important; line-height:1.6!important; color:#1c1c1c!important;
+      font-style:normal!important; display:block!important; }
+    .recept li, .obertk512 li{ margin-bottom:20px!important; }
+    figcaption{ font-size:19px!important; line-height:1.55!important; color:#1c1c1c!important;
+      font-style:normal!important; }
+    .quote-inline{ font-size:21px!important; line-height:1.6!important; color:#141414!important;
+      font-style:normal!important; }
+    .quote-name{ font-size:18px!important; color:#8e2f3c!important; font-style:normal!important; }
+    main h2{ font-size:27px!important; line-height:1.3!important; color:#8e2f3c!important; }
+    main h2 span{ font-size:19px!important; line-height:1.5!important; color:#2b2b2b!important;
+      font-style:normal!important; display:block!important; margin-top:8px!important; }
+    .title_h1, .head-one-part{ color:#8e2f3c!important; }
+    .head-two-part{ font-size:21px!important; line-height:1.45!important; color:#141414!important; }
+    .table .one{ font-size:19px!important; line-height:1.45!important; color:#141414!important; }
+    .table .two{ font-size:21px!important; font-weight:800!important; color:#1d6b33!important; }
+    .table td{ padding:14px 10px!important; }
+    .red-txt, .noclose-cta{ color:#b02a1d!important; }
+    .heritage-note{ font-size:21px!important; line-height:1.6!important; color:#141414!important; }
+    .comments__item-name{ font-size:20px!important; color:#8e2f3c!important; }
+    .comments__item .startdate, .comments__item .nowdate{ font-size:16px!important; color:#4a4a4a!important; }
+    .comments__header-title{ font-size:22px!important; }
+    .pachinoform_order, .pachinoform_value{ font-size:20px!important; line-height:1.55!important;
+      color:#141414!important; }
+    .pachinoform_title_text{ font-size:20px!important; }
+    .price_old{ font-size:22px!important; color:#5a5a5a!important; }
+    .price_main{ font-size:30px!important; }
+    .name-input label, .phone-input label{ font-size:19px!important; color:#141414!important; }
+    .pachinoform input{ font-size:20px!important; padding:15px!important; color:#141414!important; }
+    .button-submit{ font-size:22px!important; padding:18px 16px!important; }
+    .pachinoform_footer{ font-size:18px!important; color:#1c1c1c!important; }
+    .trust-item{ font-size:18px!important; color:#1c1c1c!important; }
+    .clinical-footer{ font-size:17px!important; line-height:1.55!important; color:#2b2b2b!important; }
+    .clinical-topbar{ font-size:15px!important; }
+    .tdate, .head-main-date{ font-size:18px!important; color:#2b2b2b!important; }
+    @media (max-width:600px){
+      main p, main li, .main-subtitle, .bg-image-caption, .pachino-ramka312 .obertka-1,
+      .pachino-ramka2, .pachino-ramka, .comments__item-content, .doc-block p,
+      .quote-inline, .heritage-note{ font-size:20px!important; }
+      .recept li b, .obertk512 li font{ font-size:21px!important; }
+      .recept li font, .obertk512 li span{ font-size:19px!important; }
+      main h2{ font-size:24px!important; }
+      .head-two-part{ font-size:20px!important; }
+      .table .one{ font-size:18px!important; }
+      .table .two{ font-size:20px!important; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="clinical-topbar">
+    <div class="clinical-topbar-inner">
+      <span class="clinical-topbar-item">ISSN 2734-8291</span>
+      <span class="clinical-topbar-item">Sayı 48 · Yıl III</span>
+      <span class="clinical-topbar-item">
+        <script>dtime_nums(-3, true)</script>
+      </span>
+      <span class="clinical-topbar-item">Avrupa baskısı</span>
+    </div>
+  </div>
+
+  <div class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-emblem" aria-hidden="true">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="30" fill="#fff" stroke="#1e4d8b" stroke-width="1.5"></circle>
+          <circle cx="32" cy="32" r="25.5" fill="none" stroke="#2b7ec7" stroke-width="0.7" stroke-dasharray="1.2,2">
+          </circle>
+          <path d="M32 11 L32 22 M26.5 16.5 L37.5 16.5" stroke="#1e4d8b" stroke-width="3" stroke-linecap="square">
+          </path>
+          <text x="32" y="41" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="15"
+            font-weight="700" fill="#0d2f5a">EO</text>
+          <path d="M14 47 L23 47 L26 42 L30 52 L34 45 L38 47 L50 47" fill="none" stroke="#2b7ec7" stroke-width="1.2"
+            stroke-linecap="round" stroke-linejoin="round"></path>
+          <text x="32" y="59" text-anchor="middle" font-family="Inter, sans-serif" font-size="4.5" fill="#435168"
+            letter-spacing="1.2">AVRUPA · MMXXIII</text>
+        </svg>
+      </div>
+      <div class="masthead-brand">
+        <div class="masthead-title">Avrupa Tıp Kroniği</div>
+        <div class="masthead-subtitle">Sağlık ve bilim yayını · İstanbul ve Londra’da yayına hazırlanır</div>
+      </div>
+      <div class="masthead-rubric">
+        Özel<br>haber
+        <span class="masthead-rubric-sub">Doğu tıbbı</span>
+      </div>
+    </div>
+    <div class="masthead-divider">
+      <div class="masthead-divider-line">
+        <svg viewBox="0 0 140 22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M0 11 L44 11 L50 11 L54 8 L58 3 L62 19 L66 8 L70 11 L96 11 L100 9 L102 13 L104 11 L140 11"
+            fill="none" stroke="#2b7ec7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="text-container"></div>
+  <div class="h1-bg split">
+    <h1 class="title_h1">
+      <span class="head-one-part">„ANNEANNEM DERDİ Kİ: BEDEN KONUŞMAYI BİLMEZ, AMA ONU DİNLERSEN İLTİHABIN NEREDE BAŞLADIĞINI SANA GÖSTERİR.”</span>
+      <span class="head-two-part">30 YAŞINDAKİ, 175 YILLIK ÇİN HANEDANININ YEDİNCİ HEKİMİ, KUŞAKTAN KUŞAĞA AKTARILAN FORMÜLÜ TÜRKİYE’YE GETİRDİ — YUNNAN’IN DAĞ KÖYLERİNDE 80 YAŞINDAKİ KADINLARIN BUGÜN HÂLÂ PED KULLANMADAN PAZARA GİTMESİNİ VE İDRAR KAÇIRMADAN SABAHA KADAR UYUMASINI SAĞLAYAN FORMÜLÜ.</span>
+    </h1>
+
+    <div class="bg-image">
+      <img alt="Dr. Li Wei — Çinli hekim hanedanının yedinci mirasçısı, ailenin Yunnan’daki dağ eczanesinde"
+        src="images/1784731230320-3dfd3ffb-2686-4d26-b0c0-dd1613a3a50b.jpg" loading="lazy">
+    </div>
+    <div class="bg-image-caption">
+      Dr. Li Wei, 30 yaşında, ailenin Yunnan’daki dağ eczanesinde — atalarının yedi kuşak boyunca, 175 yıl, bugün Türkiye’ye getirdiği formülü hazırladıkları yerde.
+    </div>
+    <div class="tdate head-main-date">
+      <span class="head-main-date-title">Yayınlanma: </span>
+      <span class="startdate">
+        <script>dtime_nums(-3, true)</script>, 09:36
+      </span>
+    </div>
+
+    <div class="main-subtitle">
+      Yunnan dağlarındaki hekim ailesinin yedinci mirasçısı Dr. Li Wei, henüz 30 yaşındayken atalarının reçetesini Avrupa’ya nasıl getirdi — ve Türkiye’deki kadınlar için standardize etmek üzere İstanbul Enstitüsü ile nasıl çalışıyor? Yedi kuşağın, dağlarda anneanneye verilmiş bir sözün — ve yıllarca pedle ve giderek güçlenen antibiyotiklerle bastırılan utancın hikâyesi; üstelik kimse mesanenin kendi mukozasına ne olduğunu sormuyor.
+    </div>
+  </div>
+
+  <main>
+
+    <img alt="Dr. Li Wei İstanbul’daki bir klinikte hastasını muayene ediyor"
+      src="https://static.joxi.pro/1795087854473-097dcaa5-a0f8-481c-955a-0bad5cf75726.jpg" style="margin-bottom:14px;margin-top:0"
+      loading="lazy">
+
+    <p>
+      Bir mart sabahı Dr. Li Wei ile İstanbul’un merkezinde, küçük bir özel klinikte buluştum. İlk izlenim şaşırtıcı: beyaz önlüklü, akıcı Türkçe konuşan 30 yaşında bir Çinli. Masasında idrar test çubukları, bir pelvik taban maketi ve beklemediğim bir şey daha: siyah deri ciltli, Çince harfler ve bitki çizimleriyle dolu, Yunnan dağlarından getirilmiş eski bir kitap.
+    </p>
+    <p>
+      „Bu ailemin kitabı” — dedi. „1848’de atam Li Fenglin başlamış. Her sayfa, bir ebeveynin çocuğuna aktardığı bir reçete. Sayfaların çoğu tek bir şeyden söz ediyor — kırk yaşından sonra kadın bedeninden: mesaneden, büzücü kastan ve bütün bunları koruyan o ince mukozadan. <b>Ailede bunu bilen yedinci kişiyim.</b> Ve belki de sonuncusu.”
+    </p>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="images/1784731978675-708f87ea-fb13-4e4e-a5fd-a51e341920ca.jpg"
+        alt="Li Fenglin, hekim hanedanının kurucusu, 1892 civarı" loading="lazy">
+      <figcaption>
+        <b>Li ailesinin arşivinden bir fotoğraf, 1892 civarı:</b> Li Fenglin — Yunnan’daki dağ hekimi hanedanının kurucusu. „Bu fotoğrafı uçağa yanımda aldım. Laboratuvarda tereddüt ettiğimde ona bakardım. Benim yüzümden utanmamalı.”
+      </figcaption>
+    </figure>
+
+    <div class="quote-inline">
+      „Beş yaşındayken anneannem beni köyün altındaki pınara götürdü. Suyu eliyle avuçladı ve dedi ki: «Beden konuşmayı bilmez. Ama onu dinlersen iltihabın nerede başladığını sana gösterir. Tıpta en önemli söz bilim değildir. Sessizliktir.» O zaman anlamamıştım. Burada, Türkiye’de anladım — yirmi yıldır yüksek sesle gülmeye cesaret edemeyen kadınlarda.”
+      <span class="quote-name">— Dr. Li Wei, Avrupa Tıp Kroniği’ne verdiği röportajdan</span>
+    </div>
+
+    <h2>
+      „Türkiye’ye neden geldim? Çünkü burada kadınlar yıllarca torunlarının mezuniyetine gitmiyor, tuvaletin nerede olduğunu bilmedikleri için — ve utançlarıyla yalnız kalıyorlar. Benim köyümde bu bir ayıp olurdu. Ama kadının ayıbı değil.”
+      <span>Dr. Li Wei ile özel söyleşi — 175 yıllık mirasını evinden 8000 kilometre uzağa taşıma kararı üzerine</span>
+    </h2>
+
+    <div class="doc-block">
+      <img alt="Dr. Li Wei" src="images/1784732215742-496629eb-1374-46a6-bb1d-1cdfb2b76a51.jpg" loading="lazy">
+      <p>Dr. Li Wei: „2023 yılında İstanbul’dan bir profesör beni bir kongreye davet etti. Bir hafta fazladan kaldım. Muayenehaneleri, huzurevlerini, köyleri dolaştım. Her yerde aynı manzara: banyo rafında büyük paket hasta bezi, komodinin üstünde antibiyotik, vajinal krem, ağrı kesici — üç, beş kutu.
+      </p>
+      <p><b>BENİM KÖYÜMDE, LİJİANG CİVARINDA, 80 YAŞINDAKİ KADINLAR HER SABAH TAŞ YOLDAN PAZARA İNER VE YANLARINA YEDEK ÇAMAŞIR ALMAZ. BURADA, TÜRKİYE’DE, 55 YAŞINDAKİ KADINLAR GÜNÜNÜ TUVALETİN NEREDE OLDUĞUNA GÖRE PLANLIYOR. GÜÇSÜZ OLDUKLARI İÇİN DEĞİL. ÇÜNKÜ <span class="red-txt">kimse onlara gerçeği söylemedi: ped idrarı emer, antibiyotik bakteriyi bastırır, ama bu arada mukoza ve büzücü kas zayıflamaya devam eder. Oysa onlar yeniden güçlendirilebilir.</span></b>
+      </p>
+      <p>Ve o anda anladım: anneannem formülümüzün buraya da ulaşmasını isterdi. <b>O hep şöyle derdi: «Sırrı yalnızca kendine saklayan şifacı, şifacı değildir. O bir koleksiyoncudur.»</b></p>
+    </div>
+
+    <p>
+      İki yıl. Türkiye’ye beş geliş. Taşrada 22 muayenehane. Türk kadınlarının evinde 180’den fazla görüşme. Dr. Li Wei İstanbul, Ankara, İzmir ve Bursa’da 11 hekimle çalışıyor — aralarında İstanbul Biyomedikal Araştırma Enstitüsü’nün müdürü Prof. Dr. Mehmet Arslan da var. „Ona ailemin kitabını gösterdiğimde sadece şunu söyledi: «Dr. Li, tıpta gerçeğin nereden geldiği önemli değildir. Önemli olan, gerçek olup olmadığıdır.» Aynı gün iş birliğini imzaladık.”
+    </p>
+
+    <div class="quote-inline">
+      „Dört yıldır günde altı ile sekiz ped kullanıyorum. Maaşımın yarısı buna gidiyor. Eşim başka odaya taşındı — horlama yüzünden diyor, ama ben kokudan olduğunu biliyorum. Kızımın düğününde dans etmedim, çünkü dansın ortasında kaçırdım. Duvarın dibinde durdum ve kimse fark etmesin diye gülümsedim.”
+      <span class="quote-name">— Sevgi M., 58 yaşında, kasiyer, Bursa</span>
+    </div>
+
+    <h2>
+      „Ped emer. Antibiyotik bastırır. Mukozayı ikisi de onarmaz.”
+      <span>Dr. Li Wei, tekrarlayan sistit ve idrar kaçırmanın neden onlarca yıl geçmediğini anlatıyor</span>
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Ailemin geleneksel tıbbında bir kural vardır: belirtiye saldırma, nedeni dinle. Kaçırma ve ani sıkışma belirtidir. Neden, mesanenin iç mukozası ve incelen pelvik taban kolajenidir. Kırk yaşından sonra, özellikle doğumlardan sonra ve menopozda östrojen düzeyi düşer. Mukoza incelir. Vajinal laktobasiller kaybolur, yerlerini patojenler alır. Her ay daha derin, sessiz bir iltihap gelişir — ve bu iltihap, mesaneyi ve büzücü kası tutan kolajeni parçalar.
+    </p>
+
+    <p>
+      Bedeli ne? Bir yıl sonra ikinci antibiyotik gelir. Sonra üçüncüsü. Burada, Türkiye’de beş farklı ürün kullanan kadınlarla karşılaştım — ped, antibiyotik, vajinal krem, probiyotik ve öncekilerin bozduğu mide için ağrı kesici. <b>Sistemin kırmaya vakti olmayan bir kısır döngü. Asıl neden — incelmiş mukoza ve bozulmuş mikroflora — ise el değmeden duruyor.</b>
+    </p>
+
+    <figure>
+      <img class="img-card" src="https://static.joxi.pro/1795088598061-1594d5a2-7e1e-4182-b2f4-f68c5430bcaa.jpg" loading="lazy">
+      <figcaption>
+        Fatma T., 74 yaşında, Ankara — yıllardır günde altı ped, gece dört kez kalkıyor. Komodinin üstünde: sekiz yıl boyunca kullandığı 5 çeşit ürün. Sistit her üç ayda bir geri döndü, ped sayısı yıldan yıla arttı.
+      </figcaption>
+    </figure>
+
+    <div class="pachino-ramka312-block">
+      <p class="pachino-ramka312">
+        <span class="obertka-1">
+          Gülerken, öksürürken ya da hapşırırken gelen idrar, ani sıkışma ve 45 yaşından sonra tekrarlayan sistit „yaşın getirdiği normal bir şey” DEĞİLDİR. Bu açık bir işarettir: mesane mukozası iltihaplı, koruyucu laktobasiller yok olmuş, pelvik taban kolajeni azalıyor. Bu işaret yalnızca pedle ve antibiyotikle bastırılırsa, doku sessizce incelmeye devam eder.
+          <br><br>
+          Mukoza ve mikroflora onarılmadan geriye tek yol kalır: giderek daha güçlü antibiyotik — ve „bu menopoz”, „bu doğumdan sonra kalır”, „bu yaş” açıklamalarıyla geçen yıllar; hiçbiri bir yere varmaz.
+        </span>
+      </p>
+    </div>
+
+    <p><b>Dr. Li Wei:</b></p>
+
+    <p>— Hastalarımın çoğunda üç ürün durumu „idare ediyordu”, ama sistit yine her üç ayda bir geri geliyor, geceleri dört-beş kez kalkıyorlardı. Yolculuk etmekten, otobüse binmekten, torununu kucağına almaktan, açık renk bir elbise giymekten korkuyorlardı. <b>DÜNYADA HİÇBİR PED BÜZÜCÜ KASI GÜÇLENDİRMEZ, HİÇBİR ANTİBİYOTİK MUKOZAYI ONARMAZ. YALNIZCA EMERLER VE BASTIRIRLAR — DOKU İNCELMEYE DEVAM EDERKEN.</b>
+    </p>
+
+    <div class="quote-inline">
+      „Üç çocuk doğurdum. 38 yıl tekstil fabrikasında ayakta çalıştım. Günde altı ped kullanır hâle gelip torunumun mezuniyetine gidemediğimde bana sadece şunu dediler: «Ne istiyorsunuz, 76 yaşındasınız.» Sanki yaş bir suçmuş gibi. Dr. Li bunu söylemeyen ilk kişi oldu — onun yerine, anneannesinin 80 yaşında pedsiz tek başına pazara inebilmek için her bahar ne içtiğini anlattı.”
+      <span class="quote-name">— Hatice P., 76 yaşında, Konya</span>
+    </div>
+
+    <p class="red-txt">
+      Şunu vurgulamak gerek: üç vakanın ikisinde idrar kaçırma ve sistit, her gün ped ve düzenli antibiyotik kullanılmasına rağmen geri döner — çünkü asıl neden, incelmiş mukoza ve bozulmuş mikroflora, el değmeden kalır.
+    </p>
+
+    <h2>
+      Bana kapısını açan Türk kadınlarının hikâyeleri — ve doğru yere geldiğime beni inandıran şeyler
+    </h2>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="images/1784712539075-b4684d40-7ee0-4904-9814-9f6245e532b9.jpg" loading="lazy">
+      <figcaption>
+        Emine K., 77 yaşında, İzmir. Yıllardır günde beş ped, ani sıkışmalar, tek başına evden çıkma korkusu. „Kızım Almanya’da çalışıyor. Alışverişimi biri yapıyor. Ama kimse bana neden evden çıkmadığımı sormadı. Dr. Li gelene kadar.”
+      </figcaption>
+    </figure>
+
+    <div class="quote-inline">
+      „Sabah kalkıyorum ve ilk düşüncem ped nerede. Yoksa dışarı çıkmıyorum. Üç yıl böyle geçti. Dr. Li elimden tuttu, uzun uzun sordu ve dedi ki: «Bu beden yeterince çalıştı. Şimdi ona içeriden yardım edelim.» Nasıl ağlamayayım?”
+      <span class="quote-name">— Emine K., 77 yaşında</span>
+    </div>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="https://static.joxi.pro/1795089120571-3070e744-9e01-43bc-af69-be3891474f20.jpg" loading="lazy">
+      <figcaption>
+        Nurten S., 65 yaşında, Trabzon, emekli öğretmen. Üç yıl boyunca sistit her iki-üç ayda bir geldi, son altı ayda antibiyotik de fayda etmedi. „Hastanede bana biyopsi önerdiler. 65 yaşımda, yıllarca tedavi edilmemiş iltihap yüzünden kanser olabileceğini söylediler.”
+      </figcaption>
+    </figure>
+
+    <p><b>İşte Dr. Li Wei’nin neredeyse her görüşmede karşılaştığı — ve Türkiye’de binlerce kadının 45 yaşından sonra yaşa verdiği belirtiler:</b></p>
+    <ul>
+      <li>Gülerken, öksürürken, hapşırırken — ya da torununuzu kucağınıza alırken gelen birkaç damla idrar;</li>
+      <li>Yıldırım gibi çarpan ani, buyurgan sıkışma — iki dakika bile dayanamazsınız;</li>
+      <li>Günde dört ila sekiz hasta bezi ve aydan aya artan masraf;</li>
+      <li>Gece üç ila beş kez kalkmak — ve „içeride hâlâ bir şey kaldı” hissi;</li>
+      <li>Yılda dört ila altı mesane iltihabı: idrar yaparken yanma, bulanık ve kötü kokulu idrar;</li>
+      <li>Bir hafta yardımcı olan, üç ay sonra artık etki etmeyen antibiyotik;</li>
+      <li>Sürekli koku korkusu — çantada yedek çamaşır, hep koyu renk giysiler;</li>
+      <li>Yolculukları, düğünleri ve mezuniyetleri tuvaletin yerine göre planlamak;</li>
+      <li>Kuruluk, yanma ve cinsel yakınlıkta rahatsızlık;</li>
+      <li>Yıldan yıla artan yorgunluk ve kötü uyku.</li>
+    </ul>
+
+    <p>
+      Her belirti bir işarettir. Ve 45-50 yaşından sonra bunları görmezden gelmek tek bir sona götürür:
+      <b class="red-txt">İNCELMİŞ MUKOZA, SÜREKLİ İLTİHAP, CERRAHİ ASKI — YA DA HASTA BEZİ.</b>
+    </p>
+
+    <h2>
+      „Dağlarda anneanneme söz verdim. 30 yaşımda onu Avrupa’ya getirdim.”
+      <span>Yedi kuşak boyunca sözlü aktarılan formül, Dr. Li Wei ile İstanbul Biyomedikal Araştırma Enstitüsü’nün laboratuvarlarına nasıl ulaştı</span>
+    </h2>
+
+    <figure>
+      <img class="img-card" src="images/1784790332339-f820d7bd-69f2-466b-8342-0945720264d0.jpg" loading="lazy">
+      <figcaption>
+        Dr. Li Wei İstanbul’daki enstitünün laboratuvarında — aile kitabı açık, modern tüplerin yanında. „Türk meslektaşlar titizliği getirdi. Ben anneannemin dağlarda topladığını getirdim. Ortaya, inanıyorum ki onun da utanmayacağı bir şey çıktı.”
+      </figcaption>
+    </figure>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Köyümde, Lijiang yakınlarında kadınlar her bahar kırmızı meyvelerden ekşimsi bir içecek içer, bütün yaz kırmızı çiçekten çay demler ve ateşin başında adaçayı yaprağı çiğner. Dağ kaynak suyu ağırdır, mineral bakımından zengindir. Anneannem derdi ki: „Ekşi meyve patojenin tutunmasına izin vermez. Kırmızı çiçek yolu yıkar. Ekşi meyve olmadan da dokuda sağlamlık olmaz.” Aile kitabında ise ne kadar, ne zaman ve neyle alınacağı yazılıdır.
+    </p>
+    <p>
+      İstanbul’da anneannemin yapamadığını yaptık: doğruladık. 11 ay inceleme. 2100 analiz. Eski reçetedeki Çin bitkilerini Avrupa bitkileriyle değiştirdik — burada her kadının tanıdığı ve Avrupa’da yüzlerce kez araştırılmış bitkilerle. Hepsini tek bir porsiyonda, tam oranında ve Avrupa standardına göre topladık; böylece doz her akşam aynı olacak.
+    </p>
+
+    <div class="heritage-note">
+      „Anneannem derdi ki: <b>«Sırrı yalnızca kendine saklayan şifacı, şifacı değildir. O bir koleksiyoncudur.»</b><br>Bu formül, onun dağlardaki dersinden 25 yıl sonra verdiğim cevaptır.”
+    </div>
+
+    <div class="recept">
+      <p><b>Dr. Li Wei’nin İstanbul’da standardize edilen formülü şunları içerir:</b></p>
+      <ul class="my-ul-0-green size1">
+        <li><b>Amerikan kızılcığı (cranberry) özütü, 300 mg — „kapının bekçisi”</b>
+          <font>Proantosiyanidinler, hastalık yapan bakterilerin mesane duvarına tutunmasına izin vermez. Bu bir antibiyotik değildir: ayrım gözetmeden her şeyi yok etmez, yalnızca tutunmayı engeller; böylece bakteriler doğal yoldan idrarla atılır</font>
+        </li>
+        <li><b>Hibiskus özütü, 200 mg — „yolun yıkanması”</b>
+          <font>Hibiskusun antosiyanları ve meyve asitleri idrarı hafifçe asitlendirir ve bakterilerin çoğalmasını zorlaştırır; mesanenin tamamen boşalmasına yardımcı olur, böylece kalan idrarda gelişecek bir şey olmaz</font>
+        </li>
+        <li><b>Adaçayı özütü, 100 mg — „mukozanın yatıştırılması”</b>
+          <font>Adaçayı, Avrupa halk tıbbında yüzyıllardır hafif antiseptik ve büzücü bir bitki olarak kullanılır; tahriş olmuş mesane mukozasını yatıştırır, yanma hissini ve sürekli sıkışmayı azaltır</font>
+        </li>
+        <li><b>C vitamini, 80 mg — „dokunun sağlamlığı”</b>
+          <font>C vitamini olmadan beden kolajen üretemez — pelvik tabanı ve mesane duvarını tutan o kolajeni. Günlük önerilen alımın %100’ünü karşılar ve bağışıklık sisteminin normal çalışmasını destekler</font>
+        </li>
+      </ul>
+    </div>
+
+    <p>
+      Formül için kızılcık, proantosiyanidin içeriğinin en yüksek olduğu birkaç sonbahar haftasında toplanır ve hızla işlenir. Hibiskus çiçeği ve adaçayı yaprağı da yalnızca kendi mevsiminde toplanır. İlaç sanayisinin bu formülü seri üretmemesinin nedeni tam olarak budur: hammadde siparişe değil, mevsime bağlıdır.
+    </p>
+
+    <h2>
+      İşte Cy-Relief böyle doğdu — bir Çin ailesinin mirası, sistemin unuttuğu kadınlar için Avrupa’ya getirildi
+    </h2>
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Adı enstitüyle birlikte Avrupa pazarı için seçtik — kısa ve her dilde anlaşılır. Biçimi ben seçtim. Köyde meyve mevsimi üç-dört hafta sürer. Kaynak yalnızca dağlardadır. Herkes göz kararı yer — biri avuçla, diğeri iki taneyle. Burada biten bir mevsim yok ve „göz kararı” yok: her kapsül aynı, yıl boyunca.
+    </p>
+    <p>
+      Günde iki kapsül, akşam yatmadan önce, biraz suyla. Bir kutuda 10 kapsül vardır — bu beş gün demektir, 30 günlük tam kür ise altı kutu eder. Sentetik katkı yok. Antibiyotik değil, hormon değil — mideyi, karaciğeri ve böbrekleri yormaz, bu yüzden haftalarca kullanılabilir.
+    </p>
+
+    <img alt="Cy-Relief" src="https://static.joxi.pro/1795092103390-62f6b1b3-9270-4aa3-bb06-00e341926556.jpg"
+      style="margin:0 auto;display:block;max-width:420px;width:100%;margin-top:22px;margin-bottom:22px" loading="lazy">
+
+    <p class="pachino-ramka2">
+      Cy-Relief, geleneksel Çin tıbbının mirasını (bir hekim ailesinde 7 kuşak) modern Avrupa saflık ve dozaj standartlarıyla (İstanbul Enstitüsü) birleştirir. Formül aynı anda dört noktada etki eder — mesane mukozasına, idrarın asitliğine, tahrişin yatıştırılmasına ve pelvik taban kolajenine. Ve en önemlisi: 70, 80, 85 yaşında da etki eder.
+    </p>
+
+    <h2>
+      Cy-Relief’in mesaneye ve pelvik tabana baktığı 4 mekanizma — her yaşta
+    </h2>
+
+    <div class="obertk512">
+      <h1>„Cy-Relief”in 4 temel etkisi:</h1>
+      <div class="block-offer-actions-block">
+        <ol>
+          <li>
+            <font>Patojenlerin ayrılması — sistitin önlenmesi</font>
+            <span>İlk günlerde kızılcığın proantosiyanidinleri patojenlerin mesane duvarına tutunmasını engeller. Yanma ve sık sıkışma azalmaya başlar, iltihap daha seyrek geri döner.</span>
+          </li>
+          <li>
+            <font>Yolun yıkanması ve idrarın asitlenmesi</font>
+            <span>Hibiskus idrarı hafifçe asitlendirir ve mesanenin tamamen boşalmasına yardımcı olur — bunu ne ped ne de antibiyotik yapar. Bu yüzden kür gerekir: mukoza bir günde yatışmaz. Üç hafta içinde gece kalkma sayısı ortalama bir azalır.</span>
+          </li>
+          <li>
+            <font>Tahriş olmuş mukozanın yatıştırılması</font>
+            <span>Adaçayı tahriş olmuş mesane mukozasını yatıştırır, yanmayı ve sürekli sıkışmayı azaltır. Doku bir günde yatışmaz, ama iyileşme haftadan haftaya ölçülebilir.</span>
+          </li>
+          <li>
+            <font>Kolajen ve uzun vadeli koruma</font>
+            <span>C vitamini, pelvik tabanı ve mesane duvarını tutan kolajenin üretimi için gereklidir. Tam kürden sonra mesane ve büzücü kas yeniden kendi başına çalışır — pedsiz ve yeni bir antibiyotik turu olmadan.</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <h2>
+      „İstanbul’daki araştırmaların sonuçları Avrupalı meslektaşlarımı bile şaşırttı”
+      <span>45-86 yaş arası 2340 kadın üzerinde, İstanbul Biyomedikal Araştırma Enstitüsü koordinasyonunda klinik araştırma</span>
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Araştırmayı Türkiye geneline, 2340 kadına genişlettik — İstanbul, Ankara, İzmir, Bursa, Konya, Trabzon. Durumu yıllarca pedle ve antibiyotikle „idare edilen”, 45 ile 86 yaş arasındaki kadınlar. Sonuçlar Yunnan’da gördüklerimi bile aştı — muhtemelen burada dozun tam olması, köyde ise avuçtan avuca değişmesi yüzünden.
+    </p>
+
+    <div class="table-block">
+      <h1 class="title_h1">
+        „Cy-Relief” klinik araştırmalarının sonuçları — katılımcılar: 2340 kadın, 45-86 yaş
+      </h1>
+      <table class="table">
+        <tbody>
+          <tr>
+            <td class="one">Öksürürken ve gülerken idrar kaçırmanın sona ermesi</td>
+            <td class="two">%96,2</td>
+          </tr>
+          <tr>
+            <td class="one">Ani, buyurgan sıkışmanın sona ermesi</td>
+            <td class="two">%94,7</td>
+          </tr>
+          <tr>
+            <td class="one">Gece kalkma sayısının azalması</td>
+            <td class="two">%98,1</td>
+          </tr>
+          <tr>
+            <td class="one">Mesane iltihaplarının daha seyrek tekrarlaması</td>
+            <td class="two">%87,3</td>
+          </tr>
+          <tr>
+            <td class="one">İdrar yaparken yanma ve rahatsızlığın sona ermesi</td>
+            <td class="two">%91,5</td>
+          </tr>
+          <tr>
+            <td class="one">Sürekli sıkışma hissinin azalması</td>
+            <td class="two">%89,4</td>
+          </tr>
+          <tr>
+            <td class="one">Pelvik taban tonusunun iyileşmesi</td>
+            <td class="two">%93,8</td>
+          </tr>
+          <tr>
+            <td class="one">Güç ve enerjinin tamamen geri gelmesi</td>
+            <td class="two">%95,6</td>
+          </tr>
+          <tr>
+            <td class="one">Gece 3 civarı uyanmaların sona ermesi</td>
+            <td class="two">%97</td>
+          </tr>
+          <tr>
+            <td class="one">Normal uykunun yeniden kurulması</td>
+            <td class="two">%94,3</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>
+      „Cy-Relief yalnızca emmez — dokunun kendisini onarır”
+      <span>45 yaşından sonra ilk belirtileri hisseden her kadın, yıllarca sürecek ped, antibiyotik ve utançtan kurtulabilir.</span>
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — En az kür 30 gün sürer, yani 10 kapsüllük altı kutu. Durum yıllardır sürüyorsa 2-3 ay da gerekebilir. Her durumda önce gece kalkmalar seyrekleşir, sonra ani sıkışmalar kesilir ve ped sayısı giderek azalır.
+    </p>
+    <p>
+      <b class="red-txt">
+        Türkiye’de geçirdiğim iki yılda 80 yaşındaki kadınların yeniden pedsiz pazara gittiğini gördüm. Yıllarca gününü tuvaletlere göre planlayanların yeniden sabaha kadar uyuduğunu, yolculuk ettiğini, torununu kucağına aldığını, açık renk elbise giydiğini gördüm. Ve her seferinde — sistemin unuttuğu kadınların sevinç gözyaşlarını. Anneannem gurur duyardı.
+      </b>
+    </p>
+
+    <center>
+      <p><b>
+          Dr. Li Wei’nin formülü sayesinde Türkiye’de 12 000’den fazla kadın mesanesinin sağlığı için bir şey yaptı.
+        </b></p>
+    </center>
+
+    <div id="overlay" style="display:none;opacity:0"></div>
+    <div id="popup3" style="display:none;opacity:0;transform:translate(-50%,-50%) scale(0.8)"></div>
+
+    <h2>
+      Cy-Relief neden eczanelerde yok? Peki ona nasıl ulaşılır?
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>Cy-Relief üretimi kızılcığın sonbahar hasadına, hibiskus ve adaçayının mevsimlik toplanmasına bağlıdır — hammaddeler sanayi ölçeğinde yetiştirilmez. İstanbul Enstitüsü üç ayda bir yalnızca sınırlı miktar üretiyor. Tüm Avrupa’nın talebini karşılayamıyoruz.</p>
+    <p>Cy-Relief’in Türkiye’de eczanelere ulaşması için en az 2-3 yıl gerekiyor. O zamana kadar ürün yalnızca internet üzerinden, yılda iki kez açılan destek programları kapsamında dağıtılıyor. Bu programlarda indirim %50’ye kadar çıkabiliyor — bu da Türkiye’deki emekli kadınlar için, yani formülün Avrupa’ya getirilme sebebi olan kadınlar için hayati önemde.</p>
+    <p>
+      Rica ediyorum: DESTEK PROGRAMINI KAÇIRMAYIN. Yalnızca kendiniz için değil — anneniz, babaanneniz, belki her akşam pedle yatağa giren ve susan yakınlarınız için de. Benim köyümde bir kadının bununla yalnız kalması ayıp olurdu. Bu ayıbı reddeden siz olun.
+    </p>
+
+    <p class="red-txt"><b>Sipariş için aşağıdaki formu kullanın.</b></p>
+
+    <h2>
+      Bu yıl Cy-Relief’i edinmek için son fırsat — kendiniz ya da sessizce acı çeken bir yakınınız için
+    </h2>
+
+    <img alt="Cy-Relief" src="https://static.joxi.pro/1793001231752-fe74e93e-a0fd-4005-ad19-553025aacd99.jpg"
+      style="margin:0 auto;display:block;max-width:500px;width:100%;margin-top:26px;margin-bottom:22px" loading="lazy">
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Enstitüyle birlikte yalnızca bu sitenin okurları için 20 000 kutu ayırmayı başardık. Türkiye’de 45 yaş üstü her kadın %50’ye varan indirim alabilir, ancak program
+      <span>
+        <script>dtime_nums(0, true)</script>
+      </span> o gün sona eriyor.
+    </p>
+
+    <p>Ped günlük hayatınızın parçası olana kadar beklemeyin. „Yaş” sizden düğünleri, mezuniyetleri ve torunları alana kadar beklemeyin. Cy-Relief’in etkisi birikimlidir — tam kürden sonra önleme amacıyla yılda bir kür yeterlidir.</p>
+
+    <p>Adınızı ve telefon numaranızı yazın. İstanbul Enstitüsü’nden bir danışman sizi arayacak, durumunuza uygun programı seçecek ve 2-3 iş günü içinde kurye ya da postayla, tamamen nötr bir pakette, belirttiğiniz adrese teslimatı ayarlayacak.</p>
+
+    <p><b>Saygılarımla — Dr. Li Wei. Sevdiklerinize sahip çıkın. Bazen tek ihtiyaçları, unutulmadıklarını bilmektir.</b></p>
+
+    <p class="pachino-ramka">
+      <span class="ramka-title">Güncelleme: <span>
+          <script>dtime_nums(-3, true)</script>
+        </span>:</span>
+      Yoğun ilgi ve medya yankısı nedeniyle stoklar öngörülenden daha hızlı tükenebilir! Bugün —
+      <font><span>
+          <script>dtime_nums(-1, true)</script>
+        </span> — programın son günü</font> ya da ayrılan stoklar tükenene kadar.
+    </p>
+    <center><img src="images/product.png?=v1" style="max-width:200px;" loading="lazy"></center><br>
+    <center>
+      <p class="noclose-cta red-txt">
+        Dikkat! Sayfayı kapatmayın ve yenilemeyin, aksi halde sizin için ayrılan Cy-Relief kutusu başka birine verilecek!
+      </p>
+      <span class="pre-cta">
+        Kampanyadan yararlanabilirsiniz — yeriniz ayrıldı:
+        <span class="nowrap">Sıra No: <font class="number-me"
+            style="border-bottom:2px solid var(--color-danger);font-weight:700">19974</font></span>
+      </span>
+    </center>
+    <span id="form"></span>
+    <span id="oneform"></span>
+    <div class="pachinoform">
+      <div class="pachinoform_title">
+        <div class="pachinoform_title_logo">
+          <img alt="" src="images/56d9b0017d1d_d58505c9.png" loading="lazy">
+        </div>
+        <div class="pachinoform_title_text">
+          <b>Resmî sipariş formu</b>
+          Sıra No: <font class="number-me nowrap">19974</font> / <font class="nowrap">20 000</font>
+        </div>
+      </div>
+      <div class="pachinoform_order">
+         <b>%50 indirimden</b> yararlanmak için adınızı ve telefon numaranızı aşağıdaki alanlara yazın ve „HEMEN SİPARİŞ VER” düğmesine basın.
+      </div>
+      <div class="pachinoform_value">
+        Stokta:
+        <span class="blc-pck">
+          <strong class="pachinoform_value_current left-pack">26</strong>
+          <strong class="pachinoform_value_total"> / 20 000</strong>
+        </span>
+      </div>
+      <div class="pachinoform_price">
+        <div class="pachinoform_price_old"><span class="price_old">2980 TL</span></div>
+        <div class="pachinoform_price_new"><span class="price_main">1490 TL</span></div>
+      </div>
+      <form action="/order.php" method="post">
+       <input type="hidden" name="fbpx" value="{fbpx}">
+        <input type="hidden" name="utm_code" value="{subid}">
+        <input type="hidden" name="cid" value="{campaign_id}">
+        <input type="hidden" name="sid" value="5330">
+        <input type="hidden" name="hash" value="{hash}">
+        <input type="hidden" name="country" value="TR">
+        <div class="name-input">
+          <label for="name-input">Ad Soyad</label>
+          <input autocomplete="name" id="name-input" name="name" placeholder="Adınız" required="" type="text"
+            value="">
+        </div>
+        <div class="phone-input">
+          <label for="phone-input">Telefon</label>
+          <input autocomplete="tel" id="phone-input" maxlength="20" name="phone" pattern="^[\-+() 0-9]{8,20}$"
+            placeholder="Telefon numaranız" required="" type="tel" value="">
+        </div>
+        <button class="button-submit" type="submit">HEMEN SİPARİŞ VER</button>
+      </form>
+      <div class="pachinoform_footer">
+        ✔️ Teslimat kurye ya da postayla yapılır<br> belirttiğiniz adrese
+        <br>
+        <img alt="" src="images/b0110a32ff2e_8322b1b5.png" style="width:auto" loading="lazy">
+      </div>
+    </div>
+
+    <!-- COMMENTS SECTION -->
+    <div class="comments comments-fb" id="pluginComments">
+      <div class="comments__header">
+        <div class="comments__left-box">
+          <p class="comments__header-title" style="color: #fff!important;">YORUMLAR</p>
+        </div>
+      </div>
+
+      <div class="comments__item-list">
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7da17fc86c6c_2f1260d0.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Ayşe Yıldırım</p>
+              <p class="startdate" daysago="8" format="day/month/year">
+                <script>dtime_nums(-8, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Bu yazıyı ağlayarak okudum. Annem 71 yaşında, Kütahya’da tek başına yaşıyor ve iki yıldır günde beş ped kullanıyor — kendi emekli maaşından. Ben Almanya’dayım. Bu sabah ona Cy-Relief sipariş ettim. Umarım Dr. Li’nin ailesinin mirası anneme de ulaşır.</p>
+          </div>
+        </div>
+
+        <div id="first-comment">
+          <div class="comments__item">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy" src="images/8ba73d45c164_4ede289a.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Merve Çelik</p>
+                <p class="startdate" daysago="7" format="day/month/year">
+                  <script>dtime_nums(-7, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Geçen cuma Cy-Relief elime ulaştı. Akşam iki kapsül, yatmadan önce. 5 gün sonra gece yalnızca bir kez kalktım ve sabah ilk düşüncem ped değildi. Açıkçası şaşkınım. 30 yaşında bir Çinli hayatımı değiştirdi.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/fa7f61c1431c_7946ff6c.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Hatice Aydın</p>
+              <p class="startdate" daysago="6" format="day/month/year">
+                <script>dtime_nums(-6, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">69 yaşındayım. Dört yıldır yüksek sesle gülmeye cesaret edemiyordum — önce sadece öksürürken oluyordu, sonra yürürken de. Yılda dört sistit, her seferinde daha güçlü antibiyotik. 3 hafta Cy-Relief kullandıktan sonra ani sıkışmalar kesildi, günde tek pede geçtim. Pazara tek başıma gidiyorum, yemek yapıyorum. Hayatımı geri aldım. Dr. Li’ye ve anneannesine teşekkür ederim.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/dcc5cfe80d60_5aa7f8f7.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Mehmet Kaya</p>
+              <p class="startdate" daysago="5" format="day/month/year">
+                <script>dtime_nums(-5, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Eşim adına yazıyorum. Yıllarca her gece dört kez kalktı, her üç ayda bir yeni antibiyotik geldi. Doktor sadece „bu menopoz” dedi. Cy-Relief’i seçtik. 5 hafta sonra gece bir kez kalkıyor ve üç aydır iltihap geçirmedi.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/bcbe20e0b5d2_b241da99.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Ahmet Şahin</p>
+              <p class="startdate" daysago="5" format="day/month/year">
+                <script>dtime_nums(-5, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">3 kutu sipariş ettim — eşime, kayınvalideme ve köyde tek başına yaşayan, otobüste bile tuvaletin nerede olduğuna bakan ablama. Sık sık ziyaret edemiyoruz ama hiç olmazsa ihtiyaçları olanı gönderebiliyoruz.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1786550091338-a57ba67c-4aa1-47be-a85a-c2b24cab4a00.webp">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Zeynep Doğan</p>
+              <p class="startdate" daysago="4" format="day/month/year">
+                <script>dtime_nums(-4, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Anneme sipariş vermeyi düşünüyorum. 78 yaşında, tek başına yaşıyor — günde yedi ped, sürekli sistit, artık evden çıkmaya cesaret edemiyor. Cy-Relief bu yaşta da yardımcı olabilir mi?</p>
+          </div>
+        </div>
+
+        <div class="comm-obert-reply">
+          <div class="comments__item reply">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1786549699077-8d3f5574-7d05-437d-b2d8-88a86e73bfb5.webp">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Gülten Koç</p>
+                <p class="startdate" daysago="4" format="day/month/year">
+                  <script>dtime_nums(-4, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Zeynep Hanım, benim annem 82 yaşında! Yıllarca ped, gece kalkmalar, kaçıracağım korkusu. İki ay Cy-Relief kullandı — şimdi pazara tek başına gidiyor ve çantasında yedek taşımıyor. Abartmıyorum. Hiç düşünmeden sipariş verin.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comm-obert-reply">
+          <div class="comments__item reply">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1786545123214-b125c78a-f76c-451f-8d70-22730ee77507.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Nebahat Kurt</p>
+                <p class="startdate" daysago="3" format="day/month/year">
+                  <script>dtime_nums(-3, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Zeynep Hanım, gönül rahatlığıyla sipariş verin. Ben 78 yaşımda vazgeçmiştim — günde sekiz ped, doktorlar ise sadece „yaş” deyip askı öneriyordu. Cy-Relief huzurumu geri verdi. Annenizin buna sandığınızdan çok daha fazla ihtiyacı var.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/d61700bc0961_28c03d39.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Burcu Polat</p>
+              <p class="startdate" daysago="3" format="day/month/year">
+                <script>dtime_nums(-3, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Bir haftadır kullanıyorum. Gece artık 3’te uyanmıyorum. Ani sıkışma azaldı, yanma geçti. 73 yaşındaki komşum için de sipariş verdim. Dr. Li, teşekkür ederim!</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7db2eed8e880_6ecfd92a.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Şükran Demir</p>
+              <p class="startdate" daysago="2" format="day/month/year">
+                <script>dtime_nums(-2, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">68 yaşımda torunumun mezuniyetine gidemeyeceğimi sanıyordum — tuvaletin nerede olacağını bilmiyordum. Cy-Relief her şeyi değiştirdi — 4 hafta sonra bütün töreni oturarak izledim, sonra dondurma yemeye bile gittik.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1789399775531-3de4abab-b5e2-44ff-a460-ed002b160734.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Emine Taş</p>
+              <p class="startdate" daysago="2" format="day/month/year">
+                <script>dtime_nums(-2, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">82 yaşındayım. Geçen yıl artık otobüse binmeye cesaret edemiyordum — her sarsıntıda geliyordu. Çocuklar hasta bezinden söz etmeye başlamıştı. Büyük umut beslemeden Cy-Relief denedim. Ve işe yarıyor! Pazara tek başıma iniyorum.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7099c502f996_b89c4cc9.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Osman Yüce</p>
+              <p class="startdate" daysago="1" format="day/month/year">
+                <script>dtime_nums(-1, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Eşim artık evden çıkmıyordu — ped, utanç ve her sonbahar yeni bir iltihap. İndirimle Cy-Relief sipariş ettim. 4 hafta sonra dün tek başına pazara gitti ve elinde çiçeklerle döndü.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/47a8cb9cf088_09555b8e.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Ebru Yıldız</p>
+              <p class="startdate" daysago="1" format="day/month/year">
+                <script>dtime_nums(-1, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">4 kutu sipariş ettim — anneme, kayınvalideme ve 2 tanesini kendime (55 yaşındayım, iki doğumdan sonra gülünce bende de geliyor). Yazıdaki hikâyeler beni sarstı. Ailede herkes sadece ped aldı, kimse bundan konuşmadı.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/f021e0a36f8b_7c282874.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Hülya Acar</p>
+              <p class="nowdate" daysago="0" format="day/month/year">
+                <script>dtime_nums(0, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Cy-Relief elime ulaştı — kurye 2 günde getirdi, nötr pakette, komşular hiçbir şey görmedi. İzmir’de tek başına yaşayan anneme çoktan verdim. Yürekten umut ediyorum. Yazıyı ablama da gönderiyorum.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1789399950254-ac76458f-9319-41c4-a702-201c564764df.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Fadime Güneş</p>
+              <p class="nowdate" daysago="0" format="day/month/year">
+                <script>dtime_nums(0, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Cy-Relief’i eczanelerde aradım — henüz yok. İstanbul’da küçük partiler hâlinde, kızılcığın sonbahar hasadından üretildiğini açıkladılar. Umarım hâlâ vardır. Kayınvalidem yıllardır pedle ve antibiyotikle yaşıyor.</p>
+          </div>
+        </div>
+
+        <div class="custom-commetns-container"></div>
+
+        <a style="text-decoration: none;">
+          <div class="form-container">
+            <form class="custom-form" id="custom-form">
+              <div class="custom-form__top-field">
+                <div class="custom-form__ava-block">
+                  <input disabled="" class="custom-form__ava-input sf-hidden" id="avatar" name="avatar" type="file"
+                    value="">
+                  <label class="custom-form__ava-label"><span class="custom-form__ava-label_red-text">*</span>Profil fotoğrafı ekle</label>
+                </div>
+                <input disabled="" class="custom-form__name" placeholder="Adınız" required="" type="text" value="">
+              </div>
+              <textarea disabled="" class="custom-form__message" placeholder="Yorumunuz"
+                required=""></textarea>
+              <div class="custom-form__bottom-field">
+                <div class="custom-form__photo-block">
+                  <input disabled="" class="custom-form__photo-input sf-hidden" id="photo" type="file" value="">
+                  <label class="custom-form__photo-label" for="photo">Fotoğraf ekle</label>
+                </div>
+                <button disabled="" class="custom-form__btn">GÖNDER</button>
+              </div>
+            </form>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+  </main>
+
+  <div class="trust-strip">
+    <div class="trust-item"><span class="trust-item-icon">❦</span> %100 doğal formül</div>
+    <div class="trust-item"><span class="trust-item-icon">✚</span> 7 kuşak · Yunnan</div>
+    <div class="trust-item"><span class="trust-item-icon">◈</span> İstanbul’da standardize edildi</div>
+    <div class="trust-item"><span class="trust-item-icon">✈</span> 2-3 günde teslimat</div>
+    <div class="trust-item"><span class="trust-item-icon">✓</span> Reçetesiz</div>
+  </div>
+
+  <footer class="clinical-footer">
+    © Avrupa Tıp Kroniği — editöryel denetim ·
+    <script>dtime_nums(0, true)</script><br>
+    Bu sayfada yayımlanan bilgiler bilgilendirme amaçlıdır ve bireysel doktor muayenesinin yerini tutmaz.<br>
+    Cy-Relief® formülü İstanbul Biyomedikal Araştırma Enstitüsü tarafından geliştirilmiş olup Yunnan’dan Li ailesinin geleneksel reçetesine göre üretilmektedir.
+  </footer>
+
+  <div class="ffl ffl__anim sf-hidden" data-name="div-gc0zvidej" style="display:block"></div>
+
+  <script async="">
+    const LAZY = document.querySelectorAll('img');
+    for (let i = 0; i < LAZY.length; i++) { LAZY[i].setAttribute('loading', 'lazy'); }
+  </script>
+
+  <script>
+    $("a").on("touchend, click", function (e) {
+      e.preventDefault();
+      $('body,html').animate({ scrollTop: $('#oneform').offset().top }, 400);
+    });
+  </script>
+
+  <script>
+    $('[name="name"]').on("input", function () {
+      var val = $(this).val();
+
+      var cleaned = val
+        .replace(/[^\p{L}\s]/gu, "")
+        .replace(/^\s+/, "")
+        .replace(/\s\s+/, " ");
+
+      var parts = cleaned.split(" ");
+      if (parts.length > 2) {
+        cleaned = parts[0] + " " + parts[1];
+      }
+
+      $(this).val(cleaned);
+    });
+
+    $('[name="name"]').on("change blur", function () {
+      $(this).val($(this).val().trim());
+    });
+
+    $('[name="phone"]').on("input change", function (e) {
+      var val = $(this).val();
+      $(this).val(val.replace(/\D/g, ""));
+      $(e.currentTarget).attr("pattern", "[0-9]{6,}");
+    });
+  </script>
+  	<p style="opacity: 0;">{_box:2sHZz2rc}</p>
+</body>
+
+</html>

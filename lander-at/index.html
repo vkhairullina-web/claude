@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="de-AT"   data-scrapbook-create="20260806193832030">
+
+<head>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" referrerpolicy="no-referrer"></script>
+  <style>
+    body {
+      transition: opacity ease-in 0.2s;
+    }
+
+    body[unresolved] {
+      opacity: 0;
+      display: block;
+      overflow: hidden;
+      position: relative;
+    }
+  </style>
+ 
+  <meta charset="UTF-8">
+
+  <title>„Meine Großmutter sagte: Der Körper kann nicht sprechen, aber wenn du ihm zuhörst, zeigt er dir, wo die Entzündung begonnen hat.” — der siebente Arzt einer 175 Jahre alten chinesischen Dynastie bringt die Formel für die schwache Blase der Frau nach Österreich</title>
+
+  <meta content="IE=edge" http-equiv="X-UA-Compatible">
+  <meta content="no-cache" http-equiv="Cache-Control">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="telephone=no" name="format-detection">
+  <meta content="no-referrer" name="referrer">
+  <meta content="noindex, nofollow" name="robots">
+
+  <link rel="icon" href="images/product.png?=v1">
+  <link rel="stylesheet" href="css/0f48de1ccc38_58d8bbf1.css">
+  <link rel="stylesheet" href="css/27383201384e_bc2110dc.css">
+  <link rel="stylesheet" href="css/457a226dba67_c1df1ff6.css">
+  <link rel="stylesheet" href="css/710e8f4e4d09_c70f68a4.css">
+  <link rel="stylesheet" href="css/9239fd85eb2b_866a2cbe.css">
+
+  <script src="js/jquery.min.js" referrerpolicy="no-referrer"></script>
+  <script src="js/dtime.js"></script>
+  <style id="rose-accent">
+    :root{
+      --color-primary:#c4737f;
+      --color-primary-dark:#a3545f;
+      --color-primary-light:#fbeef1;
+      --color-accent:#e0a0ac;
+      --color-accent-light:#fbe8ec;
+      --color-on-dark:#fdf2f4;
+      --color-bg-alt:#fbeef1;
+      --color-bg-soft:#fdf6f8;
+      --color-border:#f0d8de;
+      --color-border-soft:#f7e7eb;
+    }
+    main a{ color:#c0616f; }
+    a:hover{ color:#a3545f; }
+    .comments__item-replay:hover{ color:#c0616f !important; }
+    .comments-fb .comments__item.reply{ background:#fbeef1; }
+    .masthead-emblem svg circle[stroke="#1e4d8b"],
+    .masthead-emblem svg path[stroke="#1e4d8b"]{ stroke:#c4737f; }
+    .masthead-emblem svg circle[stroke="#2b7ec7"],
+    .masthead-emblem svg path[stroke="#2b7ec7"],
+    .masthead-divider-line svg path[stroke="#2b7ec7"]{ stroke:#e0a0ac; }
+    .masthead-emblem svg text[fill="#0d2f5a"]{ fill:#a3545f; }
+    .masthead-emblem svg text[fill="#435168"]{ fill:#9c7a80; }
+    /* в css ленда два правила main img подряд: 100% и 700px — побеждает 700px,
+       из-за чего на телефоне картинки вылезают за экран */
+    main img{ max-width:100%!important; height:auto!important; }
+  </style>
+  <style id="readable">
+    /* читабельность: крупнее, темнее, без курсива в длинных кусках */
+    html{ -webkit-text-size-adjust:100%; }
+    body{ color:#141414!important; }
+    main p, main li, .main-subtitle, .bg-image-caption,
+    .pachino-ramka312 .obertka-1, .pachino-ramka2, .pachino-ramka,
+    .comments__item-content, .doc-block p{
+      font-size:21px!important; line-height:1.62!important; color:#141414!important;
+      font-style:normal!important; }
+    main ul li{ margin-bottom:12px!important; }
+    .main-subtitle{ font-size:22px!important; }
+    .recept li b, .obertk512 li font{
+      font-size:22px!important; line-height:1.4!important; color:#8e2f3c!important;
+      font-style:normal!important; display:block!important; margin-bottom:6px!important; }
+    .recept li font, .obertk512 li span{
+      font-size:20px!important; line-height:1.6!important; color:#1c1c1c!important;
+      font-style:normal!important; display:block!important; }
+    .recept li, .obertk512 li{ margin-bottom:20px!important; }
+    figcaption{ font-size:19px!important; line-height:1.55!important; color:#1c1c1c!important;
+      font-style:normal!important; }
+    .quote-inline{ font-size:21px!important; line-height:1.6!important; color:#141414!important;
+      font-style:normal!important; }
+    .quote-name{ font-size:18px!important; color:#8e2f3c!important; font-style:normal!important; }
+    main h2{ font-size:27px!important; line-height:1.3!important; color:#8e2f3c!important; }
+    main h2 span{ font-size:19px!important; line-height:1.5!important; color:#2b2b2b!important;
+      font-style:normal!important; display:block!important; margin-top:8px!important; }
+    .title_h1, .head-one-part{ color:#8e2f3c!important; }
+    .head-two-part{ font-size:21px!important; line-height:1.45!important; color:#141414!important; }
+    .table .one{ font-size:19px!important; line-height:1.45!important; color:#141414!important; }
+    .table .two{ font-size:21px!important; font-weight:800!important; color:#1d6b33!important; }
+    .table td{ padding:14px 10px!important; }
+    .red-txt, .noclose-cta{ color:#b02a1d!important; }
+    .heritage-note{ font-size:21px!important; line-height:1.6!important; color:#141414!important; }
+    .comments__item-name{ font-size:20px!important; color:#8e2f3c!important; }
+    .comments__item .startdate, .comments__item .nowdate{ font-size:16px!important; color:#4a4a4a!important; }
+    .comments__header-title{ font-size:22px!important; }
+    .pachinoform_order, .pachinoform_value{ font-size:20px!important; line-height:1.55!important;
+      color:#141414!important; }
+    .pachinoform_title_text{ font-size:20px!important; }
+    .price_old{ font-size:22px!important; color:#5a5a5a!important; }
+    .price_main{ font-size:30px!important; }
+    .name-input label, .phone-input label{ font-size:19px!important; color:#141414!important; }
+    .pachinoform input{ font-size:20px!important; padding:15px!important; color:#141414!important; }
+    .button-submit{ font-size:22px!important; padding:18px 16px!important; }
+    .pachinoform_footer{ font-size:18px!important; color:#1c1c1c!important; }
+    .trust-item{ font-size:18px!important; color:#1c1c1c!important; }
+    .clinical-footer{ font-size:17px!important; line-height:1.55!important; color:#2b2b2b!important; }
+    .clinical-topbar{ font-size:15px!important; }
+    .tdate, .head-main-date{ font-size:18px!important; color:#2b2b2b!important; }
+    @media (max-width:600px){
+      main p, main li, .main-subtitle, .bg-image-caption, .pachino-ramka312 .obertka-1,
+      .pachino-ramka2, .pachino-ramka, .comments__item-content, .doc-block p,
+      .quote-inline, .heritage-note{ font-size:20px!important; }
+      .recept li b, .obertk512 li font{ font-size:21px!important; }
+      .recept li font, .obertk512 li span{ font-size:19px!important; }
+      main h2{ font-size:24px!important; }
+      .head-two-part{ font-size:20px!important; }
+      .table .one{ font-size:18px!important; }
+      .table .two{ font-size:20px!important; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="clinical-topbar">
+    <div class="clinical-topbar-inner">
+      <span class="clinical-topbar-item">ISSN 2734-8291</span>
+      <span class="clinical-topbar-item">Nr. 48 · Jahrgang III</span>
+      <span class="clinical-topbar-item">
+        <script>dtime_nums(-3, true)</script>
+      </span>
+      <span class="clinical-topbar-item">Europäische Ausgabe</span>
+    </div>
+  </div>
+
+  <div class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-emblem" aria-hidden="true">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="30" fill="#fff" stroke="#1e4d8b" stroke-width="1.5"></circle>
+          <circle cx="32" cy="32" r="25.5" fill="none" stroke="#2b7ec7" stroke-width="0.7" stroke-dasharray="1.2,2">
+          </circle>
+          <path d="M32 11 L32 22 M26.5 16.5 L37.5 16.5" stroke="#1e4d8b" stroke-width="3" stroke-linecap="square">
+          </path>
+          <text x="32" y="41" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="15"
+            font-weight="700" fill="#0d2f5a">EO</text>
+          <path d="M14 47 L23 47 L26 42 L30 52 L34 45 L38 47 L50 47" fill="none" stroke="#2b7ec7" stroke-width="1.2"
+            stroke-linecap="round" stroke-linejoin="round"></path>
+          <text x="32" y="59" text-anchor="middle" font-family="Inter, sans-serif" font-size="4.5" fill="#435168"
+            letter-spacing="1.2">EUROPA · MMXXIII</text>
+        </svg>
+      </div>
+      <div class="masthead-brand">
+        <div class="masthead-title">Europäische Medizinische Chronik</div>
+        <div class="masthead-subtitle">Gesundheits- und Wissenschaftspublikation · redigiert in Wien und London</div>
+      </div>
+      <div class="masthead-rubric">
+        Sonder<br>reportage
+        <span class="masthead-rubric-sub">Östliche Medizin</span>
+      </div>
+    </div>
+    <div class="masthead-divider">
+      <div class="masthead-divider-line">
+        <svg viewBox="0 0 140 22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M0 11 L44 11 L50 11 L54 8 L58 3 L62 19 L66 8 L70 11 L96 11 L100 9 L102 13 L104 11 L140 11"
+            fill="none" stroke="#2b7ec7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="text-container"></div>
+  <div class="h1-bg split">
+    <h1 class="title_h1">
+      <span class="head-one-part">„MEINE GROSSMUTTER SAGTE: DER KÖRPER KANN NICHT SPRECHEN, ABER WENN DU IHM ZUHÖRST, ZEIGT ER DIR, WO DIE ENTZÜNDUNG BEGONNEN HAT.”</span>
+      <span class="head-two-part">MIT 30 JAHREN BRINGT DER SIEBENTE ARZT EINER 175 JAHRE ALTEN CHINESISCHEN DYNASTIE DIE VON GENERATION ZU GENERATION WEITERGEGEBENE FORMEL NACH ÖSTERREICH — DIESELBE, DANK DER IN DEN BERGDÖRFERN YUNNANS 80-JÄHRIGE FRAUEN BIS HEUTE OHNE EINLAGE AUF DEN MARKT GEHEN UND OHNE HARNVERLUST DURCHSCHLAFEN.</span>
+    </h1>
+
+    <div class="bg-image">
+      <img alt="Dr. Li Wei — der siebente Erbe der chinesischen Heilerdynastie, in der Bergapotheke der Familie in Yunnan"
+        src="images/1784731230320-3dfd3ffb-2686-4d26-b0c0-dd1613a3a50b.jpg" loading="lazy">
+    </div>
+    <div class="bg-image-caption">
+      Dr. Li Wei, 30 Jahre, in der Bergapotheke der Familie in Yunnan — derselben, in der seine Vorfahren über sieben Generationen, 175 Jahre lang, die Formel herstellten, die er heute nach Österreich gebracht hat.
+    </div>
+    <div class="tdate head-main-date">
+      <span class="head-main-date-title">Veröffentlicht: </span>
+      <span class="startdate">
+        <script>dtime_nums(-3, true)</script>, 09:36
+      </span>
+    </div>
+
+    <div class="main-subtitle">
+      Wie Dr. Li Wei, mit nur 30 Jahren der siebente Erbe einer Heilerfamilie aus den Bergen Yunnans, das Rezept seiner Vorfahren nach Europa brachte — und wie er mit dem Wiener Institut daran arbeitet, es für Frauen in Österreich zu standardisieren. Eine Geschichte über sieben Generationen, über ein Versprechen an die Großmutter in den Bergen — und über die Scham, die man jahrelang mit Einlagen und immer stärkeren Antibiotika zudeckt, während niemand fragt, was mit der Schleimhaut der Blase selbst geschieht.
+    </div>
+  </div>
+
+  <main>
+
+    <img alt="Dr. Li Wei untersucht eine Patientin in einer Wiener Praxis"
+      src="https://static.joxi.pro/1795087854473-097dcaa5-a0f8-481c-955a-0bad5cf75726.jpg" style="margin-bottom:14px;margin-top:0"
+      loading="lazy">
+
+    <p>
+      An einem Märzmorgen traf ich Dr. Li Wei im Zentrum von Wien, in einer kleinen Privatpraxis. Der erste Eindruck verwirrt: ein 30-jähriger Chinese im weißen Mantel, der fließend Deutsch spricht. Auf dem Tisch Harnteststreifen, ein Modell des Beckenbodens, und daneben etwas, womit ich nicht gerechnet hatte: ein altes Buch in schwarzem Ledereinband, mit chinesischen Schriftzeichen und Pflanzenzeichnungen, aus den Bergen Yunnans mitgebracht.
+    </p>
+    <p>
+      „Das ist das Buch meiner Familie” — sagte er. „Begonnen hat es 1848 mein Vorfahre Li Fenglin. Jede Seite ist ein Rezept, das ein Elternteil an sein Kind weitergegeben hat. Die meisten Seiten handeln von einer einzigen Sache — vom Körper der Frau nach dem vierzigsten Lebensjahr: von der Blase, vom Schließmuskel und von jener dünnen Schleimhaut, die all das schützt. <b>Ich bin der siebente in der Familie, der sie kennt.</b> Und vielleicht der letzte.”
+    </p>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="images/1784731978675-708f87ea-fb13-4e4e-a5fd-a51e341920ca.jpg"
+        alt="Li Fenglin, Begründer der Heilerdynastie, um 1892" loading="lazy">
+      <figcaption>
+        <b>Foto aus dem Archiv der Familie Li, um 1892:</b> Li Fenglin — Begründer der Bergheilerdynastie aus Yunnan. „Dieses Bild habe ich im Flugzeug mitgenommen. Wenn ich im Labor gezweifelt habe, habe ich es angesehen. Er darf sich meinetwegen nicht schämen.”
+      </figcaption>
+    </figure>
+
+    <div class="quote-inline">
+      „Als ich 5 Jahre alt war, nahm mich meine Großmutter mit zur Quelle unterhalb des Dorfes. Sie schöpfte das Wasser mit der Hand und sagte: «Der Körper kann nicht sprechen. Aber wenn du ihm zuhörst, zeigt er dir, wo die Entzündung begonnen hat. Das wichtigste Wort in der Medizin ist nicht Wissenschaft. Es ist Stille.» Damals habe ich es nicht verstanden. Verstanden habe ich es hier, in Österreich — bei Frauen, die sich zwanzig Jahre lang nicht getraut haben, laut zu lachen.”
+      <span class="quote-name">— Dr. Li Wei, Interview für die Europäische Medizinische Chronik</span>
+    </div>
+
+    <h2>
+      „Warum ich nach Österreich gekommen bin? Weil die Frauen hier jahrelang nicht zur Sponsion ihrer Enkelkinder gehen, weil sie nicht wissen, wo die Toilette ist — und mit ihrer Scham allein bleiben. In meinem Dorf wäre das eine Schande gewesen. Aber nicht die der Frau.”
+      <span>Exklusivinterview mit Dr. Li Wei — über die Entscheidung, sein 175 Jahre altes Erbe 8000 Kilometer von zu Hause fortzutragen</span>
+    </h2>
+
+    <div class="doc-block">
+      <img alt="Dr. Li Wei" src="images/1784732215742-496629eb-1374-46a6-bb1d-1cdfb2b76a51.jpg" loading="lazy">
+      <p>Dr. Li Wei: „2023 lud mich ein Professor aus Wien zu einer Konferenz ein. Ich blieb eine Woche länger. Ich besuchte Ordinationen, Heime, Dörfer. Überall dasselbe: im Badezimmerregal Inkontinenzeinlagen im Großpack, auf dem Nachtkästchen Antibiotikum, Vaginalcreme, Schmerzmittel — drei, fünf Schachteln.
+      </p>
+      <p><b>IN MEINEM DORF, IN DER UMGEBUNG VON LIJIANG, GEHEN 80-JÄHRIGE FRAUEN JEDEN MORGEN ÜBER DEN STEINWEG AUF DEN MARKT UND NEHMEN KEINE ERSATZWÄSCHE MIT. HIER, IN ÖSTERREICH, PLANEN FRAUEN MIT 55 IHREN TAG DANACH, WO DIE TOILETTE IST. NICHT WEIL SIE SCHWACH SIND. SONDERN WEIL <span class="red-txt">ihnen niemand die Wahrheit gesagt hat: Die Einlage saugt den Harn auf, das Antibiotikum dämpft das Bakterium, aber Schleimhaut und Schließmuskel werden unterdessen weiter schwächer. Und genau die kann man wieder aufbauen.</span></b>
+      </p>
+      <p>Und in diesem Moment habe ich verstanden: Meine Großmutter hätte gewollt, dass unsere Formel auch hierher kommt. <b>Sie hat immer gesagt: «Ein Heiler, der das Geheimnis für sich behält, ist kein Heiler. Er ist ein Sammler.»</b></p>
+    </div>
+
+    <p>
+      Zwei Jahre. Fünf Reisen nach Österreich. 22 Ordinationen in den Bundesländern. Mehr als 180 Gespräche in den Wohnungen österreichischer Frauen. Dr. Li Wei arbeitet mit 11 Ärztinnen und Ärzten in Wien, Graz, Linz und Salzburg — darunter mit Prof. Dr. Martin Hofer, dem Leiter des Wiener Biomedizinischen Instituts. „Als ich ihm das Buch meiner Familie zeigte, sagte er nur: «Dr. Li, in der Medizin zählt nicht, woher die Wahrheit kommt. Es zählt nur, ob sie wahr ist.» Noch am selben Tag haben wir die Zusammenarbeit unterschrieben.”
+    </p>
+
+    <div class="quote-inline">
+      „Seit vier Jahren brauche ich sechs bis acht Einlagen am Tag. Dafür geht die Hälfte meiner Pension drauf. Mein Mann ist ins andere Zimmer übersiedelt — er sagt, wegen des Schnarchens, aber ich weiß, es ist der Geruch. Auf der Hochzeit meiner Tochter habe ich nicht getanzt, weil es mitten im Tanz gegangen ist. Ich bin an der Wand gestanden und habe gelächelt, damit es niemand merkt.”
+      <span class="quote-name">— Christine M., 58 Jahre, Kassiererin, Graz</span>
+    </div>
+
+    <h2>
+      „Die Einlage saugt auf. Das Antibiotikum dämpft. Die Schleimhaut baut keines von beiden wieder auf.”
+      <span>Dr. Li Wei erklärt, warum wiederkehrende Blasenentzündungen und Harnverlust jahrzehntelang nicht ausheilen</span>
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — In der traditionellen Medizin meiner Familie gilt eine Regel: Greif nicht das Symptom an, hör auf die Ursache. Harnverlust und plötzlicher Drang sind das Symptom. Die Ursache ist die innere Schleimhaut der Blase und das Kollagen des Beckenbodens, das dünner wird. Nach dem vierzigsten Lebensjahr, besonders nach Geburten und in den Wechseljahren, fällt der Östrogenspiegel. Die Schleimhaut wird dünner. Die vaginalen Laktobazillen verschwinden, an ihre Stelle treten Krankheitserreger. Monat für Monat entwickelt sich eine immer tiefere, stille Entzündung — und diese Entzündung baut das Kollagen ab, das Blase und Schließmuskel hält.
+    </p>
+
+    <p>
+      Der Preis dafür? Nach einem Jahr kommt das zweite Antibiotikum. Dann das dritte. Hier in Österreich habe ich Frauen getroffen, die fünf verschiedene Präparate verwenden — Einlage, Antibiotikum, Vaginalcreme, Probiotikum und ein Schmerzmittel für den Magen, den die vorherigen ruiniert haben. <b>Ein Teufelskreis, für dessen Durchbrechen das System keine Zeit hat. Und die eigentliche Ursache — die dünn gewordene Schleimhaut und die gestörte Mikroflora — bleibt unberührt.</b>
+    </p>
+
+    <figure>
+      <img class="img-card" src="https://static.joxi.pro/1795088598061-1594d5a2-7e1e-4182-b2f4-f68c5430bcaa.jpg" loading="lazy">
+      <figcaption>
+        Maria T., 74 Jahre, Klagenfurt — seit Jahren sechs Einlagen am Tag, nachts steht sie viermal auf. Auf dem Nachtkästchen: 5 Präparate, die sie acht Jahre lang genommen hat. Die Blasenentzündung kam alle drei Monate zurück, die Zahl der Einlagen wuchs von Jahr zu Jahr.
+      </figcaption>
+    </figure>
+
+    <div class="pachino-ramka312-block">
+      <p class="pachino-ramka312">
+        <span class="obertka-1">
+          Harn, der beim Lachen, Husten oder Niesen abgeht, plötzlicher Drang und wiederkehrende Blasenentzündungen nach dem 45. Lebensjahr sind KEINE „normale Sache mit dem Alter”. Das ist ein klares Zeichen: Die Blasenschleimhaut ist entzündet, die schützenden Laktobazillen sind verschwunden, das Kollagen des Beckenbodens geht verloren. Wenn man dieses Zeichen nur mit Einlage und Antibiotikum zudeckt, wird das Gewebe in aller Stille weiter dünner.
+          <br><br>
+          Ohne Wiederaufbau von Schleimhaut und Mikroflora bleibt als einziger Weg das immer stärkere Antibiotikum — und Jahre mit Erklärungen wie „das sind die Wechseljahre”, „das bleibt nach der Geburt”, „das ist das Alter”, die nirgendwohin führen.
+        </span>
+      </p>
+    </div>
+
+    <p><b>Dr. Li Wei:</b></p>
+
+    <p>— Bei vielen meiner Patientinnen haben drei Präparate den Zustand „gehalten”, und die Blasenentzündung kam trotzdem alle drei Monate zurück, während sie nachts vier- bis fünfmal aufstanden. Sie hatten Angst zu reisen, in den Bus zu steigen, ein Enkelkind auf den Schoß zu nehmen, ein helles Kleid anzuziehen. <b>KEINE EINLAGE DER WELT STÄRKT DEN SCHLIESSMUSKEL, KEIN ANTIBIOTIKUM BAUT DIE SCHLEIMHAUT WIEDER AUF. SIE SAUGEN NUR AUF UND DÄMPFEN — WÄHREND DAS GEWEBE WEITER DÜNNER WIRD.</b>
+    </p>
+
+    <div class="quote-inline">
+      „Ich habe drei Kinder zur Welt gebracht. 38 Jahre habe ich in der Textilfabrik gearbeitet, im Stehen. Als ich schon sechs Einlagen am Tag gebraucht habe und nicht zur Sponsion meiner Enkelin gehen konnte, hat man mir nur gesagt: «Ja was wollen Sie, Sie sind 76.» Als wäre das Alter eine Schuld. Dr. Li war der Erste, der das nicht gesagt hat — stattdessen hat er mir erzählt, was seine Großmutter jedes Frühjahr getrunken hat, damit sie mit 80 allein auf den Markt gehen konnte, ohne Einlage.”
+      <span class="quote-name">— Katharina P., 76 Jahre, Linz</span>
+    </div>
+
+    <p class="red-txt">
+      Festzuhalten ist: In zwei von drei Fällen kommen Harnverlust und Blasenentzündung auch mit täglicher Einlage und regelmäßigem Antibiotikum zurück — weil die eigentliche Ursache, die dünn gewordene Schleimhaut und die gestörte Mikroflora, unberührt bleibt.
+    </p>
+
+    <h2>
+      Geschichten österreichischer Frauen, die mir die Tür geöffnet haben — und mich überzeugt haben, dass ich am richtigen Ort bin
+    </h2>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="images/1784712539075-b4684d40-7ee0-4904-9814-9f6245e532b9.jpg" loading="lazy">
+      <figcaption>
+        Elisabeth K., 77 Jahre, Salzburg. Seit Jahren fünf Einlagen am Tag, plötzlicher Drang, Angst, allein aus dem Haus zu gehen. „Meine Tochter arbeitet in Deutschland. Jemand kauft für mich ein. Aber niemand hat mich gefragt, warum ich nicht mehr aus dem Haus gehe. Bis Dr. Li gekommen ist.”
+      </figcaption>
+    </figure>
+
+    <div class="quote-inline">
+      „In der Früh stehe ich auf und mein erster Gedanke ist, wo die Einlage ist. Wenn keine da ist, gehe ich nicht hinaus. So sind drei Jahre vergangen. Dr. Li hat mich bei der Hand genommen, hat lange gefragt und gesagt: «Dieser Körper hat genug gearbeitet. Jetzt helfen wir ihm von innen.» Wie soll ich da nicht weinen?”
+      <span class="quote-name">— Elisabeth K., 77 Jahre</span>
+    </div>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="https://static.joxi.pro/1795089120571-3070e744-9e01-43bc-af69-be3891474f20.jpg" loading="lazy">
+      <figcaption>
+        Gertrude S., 65 Jahre, Innsbruck, pensionierte Lehrerin. Drei Jahre lang kam die Blasenentzündung alle zwei bis drei Monate, und im letzten halben Jahr half auch das Antibiotikum nicht mehr. „Im Krankenhaus hat man mir eine Biopsie vorgeschlagen. Mit 65 hat man mir gesagt, es könnte Krebs sein — wegen der jahrelang unbehandelten Entzündung.”
+      </figcaption>
+    </figure>
+
+    <p><b>Das sind die Zeichen, denen Dr. Li Wei in fast jedem Gespräch begegnet ist — und die Tausende Österreicherinnen nach dem 45. Lebensjahr dem Alter zuschreiben:</b></p>
+    <ul>
+      <li>Ein paar Tropfen Harn beim Lachen, Husten, Niesen — oder wenn Sie das Enkelkind hochheben;</li>
+      <li>Plötzlicher, gebieterischer Drang, der wie ein Blitz kommt — man hält es keine zwei Minuten aus;</li>
+      <li>Vier bis acht Inkontinenzeinlagen am Tag und Kosten, die von Monat zu Monat steigen;</li>
+      <li>Nachts drei- bis fünfmal aufstehen — und das Gefühl, dass „noch etwas drinnen geblieben ist”;</li>
+      <li>Vier bis sechs Blasenentzündungen im Jahr: Brennen beim Wasserlassen, trüber Harn mit unangenehmem Geruch;</li>
+      <li>Ein Antibiotikum, das eine Woche hilft und nach drei Monaten nicht mehr wirkt;</li>
+      <li>Ständige Angst vor dem Geruch — Ersatzwäsche in der Tasche, immer dunkle Kleidung;</li>
+      <li>Reisen, Hochzeiten und Feiern danach planen, wo die Toilette ist;</li>
+      <li>Trockenheit, Brennen und Unbehagen beim intimen Zusammensein;</li>
+      <li>Erschöpfung und schlechter Schlaf, Jahr für Jahr.</li>
+    </ul>
+
+    <p>
+      Jedes Symptom ist ein Zeichen. Und nach dem 45. bis 50. Lebensjahr führt ihr Ignorieren zu einem einzigen Ende:
+      <b class="red-txt">DÜNNE SCHLEIMHAUT, STÄNDIGE ENTZÜNDUNG, OPERATIVES NETZ — ODER DIE WINDEL.</b>
+    </p>
+
+    <h2>
+      „Ich habe meiner Großmutter in den Bergen ein Versprechen gegeben. Mit 30 habe ich es nach Europa gebracht.”
+      <span>Wie eine Formel, die sieben Generationen lang mündlich weitergegeben wurde, mit Dr. Li Wei in die Labore des Wiener Biomedizinischen Instituts kam</span>
+    </h2>
+
+    <figure>
+      <img class="img-card" src="images/1784790332339-f820d7bd-69f2-466b-8342-0945720264d0.jpg" loading="lazy">
+      <figcaption>
+        Dr. Li Wei im Labor des Wiener Instituts — das Familienbuch aufgeschlagen, neben modernen Reagenzgläsern. „Die österreichischen Kollegen haben die Strenge gebracht. Ich habe gebracht, was meine Großmutter in den Bergen gesammelt hat. Daraus ist etwas geworden, wofür sie sich — glaube ich — nicht schämen müsste.”
+      </figcaption>
+    </figure>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — In meinem Dorf, in der Nähe von Lijiang, trinken die Frauen jedes Frühjahr einen säuerlichen Aufguss aus roten Beeren, kochen den ganzen Sommer Tee aus roten Blüten und kauen Salbeiblätter am Feuer. Das Bergquellwasser ist schwer, reich an Mineralien. Meine Großmutter sagte: „Die saure Beere lässt den Erreger nicht anhaften. Die rote Blüte spült den Weg. Und ohne die saure Frucht gibt es keine Festigkeit im Gewebe.” Und im Familienbuch steht geschrieben, wie viel, wann und womit.
+    </p>
+    <p>
+      In Wien haben wir getan, was meine Großmutter nicht konnte: Wir haben es überprüft. 11 Monate Untersuchung. 2100 Analysen. Die chinesischen Pflanzen des alten Rezepts haben wir durch europäische ersetzt — durch solche, die hier jede Frau kennt und die in Europa hundertfach untersucht wurden. Wir haben sie in einer Portion zusammengefasst, im genauen Verhältnis und nach europäischem Standard, damit die Dosis jeden Abend dieselbe ist.
+    </p>
+
+    <div class="heritage-note">
+      „Meine Großmutter sagte: <b>«Ein Heiler, der das Geheimnis für sich behält, ist kein Heiler. Er ist ein Sammler.»</b><br>Diese Formel ist meine Antwort, 25 Jahre nach ihrer Lektion in den Bergen.”
+    </div>
+
+    <div class="recept">
+      <p><b>Die Formel von Dr. Li Wei, in Wien standardisiert, enthält:</b></p>
+      <ul class="my-ul-0-green size1">
+        <li><b>Extrakt der amerikanischen Cranberry, 300 mg — „der Hüter des Tores”</b>
+          <font>Die Proanthocyanidine lassen krankmachende Bakterien nicht an der Blasenwand anhaften. Das ist kein Antibiotikum: Es zerstört nicht alles ohne Unterschied, sondern verhindert nur das Anhaften, sodass die Bakterien auf natürlichem Weg mit dem Harn ausgeschieden werden</font>
+        </li>
+        <li><b>Hibiskusextrakt, 200 mg — „das Spülen des Weges”</b>
+          <font>Anthocyane und Fruchtsäuren des Hibiskus säuern den Harn leicht an und erschweren die Vermehrung von Bakterien; sie helfen der Blase, sich vollständig zu entleeren, sodass sich im Restharn nichts entwickeln kann</font>
+        </li>
+        <li><b>Salbeiextrakt, 100 mg — „die Beruhigung der Schleimhaut”</b>
+          <font>Salbei wird in der europäischen Volksmedizin seit Jahrhunderten als mildes antiseptisches und zusammenziehendes Mittel verwendet; er beruhigt die gereizte Blasenschleimhaut und mildert Brennen und ständigen Drang</font>
+        </li>
+        <li><b>Vitamin C, 80 mg — „die Festigkeit des Gewebes”</b>
+          <font>Ohne Vitamin C kann der Körper kein Kollagen bilden — genau jenes Kollagen, das den Beckenboden und die Blasenwand hält. Es deckt 100 % der empfohlenen Tagesdosis und unterstützt die normale Funktion des Immunsystems</font>
+        </li>
+      </ul>
+    </div>
+
+    <p>
+      Für die Formel wird die Cranberry in jenen wenigen Herbstwochen geerntet, in denen der Gehalt an Proanthocyanidinen am höchsten ist, und rasch verarbeitet. Hibiskusblüte und Salbeiblatt werden ebenfalls nur in ihrer Saison geerntet. Genau deshalb produziert die Pharmaindustrie die Formel nicht in Masse: Der Rohstoff hängt von der Saison ab, nicht von der Bestellung.
+    </p>
+
+    <h2>
+      So ist Cy-Relief entstanden — das Erbe einer chinesischen Familie, nach Europa gebracht für jene Frauen, die das System vergessen hat
+    </h2>
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Den Namen haben wir gemeinsam mit dem Institut für den europäischen Markt gewählt — kurz und in jeder Sprache verständlich. Die Form habe ich gewählt. Im Dorf dauert die Beerensaison drei, vier Wochen. Die Quelle gibt es nur in den Bergen. Jede isst nach Gefühl — die eine eine Handvoll, die andere zwei Beeren. Hier gibt es keine Saison, die endet, und kein „nach Gefühl”: Jede Kapsel ist gleich, das ganze Jahr.
+    </p>
+    <p>
+      Zwei Kapseln täglich, abends vor dem Schlafengehen, mit etwas Wasser. Eine Packung enthält 10 Kapseln — das sind fünf Tage, und eine volle Kur von 30 Tagen bedeutet sechs Packungen. Ohne synthetische Zusätze. Kein Antibiotikum und kein Hormon — belastet Magen, Leber und Nieren nicht und kann daher wochenlang eingenommen werden.
+    </p>
+
+    <img alt="Cy-Relief" src="https://static.joxi.pro/1795092237496-331347c3-70ea-41f0-8fe6-61d2249ab2f1.jpg"
+      style="margin:0 auto;display:block;max-width:420px;width:100%;margin-top:22px;margin-bottom:22px" loading="lazy">
+
+    <p class="pachino-ramka2">
+      Cy-Relief verbindet das Erbe der traditionellen chinesischen Medizin (7 Generationen in einer Heilerfamilie) mit modernen europäischen Reinheits- und Dosierungsstandards (Wiener Institut). Die Formel wirkt an vier Stellen zugleich — auf die Blasenschleimhaut, auf den Säuregrad des Harns, auf die Beruhigung der Reizung und auf das Kollagen des Beckenbodens. Und das Wichtigste: Sie wirkt auch mit 70, 80, 85 Jahren.
+    </p>
+
+    <h2>
+      4 Mechanismen, mit denen Cy-Relief Blase und Beckenboden pflegt — in jedem Alter
+    </h2>
+
+    <div class="obertk512">
+      <h1>Die 4 Hauptwirkungen von „Cy-Relief”:</h1>
+      <div class="block-offer-actions-block">
+        <ol>
+          <li>
+            <font>Ablösen der Erreger — Vorbeugung der Blasenentzündung</font>
+            <span>In den ersten Tagen verhindern die Proanthocyanidine der Cranberry, dass sich Erreger an der Blasenwand festsetzen. Brennen und häufiger Drang beginnen nachzulassen, die Entzündung kehrt seltener zurück.</span>
+          </li>
+          <li>
+            <font>Spülen des Weges und Ansäuern des Harns</font>
+            <span>Hibiskus säuert den Harn leicht an und hilft der Blase, sich vollständig zu entleeren — das tut weder eine Einlage noch ein Antibiotikum. Deshalb braucht es eine Kur: Die Schleimhaut beruhigt sich nicht an einem Tag. Innerhalb von drei Wochen sinkt die Zahl der nächtlichen Toilettengänge im Schnitt um einen.</span>
+          </li>
+          <li>
+            <font>Beruhigung der gereizten Schleimhaut</font>
+            <span>Salbei beruhigt die gereizte Blasenschleimhaut und mildert Brennen und ständigen Drang. Das Gewebe beruhigt sich nicht an einem Tag, aber die Besserung ist von Woche zu Woche messbar.</span>
+          </li>
+          <li>
+            <font>Kollagen und langfristiger Schutz</font>
+            <span>Vitamin C ist notwendig für die Bildung von Kollagen, das den Beckenboden und die Blasenwand hält. Nach der vollen Kur arbeiten Blase und Schließmuskel wieder selbstständig — ohne Einlage und ohne neue Runde Antibiotika.</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <h2>
+      „Die Ergebnisse der Wiener Untersuchungen haben sogar meine europäischen Kollegen überrascht”
+      <span>Klinische Untersuchung an 2340 Frauen zwischen 45 und 86 Jahren, koordiniert vom Wiener Biomedizinischen Institut</span>
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Wir haben die Untersuchung auf ganz Österreich ausgeweitet, auf 2340 Frauen — Wien, Graz, Linz, Klagenfurt, Salzburg, Innsbruck. Frauen, deren Zustand jahrelang mit Einlage und Antibiotikum „gehalten” wurde, zwischen 45 und 86 Jahren. Die Ergebnisse haben sogar übertroffen, was ich in Yunnan gesehen habe — wahrscheinlich, weil die Dosis hier genau ist, im Dorf aber von Handvoll zu Handvoll schwankte.
+    </p>
+
+    <div class="table-block">
+      <h1 class="title_h1">
+        Ergebnisse der klinischen Untersuchungen „Cy-Relief” — Teilnehmerinnen: 2340 Frauen, 45–86 Jahre
+      </h1>
+      <table class="table">
+        <tbody>
+          <tr>
+            <td class="one">Ende des Harnverlusts beim Husten und Lachen</td>
+            <td class="two">96,2 %</td>
+          </tr>
+          <tr>
+            <td class="one">Ende des plötzlichen, gebieterischen Drangs</td>
+            <td class="two">94,7 %</td>
+          </tr>
+          <tr>
+            <td class="one">Weniger nächtliche Toilettengänge</td>
+            <td class="two">98,1 %</td>
+          </tr>
+          <tr>
+            <td class="one">Seltenere Blasenentzündungen</td>
+            <td class="two">87,3 %</td>
+          </tr>
+          <tr>
+            <td class="one">Ende von Brennen und Unbehagen beim Wasserlassen</td>
+            <td class="two">91,5 %</td>
+          </tr>
+          <tr>
+            <td class="one">Weniger Gefühl des ständigen Drangs</td>
+            <td class="two">89,4 %</td>
+          </tr>
+          <tr>
+            <td class="one">Besserer Tonus des Beckenbodens</td>
+            <td class="two">93,8 %</td>
+          </tr>
+          <tr>
+            <td class="one">Vollständige Rückkehr von Kraft und Energie</td>
+            <td class="two">95,6 %</td>
+          </tr>
+          <tr>
+            <td class="one">Ende des nächtlichen Aufwachens gegen 3 Uhr</td>
+            <td class="two">97,0 %</td>
+          </tr>
+          <tr>
+            <td class="one">Wiederherstellung des normalen Schlafs</td>
+            <td class="two">94,3 %</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>
+      „Cy-Relief saugt nicht nur auf — es baut das Gewebe selbst wieder auf”
+      <span>Jede Frau nach dem 45. Lebensjahr, die die ersten Zeichen spürt, kann sich Jahre voller Einlagen, Antibiotika und Scham ersparen.</span>
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Die Mindestkur dauert 30 Tage, also sechs Packungen zu 10 Kapseln. Wenn der Zustand schon Jahre andauert, können auch 2–3 Monate nötig sein. In jedem Fall werden zuerst die nächtlichen Toilettengänge seltener, dann bleibt der plötzliche Drang aus, und die Zahl der Einlagen sinkt allmählich.
+    </p>
+    <p>
+      <b class="red-txt">
+        In zwei Jahren in Österreich habe ich 80-jährige Frauen wieder ohne Einlage auf den Markt gehen sehen. Frauen, die jahrelang ihren Tag nach den Toiletten geplant haben, schlafen wieder durch, reisen, nehmen die Enkelkinder auf den Schoß, ziehen helle Kleider an. Und jedes Mal — Freudentränen bei jenen, die das System vergessen hat. Meine Großmutter wäre stolz.
+      </b>
+    </p>
+
+    <center>
+      <p><b>
+          Dank der Formel von Dr. Li Wei haben mehr als 12 000 Frauen in Österreich etwas für die Gesundheit ihrer Blase getan.
+        </b></p>
+    </center>
+
+    <div id="overlay" style="display:none;opacity:0"></div>
+    <div id="popup3" style="display:none;opacity:0;transform:translate(-50%,-50%) scale(0.8)"></div>
+
+    <h2>
+      Warum gibt es Cy-Relief nicht in den Apotheken? Und wie kommt man dazu?
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>Die Herstellung von Cy-Relief hängt von der Herbsternte der Cranberry und von der saisonalen Ernte von Hibiskus und Salbei ab — die Rohstoffe werden nicht industriell angebaut. Das Wiener Institut stellt pro Quartal nur eine begrenzte Menge her. Wir können die Nachfrage ganz Europas nicht decken.</p>
+    <p>Es braucht mindestens 2–3 Jahre, bis Cy-Relief in die österreichischen Apotheken kommt. Bis dahin wird das Produkt ausschließlich online vertrieben, im Rahmen von Unterstützungsprogrammen, die zweimal im Jahr geöffnet werden. In diesen Programmen kann der Rabatt bis zu 50 % erreichen — was für Pensionistinnen in Österreich entscheidend ist, genau für jene, für die die Formel überhaupt nach Europa gebracht wurde.</p>
+    <p>
+      Bitte: VERSÄUMEN SIE DAS UNTERSTÜTZUNGSPROGRAMM NICHT. Nicht nur für sich selbst — sondern auch für Ihre Mutter, Ihre Großmutter, für nahe Menschen, die vielleicht jeden Abend mit einer Einlage ins Bett gehen und schweigen. In meinem Dorf wäre es eine Schande gewesen, wenn eine Frau damit allein bleibt. Seien Sie diejenige, die diese Schande zurückweist.
+    </p>
+
+    <p class="red-txt"><b>Für die Bestellung verwenden Sie das Formular unten.</b></p>
+
+    <h2>
+      Letzte Gelegenheit, Cy-Relief noch heuer zu bekommen — für sich selbst oder für einen nahen Menschen, der still leidet
+    </h2>
+
+    <img alt="Cy-Relief" src="https://static.joxi.pro/1793001231752-fe74e93e-a0fd-4005-ad19-553025aacd99.jpg"
+      style="margin:0 auto;display:block;max-width:500px;width:100%;margin-top:26px;margin-bottom:22px" loading="lazy">
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Gemeinsam mit dem Institut ist es uns gelungen, 20 000 Packungen ausschließlich für die Leserinnen dieses Portals zu reservieren. Jede Österreicherin über 45 kann einen Rabatt von bis zu 50 % bekommen, das Programm
+      <span>
+        <script>dtime_nums(0, true)</script>
+      </span> endet an diesem Tag.
+    </p>
+
+    <p>Warten Sie nicht, bis die Einlage zum Alltag wird. Bis Ihnen „das Alter” die Hochzeiten, die Sponsionen und die Enkelkinder nimmt. Die Wirkung von Cy-Relief summiert sich — nach der vollen Kur genügt eine Kur im Jahr zur Vorbeugung.</p>
+
+    <p>Geben Sie Ihren Namen und Ihre Telefonnummer an. Eine Beraterin des Wiener Instituts ruft Sie an, wählt das Programm aus, das zu Ihrem Zustand passt, und organisiert die Zustellung innerhalb von 2–3 Werktagen per Kurier oder Post, direkt an die angegebene Adresse, in völlig neutraler Verpackung.</p>
+
+    <p><b>Mit Respekt — Dr. Li Wei. Passen Sie auf jene auf, die Sie lieben. Manchmal brauchen sie nur das Wissen, dass Sie sie nicht vergessen haben.</b></p>
+
+    <p class="pachino-ramka">
+      <span class="ramka-title">Aktualisiert: <span>
+          <script>dtime_nums(-3, true)</script>
+        </span>:</span>
+      Wegen des enormen Interesses und der Medienresonanz kann der Vorrat schneller zu Ende gehen als vorgesehen! Heute —
+      <font><span>
+          <script>dtime_nums(-1, true)</script>
+        </span> — ist der letzte Tag des Programms</font> oder solange der reservierte Vorrat reicht.
+    </p>
+    <center><img src="images/product.png?=v1" style="max-width:200px;" loading="lazy"></center><br>
+    <center>
+      <p class="noclose-cta red-txt">
+        Achtung! Schließen und aktualisieren Sie die Seite nicht, sonst wird die für Sie reservierte Cy-Relief-Packung einer anderen Person angeboten!
+      </p>
+      <span class="pre-cta">
+        Sie können das Angebot nutzen — Ihr Platz ist reserviert:
+        <span class="nowrap">Nr. <font class="number-me"
+            style="border-bottom:2px solid var(--color-danger);font-weight:700">19974</font></span>
+      </span>
+    </center>
+    <span id="form"></span>
+    <span id="oneform"></span>
+    <div class="pachinoform">
+      <div class="pachinoform_title">
+        <div class="pachinoform_title_logo">
+          <img alt="" src="images/56d9b0017d1d_d58505c9.png" loading="lazy">
+        </div>
+        <div class="pachinoform_title_text">
+          <b>Offizielles Bestellformular</b>
+          Nr. <font class="number-me nowrap">19974</font> / <font class="nowrap">20 000</font>
+        </div>
+      </div>
+      <div class="pachinoform_order">
+        Um den <b>Rabatt von 50 %</b> zu nutzen, geben Sie Ihren Namen und Ihre Telefonnummer in die Felder unten ein und drücken Sie die Schaltfläche „JETZT BESTELLEN”.
+      </div>
+      <div class="pachinoform_value">
+        Auf Lager:
+        <span class="blc-pck">
+          <strong class="pachinoform_value_current left-pack">26</strong>
+          <strong class="pachinoform_value_total"> / 20 000</strong>
+        </span>
+      </div>
+      <div class="pachinoform_price">
+        <div class="pachinoform_price_old"><span class="price_old">98 EUR</span></div>
+        <div class="pachinoform_price_new"><span class="price_main">49 EUR</span></div>
+      </div>
+      <form action="/order.php" method="post">
+       <input type="hidden" name="fbpx" value="{fbpx}">
+        <input type="hidden" name="utm_code" value="{subid}">
+        <input type="hidden" name="cid" value="{campaign_id}">
+        <input type="hidden" name="sid" value="5330">
+        <input type="hidden" name="hash" value="{hash}">
+        <input type="hidden" name="country" value="AT">
+        <div class="name-input">
+          <label for="name-input">Name</label>
+          <input autocomplete="name" id="name-input" name="name" placeholder="Ihr Name" required="" type="text"
+            value="">
+        </div>
+        <div class="phone-input">
+          <label for="phone-input">Telefon</label>
+          <input autocomplete="tel" id="phone-input" maxlength="20" name="phone" pattern="^[\-+() 0-9]{8,20}$"
+            placeholder="Ihre Telefonnummer" required="" type="tel" value="">
+        </div>
+        <button class="button-submit" type="submit">JETZT BESTELLEN</button>
+      </form>
+      <div class="pachinoform_footer">
+        ✔️ Die Zustellung erfolgt per Kurier oder Post<br> direkt an die angegebene Adresse
+        <br>
+        <img alt="" src="images/b0110a32ff2e_8322b1b5.png" style="width:auto" loading="lazy">
+      </div>
+    </div>
+
+    <!-- COMMENTS SECTION -->
+    <div class="comments comments-fb" id="pluginComments">
+      <div class="comments__header">
+        <div class="comments__left-box">
+          <p class="comments__header-title" style="color: #fff!important;">KOMMENTARE</p>
+        </div>
+      </div>
+
+      <div class="comments__item-list">
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7da17fc86c6c_2f1260d0.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Maria Gruber</p>
+              <p class="startdate" daysago="8" format="day/month/year">
+                <script>dtime_nums(-8, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich habe geweint, während ich diesen Text gelesen habe. Meine Mutter ist 71, lebt allein in Wiener Neustadt und braucht seit zwei Jahren fünf Einlagen am Tag — von ihrer Pension. Ich bin in Deutschland. Heute in der Früh habe ich ihr Cy-Relief bestellt. Ich hoffe, das Erbe der Familie Li erreicht auch meine Mutter.</p>
+          </div>
+        </div>
+
+        <div id="first-comment">
+          <div class="comments__item">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy" src="images/8ba73d45c164_4ede289a.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Helene Wagner</p>
+                <p class="startdate" daysago="7" format="day/month/year">
+                  <script>dtime_nums(-7, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Letzten Freitag habe ich Cy-Relief bekommen. Abends zwei Kapseln, vor dem Schlafengehen. Nach 5 Tagen bin ich nachts nur einmal aufgestanden, und in der Früh war mein erster Gedanke nicht die Einlage. Ehrlich, ich bin fassungslos. Ein 30-jähriger Chinese hat mein Leben verändert.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/fa7f61c1431c_7946ff6c.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Anna Steiner</p>
+              <p class="startdate" daysago="6" format="day/month/year">
+                <script>dtime_nums(-6, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich bin 69. Vier Jahre habe ich mich nicht getraut, laut zu lachen — zuerst ist es nur beim Husten gegangen, dann auch im Gehen. Vier Blasenentzündungen im Jahr, jedes Mal ein stärkeres Antibiotikum. Nach 3 Wochen Cy-Relief sind die plötzlichen Dränge weg, ich bin auf eine Einlage am Tag umgestiegen. Ich gehe allein auf den Markt, ich koche. Ich habe mein Leben zurück. Danke Dr. Li und seiner Großmutter.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/dcc5cfe80d60_5aa7f8f7.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Franz Mayer</p>
+              <p class="startdate" daysago="5" format="day/month/year">
+                <script>dtime_nums(-5, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich schreibe im Namen meiner Frau. Jahrelang ist sie jede Nacht viermal aufgestanden, und alle drei Monate kam das nächste Antibiotikum. Der Arzt hat nur gesagt: „Das sind die Wechseljahre.” Wir haben uns für Cy-Relief entschieden. Nach 5 Wochen steht sie nachts einmal auf, und seit drei Monaten hatte sie keine Entzündung.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/bcbe20e0b5d2_b241da99.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Josef Berger</p>
+              <p class="startdate" daysago="5" format="day/month/year">
+                <script>dtime_nums(-5, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich habe 3 Packungen bestellt — für meine Frau, meine Schwiegermutter und meine Schwester, die allein am Land lebt und im Bus schon schaut, wo die Toilette ist. Wir können sie nicht oft besuchen, aber wenigstens können wir ihnen schicken, was sie brauchen.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1786550091338-a57ba67c-4aa1-47be-a85a-c2b24cab4a00.webp">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Andrea Moser</p>
+              <p class="startdate" daysago="4" format="day/month/year">
+                <script>dtime_nums(-4, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich überlege, es meiner Mutter zu bestellen. Sie ist 78, lebt allein — sieben Einlagen am Tag, ständige Blasenentzündung, sie traut sich nicht mehr aus dem Haus. Kann Cy-Relief auch in diesem Alter helfen?</p>
+          </div>
+        </div>
+
+        <div class="comm-obert-reply">
+          <div class="comments__item reply">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1786549699077-8d3f5574-7d05-437d-b2d8-88a86e73bfb5.webp">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Johanna Fuchs</p>
+                <p class="startdate" daysago="4" format="day/month/year">
+                  <script>dtime_nums(-4, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Andrea, meine Mutter ist 82! Jahrelang Einlage, nächtliches Aufstehen, die Angst, dass es geht. Zwei Monate Cy-Relief — jetzt geht sie allein auf den Markt und nimmt keine Ersatzwäsche mehr mit. Ich übertreibe nicht. Bestell es ohne zu zögern.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comm-obert-reply">
+          <div class="comments__item reply">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1786545123214-b125c78a-f76c-451f-8d70-22730ee77507.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Rosa Leitner</p>
+                <p class="startdate" daysago="3" format="day/month/year">
+                  <script>dtime_nums(-3, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Andrea, bestell ruhig. Ich hatte mit 78 schon aufgegeben — acht Einlagen am Tag, und die Ärzte haben nur „das Alter” gesagt und ein Netz angeboten. Cy-Relief hat mir die Ruhe zurückgegeben. Deine Mutter braucht das mehr, als du glaubst.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/d61700bc0961_28c03d39.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Katharina Weber</p>
+              <p class="startdate" daysago="3" format="day/month/year">
+                <script>dtime_nums(-3, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Seit einer Woche nehme ich es. Nachts wache ich nicht mehr um 3 auf. Der plötzliche Drang hat nachgelassen, das Brennen ist weg. Ich habe auch für meine 73-jährige Nachbarin bestellt. Dr. Li, danke!</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7db2eed8e880_6ecfd92a.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Theresia Baumgartner</p>
+              <p class="startdate" daysago="2" format="day/month/year">
+                <script>dtime_nums(-2, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Mit 68 habe ich geglaubt, ich kann nicht zur Sponsion meiner Enkelin gehen — ich habe nicht gewusst, wo die Toilette sein wird. Cy-Relief hat alles verändert — nach 4 Wochen bin ich die ganze Feier gesessen, und danach sind wir noch Eis essen gegangen.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1789399775531-3de4abab-b5e2-44ff-a460-ed002b160734.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Herta Schwarz</p>
+              <p class="startdate" daysago="2" format="day/month/year">
+                <script>dtime_nums(-2, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich bin 82. Im Vorjahr habe ich mich nicht mehr in den Bus getraut — bei jedem Rucken ist es gegangen. Die Kinder haben von Windeln gesprochen. Ohne große Hoffnung habe ich Cy-Relief probiert. Und es wirkt! Ich gehe allein auf den Markt.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7099c502f996_b89c4cc9.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Robert Pichler</p>
+              <p class="startdate" daysago="1" format="day/month/year">
+                <script>dtime_nums(-1, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Meine Frau ist nicht mehr aus dem Haus gegangen — Einlage, Scham und jeden Herbst eine neue Entzündung. Ich habe Cy-Relief mit Rabatt bestellt. Nach 4 Wochen ist sie gestern allein auf den Markt gegangen und mit Blumen zurückgekommen.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/47a8cb9cf088_09555b8e.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Elfriede Huber</p>
+              <p class="startdate" daysago="1" format="day/month/year">
+                <script>dtime_nums(-1, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich habe 4 Packungen bestellt — für meine Mutter, meine Schwiegermutter und 2 für mich (mit 55 geht es bei mir auch, wenn ich lache, nach zwei Geburten). Die Geschichten im Text haben mich erschüttert. In der Familie haben alle nur Einlagen gekauft, und niemand hat darüber geredet.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/f021e0a36f8b_7c282874.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Beatrix Neumann</p>
+              <p class="nowdate" daysago="0" format="day/month/year">
+                <script>dtime_nums(0, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich habe Cy-Relief bekommen — der Kurier hat es in 2 Tagen gebracht, in neutraler Verpackung, die Nachbarn haben nichts gesehen. Ich habe es schon meiner Mutter gegeben, die allein in Graz lebt. Ich hoffe von Herzen, dass es hilft. Den Text schicke ich auch meiner Schwester.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1789399950254-ac76458f-9319-41c4-a702-201c564764df.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Paula Ebner</p>
+              <p class="nowdate" daysago="0" format="day/month/year">
+                <script>dtime_nums(0, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich habe Cy-Relief in den Apotheken gesucht — es gibt es noch nicht. Man hat mir erklärt, dass es in Wien in kleinen Serien hergestellt wird, aus der Herbsternte der Cranberry. Ich hoffe, es ist noch da. Meine Schwiegermutter lebt seit Jahren mit Einlage und Antibiotikum.</p>
+          </div>
+        </div>
+
+        <div class="custom-commetns-container"></div>
+
+        <a style="text-decoration: none;">
+          <div class="form-container">
+            <form class="custom-form" id="custom-form">
+              <div class="custom-form__top-field">
+                <div class="custom-form__ava-block">
+                  <input disabled="" class="custom-form__ava-input sf-hidden" id="avatar" name="avatar" type="file"
+                    value="">
+                  <label class="custom-form__ava-label"><span class="custom-form__ava-label_red-text">*</span>Avatar hinzufügen</label>
+                </div>
+                <input disabled="" class="custom-form__name" placeholder="Ihr Name" required="" type="text" value="">
+              </div>
+              <textarea disabled="" class="custom-form__message" placeholder="Ihr Kommentar"
+                required=""></textarea>
+              <div class="custom-form__bottom-field">
+                <div class="custom-form__photo-block">
+                  <input disabled="" class="custom-form__photo-input sf-hidden" id="photo" type="file" value="">
+                  <label class="custom-form__photo-label" for="photo">Foto hinzufügen</label>
+                </div>
+                <button disabled="" class="custom-form__btn">SENDEN</button>
+              </div>
+            </form>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+  </main>
+
+  <div class="trust-strip">
+    <div class="trust-item"><span class="trust-item-icon">❦</span> 100 % natürliche Formel</div>
+    <div class="trust-item"><span class="trust-item-icon">✚</span> 7 Generationen · Yunnan</div>
+    <div class="trust-item"><span class="trust-item-icon">◈</span> Standardisiert in Wien</div>
+    <div class="trust-item"><span class="trust-item-icon">✈</span> Lieferung in 2–3 Tagen</div>
+    <div class="trust-item"><span class="trust-item-icon">✓</span> Rezeptfrei</div>
+  </div>
+
+  <footer class="clinical-footer">
+    © Europäische Medizinische Chronik — redaktionell geprüft ·
+    <script>dtime_nums(0, true)</script><br>
+    Die veröffentlichten Angaben dienen der Information und ersetzen keine individuelle ärztliche Beratung.<br>
+    Die Formel Cy-Relief® wurde vom Wiener Biomedizinischen Institut entwickelt und wird nach dem traditionellen Rezept der Familie Li aus Yunnan hergestellt.
+  </footer>
+
+  <div class="ffl ffl__anim sf-hidden" data-name="div-gc0zvidej" style="display:block"></div>
+
+  <script async="">
+    const LAZY = document.querySelectorAll('img');
+    for (let i = 0; i < LAZY.length; i++) { LAZY[i].setAttribute('loading', 'lazy'); }
+  </script>
+
+  <script>
+    $("a").on("touchend, click", function (e) {
+      e.preventDefault();
+      $('body,html').animate({ scrollTop: $('#oneform').offset().top }, 400);
+    });
+  </script>
+
+  <script>
+    $('[name="name"]').on("input", function () {
+      var val = $(this).val();
+
+      var cleaned = val
+        .replace(/[^\p{L}\s]/gu, "")
+        .replace(/^\s+/, "")
+        .replace(/\s\s+/, " ");
+
+      var parts = cleaned.split(" ");
+      if (parts.length > 2) {
+        cleaned = parts[0] + " " + parts[1];
+      }
+
+      $(this).val(cleaned);
+    });
+
+    $('[name="name"]').on("change blur", function () {
+      $(this).val($(this).val().trim());
+    });
+
+    $('[name="phone"]').on("input change", function (e) {
+      var val = $(this).val();
+      $(this).val(val.replace(/\D/g, ""));
+      $(e.currentTarget).attr("pattern", "[0-9]{6,}");
+    });
+  </script>
+  	<p style="opacity: 0;">{_box:2sHZz2rc}</p>
+</body>
+
+</html>

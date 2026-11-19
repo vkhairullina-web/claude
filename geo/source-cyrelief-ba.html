@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="bs"   data-scrapbook-create="20260806193832030">
+
+<head>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" referrerpolicy="no-referrer"></script>
+  <style>
+    body {
+      transition: opacity ease-in 0.2s;
+    }
+
+    body[unresolved] {
+      opacity: 0;
+      display: block;
+      overflow: hidden;
+      position: relative;
+    }
+  </style>
+ 
+  <meta charset="UTF-8">
+
+  <title>„Moja nana je govorila: tijelo ne zna govoriti, ali ako ga saslušaš, pokazat će ti gdje je počela upala.” — sedmi ljekar 175 godina stare kineske dinastije donio je u Bosnu i Hercegovinu formulu za žensku slabu bešiku</title>
+
+  <meta content="IE=edge" http-equiv="X-UA-Compatible">
+  <meta content="no-cache" http-equiv="Cache-Control">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="telephone=no" name="format-detection">
+  <meta content="no-referrer" name="referrer">
+  <meta content="noindex, nofollow" name="robots">
+
+  <link rel="icon" href="images/product.png?=v1">
+  <link rel="stylesheet" href="css/0f48de1ccc38_58d8bbf1.css">
+  <link rel="stylesheet" href="css/27383201384e_bc2110dc.css">
+  <link rel="stylesheet" href="css/457a226dba67_c1df1ff6.css">
+  <link rel="stylesheet" href="css/710e8f4e4d09_c70f68a4.css">
+  <link rel="stylesheet" href="css/9239fd85eb2b_866a2cbe.css">
+
+  <script src="js/jquery.min.js" referrerpolicy="no-referrer"></script>
+  <script src="js/dtime.js"></script>
+  <style id="rose-accent">
+    :root{
+      --color-primary:#c4737f;
+      --color-primary-dark:#a3545f;
+      --color-primary-light:#fbeef1;
+      --color-accent:#e0a0ac;
+      --color-accent-light:#fbe8ec;
+      --color-on-dark:#fdf2f4;
+      --color-bg-alt:#fbeef1;
+      --color-bg-soft:#fdf6f8;
+      --color-border:#f0d8de;
+      --color-border-soft:#f7e7eb;
+    }
+    main a{ color:#c0616f; }
+    a:hover{ color:#a3545f; }
+    .comments__item-replay:hover{ color:#c0616f !important; }
+    .comments-fb .comments__item.reply{ background:#fbeef1; }
+    .masthead-emblem svg circle[stroke="#1e4d8b"],
+    .masthead-emblem svg path[stroke="#1e4d8b"]{ stroke:#c4737f; }
+    .masthead-emblem svg circle[stroke="#2b7ec7"],
+    .masthead-emblem svg path[stroke="#2b7ec7"],
+    .masthead-divider-line svg path[stroke="#2b7ec7"]{ stroke:#e0a0ac; }
+    .masthead-emblem svg text[fill="#0d2f5a"]{ fill:#a3545f; }
+    .masthead-emblem svg text[fill="#435168"]{ fill:#9c7a80; }
+    /* в css ленда два правила main img подряд: 100% и 700px — побеждает 700px,
+       из-за чего на телефоне картинки вылезают за экран */
+    main img{ max-width:100%!important; height:auto!important; }
+  </style>
+  <style id="readable">
+    /* читабельность: крупнее, темнее, без курсива в длинных кусках */
+    html{ -webkit-text-size-adjust:100%; }
+    body{ color:#141414!important; }
+    main p, main li, .main-subtitle, .bg-image-caption,
+    .pachino-ramka312 .obertka-1, .pachino-ramka2, .pachino-ramka,
+    .comments__item-content, .doc-block p{
+      font-size:21px!important; line-height:1.62!important; color:#141414!important;
+      font-style:normal!important; }
+    main ul li{ margin-bottom:12px!important; }
+    .main-subtitle{ font-size:22px!important; }
+    .recept li b, .obertk512 li font{
+      font-size:22px!important; line-height:1.4!important; color:#8e2f3c!important;
+      font-style:normal!important; display:block!important; margin-bottom:6px!important; }
+    .recept li font, .obertk512 li span{
+      font-size:20px!important; line-height:1.6!important; color:#1c1c1c!important;
+      font-style:normal!important; display:block!important; }
+    .recept li, .obertk512 li{ margin-bottom:20px!important; }
+    figcaption{ font-size:19px!important; line-height:1.55!important; color:#1c1c1c!important;
+      font-style:normal!important; }
+    .quote-inline{ font-size:21px!important; line-height:1.6!important; color:#141414!important;
+      font-style:normal!important; }
+    .quote-name{ font-size:18px!important; color:#8e2f3c!important; font-style:normal!important; }
+    main h2{ font-size:27px!important; line-height:1.3!important; color:#8e2f3c!important; }
+    main h2 span{ font-size:19px!important; line-height:1.5!important; color:#2b2b2b!important;
+      font-style:normal!important; display:block!important; margin-top:8px!important; }
+    .title_h1, .head-one-part{ color:#8e2f3c!important; }
+    .head-two-part{ font-size:21px!important; line-height:1.45!important; color:#141414!important; }
+    .table .one{ font-size:19px!important; line-height:1.45!important; color:#141414!important; }
+    .table .two{ font-size:21px!important; font-weight:800!important; color:#1d6b33!important; }
+    .table td{ padding:14px 10px!important; }
+    .red-txt, .noclose-cta{ color:#b02a1d!important; }
+    .heritage-note{ font-size:21px!important; line-height:1.6!important; color:#141414!important; }
+    .comments__item-name{ font-size:20px!important; color:#8e2f3c!important; }
+    .comments__item .startdate, .comments__item .nowdate{ font-size:16px!important; color:#4a4a4a!important; }
+    .comments__header-title{ font-size:22px!important; }
+    .pachinoform_order, .pachinoform_value{ font-size:20px!important; line-height:1.55!important;
+      color:#141414!important; }
+    .pachinoform_title_text{ font-size:20px!important; }
+    .price_old{ font-size:22px!important; color:#5a5a5a!important; }
+    .price_main{ font-size:30px!important; }
+    .name-input label, .phone-input label{ font-size:19px!important; color:#141414!important; }
+    .pachinoform input{ font-size:20px!important; padding:15px!important; color:#141414!important; }
+    .button-submit{ font-size:22px!important; padding:18px 16px!important; }
+    .pachinoform_footer{ font-size:18px!important; color:#1c1c1c!important; }
+    .trust-item{ font-size:18px!important; color:#1c1c1c!important; }
+    .clinical-footer{ font-size:17px!important; line-height:1.55!important; color:#2b2b2b!important; }
+    .clinical-topbar{ font-size:15px!important; }
+    .tdate, .head-main-date{ font-size:18px!important; color:#2b2b2b!important; }
+    @media (max-width:600px){
+      main p, main li, .main-subtitle, .bg-image-caption, .pachino-ramka312 .obertka-1,
+      .pachino-ramka2, .pachino-ramka, .comments__item-content, .doc-block p,
+      .quote-inline, .heritage-note{ font-size:20px!important; }
+      .recept li b, .obertk512 li font{ font-size:21px!important; }
+      .recept li font, .obertk512 li span{ font-size:19px!important; }
+      main h2{ font-size:24px!important; }
+      .head-two-part{ font-size:20px!important; }
+      .table .one{ font-size:18px!important; }
+      .table .two{ font-size:20px!important; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="clinical-topbar">
+    <div class="clinical-topbar-inner">
+      <span class="clinical-topbar-item">ISSN 2734-8291</span>
+      <span class="clinical-topbar-item">Broj 48 · Godina III</span>
+      <span class="clinical-topbar-item">
+        <script>dtime_nums(-3, true)</script>
+      </span>
+      <span class="clinical-topbar-item">Evropsko izdanje</span>
+    </div>
+  </div>
+
+  <div class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-emblem" aria-hidden="true">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="30" fill="#fff" stroke="#1e4d8b" stroke-width="1.5"></circle>
+          <circle cx="32" cy="32" r="25.5" fill="none" stroke="#2b7ec7" stroke-width="0.7" stroke-dasharray="1.2,2">
+          </circle>
+          <path d="M32 11 L32 22 M26.5 16.5 L37.5 16.5" stroke="#1e4d8b" stroke-width="3" stroke-linecap="square">
+          </path>
+          <text x="32" y="41" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="15"
+            font-weight="700" fill="#0d2f5a">EO</text>
+          <path d="M14 47 L23 47 L26 42 L30 52 L34 45 L38 47 L50 47" fill="none" stroke="#2b7ec7" stroke-width="1.2"
+            stroke-linecap="round" stroke-linejoin="round"></path>
+          <text x="32" y="59" text-anchor="middle" font-family="Inter, sans-serif" font-size="4.5" fill="#435168"
+            letter-spacing="1.2">EVROPA · MMXXIII</text>
+        </svg>
+      </div>
+      <div class="masthead-brand">
+        <div class="masthead-title">Evropska medicinska hronika</div>
+        <div class="masthead-subtitle">Zdravstvena i naučna publikacija · uređuje se u Sarajevu i Londonu</div>
+      </div>
+      <div class="masthead-rubric">
+        Specijalni<br>izvještaj
+        <span class="masthead-rubric-sub">Istočnjačka medicina</span>
+      </div>
+    </div>
+    <div class="masthead-divider">
+      <div class="masthead-divider-line">
+        <svg viewBox="0 0 140 22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M0 11 L44 11 L50 11 L54 8 L58 3 L62 19 L66 8 L70 11 L96 11 L100 9 L102 13 L104 11 L140 11"
+            fill="none" stroke="#2b7ec7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="text-container"></div>
+  <div class="h1-bg split">
+    <h1 class="title_h1">
+      <span class="head-one-part">„MOJA NANA JE GOVORILA: TIJELO NE ZNA GOVORITI, ALI AKO GA SASLUŠAŠ, POKAZAT ĆE TI GDJE JE POČELA UPALA.”</span>
+      <span class="head-two-part">SA 30 GODINA, SEDMI LJEKAR 175 GODINA STARE KINESKE DINASTIJE DONIO JE U BOSNU I HERCEGOVINU FORMULU KOJA SE PRENOSI S KOLJENA NA KOLJENO — ISTU ONU ZAHVALJUJUĆI KOJOJ U PLANINSKIM SELIMA JUNANA ŽENE OD 80 GODINA I DANAS IDU NA PIJACU BEZ ULOŠKA I PRESPAVAJU CIJELU NOĆ BEZ CURENJA URINA.</span>
+    </h1>
+
+    <div class="bg-image">
+      <img alt="Dr. Li Wei — sedmi nasljednik kineske ljekarske dinastije, u porodičnoj planinskoj apoteci u Junanu"
+        src="images/1784731230320-3dfd3ffb-2686-4d26-b0c0-dd1613a3a50b.jpg" loading="lazy">
+    </div>
+    <div class="bg-image-caption">
+      Dr. Li Wei, 30 godina, u porodičnoj planinskoj apoteci u Junanu — istoj onoj u kojoj su njegovi preci kroz sedam generacija, 175 godina, pravili formulu koju je danas donio u Bosnu i Hercegovinu.
+    </div>
+    <div class="tdate head-main-date">
+      <span class="head-main-date-title">Objavljeno: </span>
+      <span class="startdate">
+        <script>dtime_nums(-3, true)</script>, 09:36
+      </span>
+    </div>
+
+    <div class="main-subtitle">
+      Kako je dr. Li Wei, sa samo 30 godina, sedmi nasljednik ljekarske porodice iz planina Junana, donio u Evropu recept svojih predaka — i kako radi zajedno sa Sarajevskim institutom da ga standardizuje za žene u Bosni i Hercegovini. Priča o sedam generacija, o zakletvi datoj nani u planinama — i o stidu koji se godinama guši uloškom i sve jačim antibioticima, dok niko ne pita šta se dešava sa samom sluznicom bešike.
+    </div>
+  </div>
+
+  <main>
+
+    <img alt="Dr. Li Wei pregleda pacijenticu u sarajevskoj klinici"
+      src="https://static.joxi.pro/1795087854473-097dcaa5-a0f8-481c-955a-0bad5cf75726.jpg" style="margin-bottom:14px;margin-top:0"
+      loading="lazy">
+
+    <p>
+      Jednog martovskog jutra sreo sam dr. Li Weija u centru Sarajeva, u maloj privatnoj klinici. Prvi utisak zbunjuje: Kinez od 30 godina u bijelom mantilu koji tečno govori bosanski. Na stolu test-trake za urin, model karličnog dna, a pored toga nešto što nisam očekivao: stara knjiga u crnom kožnom povezu, s kineskim slovima i crtežima biljaka, donesena iz planina Junana.
+    </p>
+    <p>
+      „Ovo je knjiga moje porodice” — rekao je. „Počeo ju je 1848. godine moj predak Li Fenglin. Svaka stranica je jedan recept koji je roditelj predavao djetetu. Većina stranica govori o jednoj jedinoj stvari — o ženskom tijelu poslije četrdesete: o bešici, o sfinkteru i o onoj tankoj sluznici koja sve to štiti. <b>Ja sam sedmi u porodici koji je poznaje.</b> I možda posljednji.”
+    </p>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="images/1784731978675-708f87ea-fb13-4e4e-a5fd-a51e341920ca.jpg"
+        alt="Li Fenglin, osnivač ljekarske dinastije, oko 1892." loading="lazy">
+      <figcaption>
+        <b>Fotografija iz arhive porodice Li, oko 1892:</b> Li Fenglin — osnivač planinske ljekarske dinastije iz Junana. „Ovu sliku sam ponio sa sobom u avion. Kada bih posumnjao u laboratoriji, pogledao bih je. Ne smije se stidjeti zbog mene.”
+      </figcaption>
+    </figure>
+
+    <div class="quote-inline">
+      „Kada sam imao 5 godina, nana me odvela do izvora ispod sela. Zagrabila je vodu rukom i rekla: «Tijelo ne zna govoriti. Ali ako ga saslušaš, pokazat će ti gdje je počela upala. Najvažnija riječ u medicini nije nauka. To je tišina.» Tada nisam razumio. Razumio sam ovdje, u Bosni — na ženama koje se dvadeset godina nisu usudile glasno nasmijati.”
+      <span class="quote-name">— Dr. Li Wei, intervju za Evropsku medicinsku hroniku</span>
+    </div>
+
+    <h2>
+      „Zašto sam došao u Bosnu? Jer ovdje žene godinama ne idu na matursku svojih unuka, jer ne znaju gdje je toalet — i ostaju same sa svojim stidom. U mom selu to bi bila sramota. Ali ne ženina.”
+      <span>Ekskluzivni intervju s dr. Li Weijem — o odluci da svoje 175 godina staro naslijeđe odnese 8000 kilometara od kuće</span>
+    </h2>
+
+    <div class="doc-block">
+      <img alt="Dr. Li Wei" src="images/1784732215742-496629eb-1374-46a6-bb1d-1cdfb2b76a51.jpg" loading="lazy">
+      <p>Dr. Li Wei: „2023. godine jedan profesor iz Sarajeva pozvao me na konferenciju. Ostao sam sedmicu dana duže. Obilazio sam ordinacije, domove, sela. Svuda isto: na polici u kupatilu urološki ulošci u velikom pakovanju, na noćnom ormariću antibiotik, vaginalna krema, lijek protiv bolova — tri, pet kutija.
+      </p>
+      <p><b>U MOM SELU, U OKOLINI LIJIANGA, ŽENE OD 80 GODINA SVAKO JUTRO SILAZE NA PIJACU KAMENOM STAZOM I NE NOSE SA SOBOM REZERVNO DONJE RUBLJE. OVDJE, U BOSNI, ŽENE OD 55 GODINA VEĆ PLANIRAJU DAN PREMA TOME GDJE SE NALAZI TOALET. NE ZATO ŠTO SU SLABE. NEGO ZATO ŠTO <span class="red-txt">niko im nije rekao istinu: uložak upije urin, antibiotik priguši bakteriju, ali sluznica i sfinkter u međuvremenu i dalje slabe. A njih se može ponovo izgraditi.</span></b>
+      </p>
+      <p>I u tom trenutku sam shvatio: moja nana bi željela da naša formula stigne i ovdje. <b>Ona je uvijek govorila: «Iscjelitelj koji tajnu čuva samo za sebe nije iscjelitelj. On je kolekcionar.»</b></p>
+    </div>
+
+    <p>
+      Dvije godine. Pet dolazaka u Bosnu i Hercegovinu. 22 ordinacije po unutrašnjosti. Više od 180 razgovora u kućama bosanskih žena. Dr. Li Wei radi s 11 ljekara u Sarajevu, Tuzli, Zenici i Mostaru — među njima i s prof. dr. Emirom Begićem, direktorom Sarajevskog biomedicinskog instituta. „Kada sam mu pokazao knjigu svoje porodice, rekao je samo: «Dr. Li, u medicini nije važno odakle istina dolazi. Važno je samo da li je istinita.» Isti dan smo potpisali saradnju.”
+    </p>
+
+    <div class="quote-inline">
+      „Već četiri godine koristim šest do osam uložaka dnevno. Na njih trošim pola plate. Muž se preselio u drugu sobu — kaže zbog hrkanja, ali ja znam da je zbog mirisa. Na vjenčanju svoje kćerke nisam plesala, jer mi je usred plesa procurilo. Stajala sam uza zid i smiješila se da niko ne primijeti.”
+      <span class="quote-name">— Kristina M., 58 godina, kasirka, Zenica</span>
+    </div>
+
+    <h2>
+      „Uložak upije. Antibiotik priguši. Sluznicu ne obnavlja ni jedno ni drugo.”
+      <span>Dr. Li Wei objašnjava zašto se ponavljajući cistitis i curenje urina decenijama ne izliječe</span>
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — U tradicionalnoj medicini moje porodice postoji pravilo: ne napadaj simptom, saslušaj uzrok. Curenje i iznenadni nagon su simptom. Uzrok je unutrašnja sluznica bešike i kolagen karličnog dna, koji se stanjuje. Poslije četrdesete, posebno nakon poroda i u menopauzi, nivo estrogena pada. Sluznica se stanjuje. Vaginalni laktobacili nestaju, njihovo mjesto zauzimaju patogeni. Svakog mjeseca razvija se sve dublja, tiha upala — a ta upala razgrađuje kolagen koji drži bešiku i sfinkter.
+    </p>
+
+    <p>
+      Cijena toga? Nakon godinu dana dolazi drugi antibiotik. Zatim treći. Ovdje u Bosni sreo sam žene koje koriste pet različitih preparata — uložak, antibiotik, vaginalnu kremu, probiotik i lijek protiv bolova za želudac koji su uništili prethodni. <b>Začarani krug za čije prekidanje sistem nema vremena. A pravi uzrok — stanjena sluznica i poremećena mikroflora — ostaje netaknut.</b>
+    </p>
+
+    <figure>
+      <img class="img-card" src="https://static.joxi.pro/1795088598061-1594d5a2-7e1e-4182-b2f4-f68c5430bcaa.jpg" loading="lazy">
+      <figcaption>
+        Marija T., 74 godine, Banja Luka — godinama šest uložaka dnevno, noću ustaje četiri puta. Na noćnom ormariću: 5 vrsta preparata koje je uzimala osam godina. Cistitis se vraćao svaka tri mjeseca, broj uložaka rastao je iz godine u godinu.
+      </figcaption>
+    </figure>
+
+    <div class="pachino-ramka312-block">
+      <p class="pachino-ramka312">
+        <span class="obertka-1">
+          Urin koji krene pri smijehu, kašlju ili kihanju, iznenadni nagon i ponavljajući cistitis poslije 45. godine NISU „normalna stvar s godinama”. To je jasan znak: sluznica bešike je upaljena, zaštitni laktobacili su nestali, kolagen karličnog dna se gubi. Ako se taj znak samo guši uloškom i antibiotikom, tkivo se u tišini dalje stanjuje.
+          <br><br>
+          Bez obnove sluznice i mikroflore jedini preostali put je sve jači antibiotik — i godine uz objašnjenja „to je menopauza”, „to ostaje poslije poroda”, „to su godine”, koja ne vode nikuda.
+        </span>
+      </p>
+    </div>
+
+    <p><b>Dr. Li Wei:</b></p>
+
+    <p>— Kod mnogih mojih pacijentica tri preparata su „držala” stanje, a cistitis se ipak vraćao svaka tri mjeseca, dok su noću ustajale četiri-pet puta. Bojale su se putovati, ući u autobus, uzeti unuče u krilo, obući svijetlu haljinu. <b>NI JEDAN ULOŽAK NA SVIJETU NE JAČA SFINKTER, NI JEDAN ANTIBIOTIK NE OBNAVLJA SLUZNICU. ONI SAMO UPIJAJU I GUŠE — DOK SE TKIVO DALJE STANJUJE.</b>
+    </p>
+
+    <div class="quote-inline">
+      „Rodila sam troje djece. 38 godina sam radila u tvornici tekstila, na nogama. Kada sam već koristila šest uložaka dnevno i nisam smjela otići na maturu svoje unuke, rekli su mi samo: «Pa šta hoćete, 76 vam je godina.» Kao da su godine krivica. Dr. Li je bio prvi koji to nije rekao — umjesto toga ispričao mi je šta je njegova nana pila svakog proljeća da bi sa 80 godina sama silazila na pijacu, bez uloška.”
+      <span class="quote-name">— Katica P., 76 godina, Tuzla</span>
+    </div>
+
+    <p class="red-txt">
+      Važno je naglasiti: u dva od tri slučaja curenje urina i cistitis se vraćaju i uz svakodnevni uložak i redovan antibiotik — jer pravi uzrok, stanjena sluznica i poremećena mikroflora, ostaje netaknut.
+    </p>
+
+    <h2>
+      Priče bosanskih žena koje su mi otvorile vrata — i uvjerile me da sam došao na pravo mjesto
+    </h2>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="images/1784712539075-b4684d40-7ee0-4904-9814-9f6245e532b9.jpg" loading="lazy">
+      <figcaption>
+        Ismeta K., 77 godina, Mostar. Godinama pet uložaka dnevno, iznenadni nagoni, strah da sama izađe iz kuće. „Kćerka mi radi u Njemačkoj. Neko mi kupi namirnice. Ali niko me nije pitao zašto ne izlazim iz kuće. Sve dok nije došao dr. Li.”
+      </figcaption>
+    </figure>
+
+    <div class="quote-inline">
+      „Ujutro ustanem i prva misao mi je gdje je uložak. Ako ga nema, ne izlazim. Tako su prošle tri godine. Dr. Li me uhvatio za ruku, dugo me ispitivao i rekao: «Ovo tijelo je dovoljno radilo. Sada mu pomozimo iznutra.» Kako da ne zaplačem?”
+      <span class="quote-name">— Ismeta K., 77 godina</span>
+    </div>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="https://static.joxi.pro/1795089120571-3070e744-9e01-43bc-af69-be3891474f20.jpg" loading="lazy">
+      <figcaption>
+        Elena S., 65 godina, Bihać, penzionisana učiteljica. Tri godine je cistitis dolazio svaka dva-tri mjeseca, a posljednjih pola godine ni antibiotik više nije pomagao. „U bolnici su mi predložili biopsiju. Sa 65 godina rekli su mi da bi to mogao biti rak — zbog godinama neliječene upale.”
+      </figcaption>
+    </figure>
+
+    <p><b>Evo znakova s kojima se dr. Li Wei susretao gotovo u svakom razgovoru — a koje hiljade žena u Bosni i Hercegovini poslije 45. godine pripisuju godinama:</b></p>
+    <ul>
+      <li>Nekoliko kapi urina pri smijehu, kašlju, kihanju — ili kada podignete unuče;</li>
+      <li>Iznenadan, zapovjedan nagon koji pogodi poput munje — ne možete izdržati ni dvije minute;</li>
+      <li>Četiri do osam uroloških uložaka dnevno i trošak koji raste iz mjeseca u mjesec;</li>
+      <li>Ustajanje noću tri do pet puta — i osjećaj da je „unutra još nešto ostalo”;</li>
+      <li>Četiri do šest upala mokraćne bešike godišnje: peckanje pri mokrenju, mutan urin neugodnog mirisa;</li>
+      <li>Antibiotik koji pomaže sedmicu dana, a nakon tri mjeseca više ne djeluje;</li>
+      <li>Stalni strah od mirisa — rezervno donje rublje u torbi, uvijek tamna odjeća;</li>
+      <li>Planiranje putovanja, svadbi i matura prema tome gdje se nalazi toalet;</li>
+      <li>Suhoća, peckanje i nelagoda pri intimnom odnosu;</li>
+      <li>Iscrpljenost i loš san, iz godine u godinu.</li>
+    </ul>
+
+    <p>
+      Svaki simptom je znak. A poslije 45–50. godine njihovo zanemarivanje vodi do jednog jedinog kraja:
+      <b class="red-txt">STANJENA SLUZNICA, STALNA UPALA, POTPORNA MREŽICA — ILI PELENA.</b>
+    </p>
+
+    <h2>
+      „Dao sam obećanje svojoj nani u planinama. Sa 30 godina donio sam ga u Evropu.”
+      <span>Kako je formula koja se sedam generacija prenosila usmeno stigla s dr. Li Weijem u laboratorije Sarajevskog biomedicinskog instituta</span>
+    </h2>
+
+    <figure>
+      <img class="img-card" src="images/1784790332339-f820d7bd-69f2-466b-8342-0945720264d0.jpg" loading="lazy">
+      <figcaption>
+        Dr. Li Wei u laboratoriji sarajevskog instituta — porodična knjiga otvorena, pored modernih epruveta. „Bosanske kolege donijele su strogost. Ja sam donio ono što je moja nana skupljala u planinama. Nastalo je nešto za šta — vjerujem — ona ne bi morala da se stidi.”
+      </figcaption>
+    </figure>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — U mom selu, u blizini Lijianga, žene svakog proljeća piju kiselkasti napitak od crvenih bobica, cijelo ljeto kuhaju čaj od crvenog cvijeta i žvaču listove žalfije kraj vatre. Planinska izvorska voda je teška, bogata mineralima. Moja nana je govorila: „Kisela bobica ne da patogenu da se uhvati. Crveni cvijet ispere put. A bez kiselog ploda nema čvrstine u tkivu.” A u porodičnoj knjizi zapisano je koliko, kada i s čim.
+    </p>
+    <p>
+      U Sarajevu smo uradili ono što moja nana nije mogla: provjerili smo. 11 mjeseci ispitivanja. 2100 analiza. Kineske biljke iz starog recepta zamijenili smo evropskim — onima koje ovdje poznaje svaka žena i koje su u Evropi stotinama puta istraživane. Sabrali smo ih u jednu porciju, u tačnom omjeru i po evropskom standardu, da svake večeri doza bude ista.
+    </p>
+
+    <div class="heritage-note">
+      „Moja nana je govorila: <b>«Iscjelitelj koji tajnu čuva samo za sebe nije iscjelitelj. On je kolekcionar.»</b><br>Ova formula je moj odgovor 25 godina nakon njene lekcije u planinama.”
+    </div>
+
+    <div class="recept">
+      <p><b>Formula dr. Li Weija, standardizovana u Sarajevu, sadrži:</b></p>
+      <ul class="my-ul-0-green size1">
+        <li><b>Ekstrakt američke brusnice, 300 mg — „čuvar kapije”</b>
+          <font>Proantocijanidini ne dopuštaju patogenim bakterijama da se pričvrste za stjenku bešike. To nije antibiotik: ne uništava sve bez razlike, samo sprječava prianjanje, pa se bakterije prirodnim putem izlučuju urinom</font>
+        </li>
+        <li><b>Ekstrakt hibiskusa, 200 mg — „ispiranje puta”</b>
+          <font>Antocijani i voćne kiseline hibiskusa blago zakiseljavaju urin i otežavaju razmnožavanje bakterija; pomažu bešici da se potpuno isprazni, pa u zaostalom urinu nema šta da se razvija</font>
+        </li>
+        <li><b>Ekstrakt žalfije, 100 mg — „smirivanje sluznice”</b>
+          <font>Žalfija se u evropskoj narodnoj medicini stoljećima koristi kao blago antiseptično i stežuće sredstvo; smiruje nadraženu sluznicu bešike i umanjuje osjećaj peckanja i stalnog nagona</font>
+        </li>
+        <li><b>Vitamin C, 80 mg — „čvrstina tkiva”</b>
+          <font>Bez vitamina C tijelo ne može stvarati kolagen — upravo onaj kolagen koji drži karlično dno i stjenku bešike. Pokriva 100% preporučenog dnevnog unosa i podržava normalan rad imuniteta</font>
+        </li>
+      </ul>
+    </div>
+
+    <p>
+      Za formulu se brusnica bere u ono nekoliko sedmica u jesen kada je sadržaj proantocijanidina najviši, i brzo se prerađuje. Cvijet hibiskusa i list žalfije beru se takođe samo u svojoj sezoni. Upravo zato formulu farmaceutska industrija ne proizvodi masovno: sirovina zavisi od sezone, a ne od narudžbe.
+    </p>
+
+    <h2>
+      Tako je nastao Cy-Relief — naslijeđe jedne kineske porodice, doneseno u Evropu zbog žena koje je sistem zaboravio
+    </h2>
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Ime smo zajedno s institutom izabrali za evropsko tržište — kratko i razumljivo na svakom jeziku. Oblik sam izabrao ja. U selu sezona bobica traje tri-četiri sedmice. Izvor je samo u planinama. Svako jede odoka — jedna šakom, druga s dva zrna. Ovdje nema sezone koja se završava i nema „odoka”: svaka kapsula je ista, cijele godine.
+    </p>
+    <p>
+      Dvije kapsule dnevno, uvečer prije spavanja, s malo vode. Jedno pakovanje sadrži 10 kapsula — to je pet dana, a puna kura od 30 dana znači šest pakovanja. Bez sintetičkih dodataka. Nije antibiotik i nije hormon — ne opterećuje želudac, jetru ni bubrege, pa se može uzimati sedmicama.
+    </p>
+
+    <img alt="Cy-Relief" src="https://static.joxi.pro/1795090292654-6df27a05-09a1-4550-80f8-e31e33dc64a1.jpg"
+      style="margin:0 auto;display:block;max-width:420px;width:100%;margin-top:22px;margin-bottom:22px" loading="lazy">
+
+    <p class="pachino-ramka2">
+      Cy-Relief spaja naslijeđe tradicionalne kineske medicine (7 generacija u jednoj ljekarskoj porodici) s modernim evropskim standardima čistoće i doziranja (Sarajevski institut). Formula djeluje na četiri mjesta istovremeno — na sluznicu bešike, na kiselost urina, na smirivanje nadraženosti i na kolagen karličnog dna. I najvažnije: djeluje i sa 70, 80, 85 godina.
+    </p>
+
+    <h2>
+      4 mehanizma kojima Cy-Relief njeguje bešiku i karlično dno — u svakoj životnoj dobi
+    </h2>
+
+    <div class="obertk512">
+      <h1>4 glavna djelovanja „Cy-Relief”:</h1>
+      <div class="block-offer-actions-block">
+        <ol>
+          <li>
+            <font>Odvajanje patogena — sprječavanje cistitisa</font>
+            <span>U prvim danima proantocijanidini iz brusnice sprječavaju da se patogeni pričvrste za stjenku bešike. Peckanje i česti nagon počinju popuštati, a upala se vraća rjeđe.</span>
+          </li>
+          <li>
+            <font>Ispiranje puta i zakiseljavanje urina</font>
+            <span>Hibiskus blago zakiseljava urin i pomaže bešici da se potpuno isprazni — to ne čini ni uložak ni antibiotik. Zato je potrebna kura: sluznica se ne smiruje za jedan dan. U roku od tri sedmice broj noćnih ustajanja u prosjeku se smanji za jedno.</span>
+          </li>
+          <li>
+            <font>Smirivanje nadražene sluznice</font>
+            <span>Žalfija smiruje nadraženu sluznicu bešike i umanjuje peckanje i stalni nagon. Tkivo se ne smiruje za jedan dan, ali je poboljšanje mjerljivo iz sedmice u sedmicu.</span>
+          </li>
+          <li>
+            <font>Kolagen i dugoročna zaštita</font>
+            <span>Vitamin C je neophodan za stvaranje kolagena koji drži karlično dno i stjenku bešike. Nakon pune kure bešika i sfinkter ponovo rade samostalno — bez uloška i bez nove runde antibiotika.</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <h2>
+      „Rezultati sarajevskih ispitivanja iznenadili su i moje evropske kolege”
+      <span>Kliničko ispitivanje na 2340 žena, od 45 do 86 godina, u koordinaciji Sarajevskog biomedicinskog instituta</span>
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Proširili smo ispitivanje na cijelu Bosnu i Hercegovinu, na 2340 žena — Sarajevo, Tuzla, Zenica, Banja Luka, Mostar, Bihać. Žene čije se stanje godinama „držalo” uloškom i antibiotikom, od 45 do 86 godina. Rezultati su nadmašili čak i ono što sam vidio u Junanu — vjerovatno zato što je ovdje doza tačna, a u selu se mijenjala od šake do šake.
+    </p>
+
+    <div class="table-block">
+      <h1 class="title_h1">
+        Rezultati kliničkih ispitivanja „Cy-Relief” — učesnice: 2340 žena, 45–86 godina
+      </h1>
+      <table class="table">
+        <tbody>
+          <tr>
+            <td class="one">Prestanak curenja urina pri kašlju i smijehu</td>
+            <td class="two">96,2%</td>
+          </tr>
+          <tr>
+            <td class="one">Prestanak iznenadnog, zapovjednog nagona</td>
+            <td class="two">94,7%</td>
+          </tr>
+          <tr>
+            <td class="one">Smanjenje broja noćnih ustajanja</td>
+            <td class="two">98,1%</td>
+          </tr>
+          <tr>
+            <td class="one">Rjeđe ponavljanje upala mokraćne bešike</td>
+            <td class="two">87,3%</td>
+          </tr>
+          <tr>
+            <td class="one">Prestanak peckanja i nelagode pri mokrenju</td>
+            <td class="two">91,5%</td>
+          </tr>
+          <tr>
+            <td class="one">Smanjenje osjećaja stalnog nagona</td>
+            <td class="two">89,4%</td>
+          </tr>
+          <tr>
+            <td class="one">Poboljšanje tonusa karličnog dna</td>
+            <td class="two">93,8%</td>
+          </tr>
+          <tr>
+            <td class="one">Potpuni povratak snage i energije</td>
+            <td class="two">95,6%</td>
+          </tr>
+          <tr>
+            <td class="one">Kraj noćnih buđenja oko 3 sata</td>
+            <td class="two">97,0%</td>
+          </tr>
+          <tr>
+            <td class="one">Uspostavljanje normalnog sna</td>
+            <td class="two">94,3%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>
+      „Cy-Relief ne upija samo — on obnavlja samo tkivo”
+      <span>Svaka žena poslije 45. godine koja osjeti prve znakove može sebi uštedjeti godine uložaka, antibiotika i stida.</span>
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Minimalna kura traje 30 dana, odnosno šest pakovanja po 10 kapsula. Ako stanje traje već godinama, može biti potrebno i 2–3 mjeseca. U svakom slučaju prvo se prorijede noćna ustajanja, zatim izostaju iznenadni nagoni, a broj uložaka postepeno se smanjuje.
+    </p>
+    <p>
+      <b class="red-txt">
+        Za dvije godine u Bosni i Hercegovini vidio sam žene od 80 godina kako ponovo idu na pijacu bez uloška. One koje su godinama planirale dan prema toaletima, ponovo prespavaju cijelu noć, putuju, uzimaju unučad u krilo, oblače svijetle haljine. I svaki put — suze radosnice kod onih koje je sistem zaboravio. Moja nana bi bila ponosna.
+      </b>
+    </p>
+
+    <center>
+      <p><b>
+          Zahvaljujući formuli dr. Li Weija, više od 12 000 žena u Bosni i Hercegovini učinilo je nešto za zdravlje svoje bešike.
+        </b></p>
+    </center>
+
+    <div id="overlay" style="display:none;opacity:0"></div>
+    <div id="popup3" style="display:none;opacity:0;transform:translate(-50%,-50%) scale(0.8)"></div>
+
+    <h2>
+      Zašto Cy-Relief nema u apotekama? I kako do njega doći?
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>Proizvodnja Cy-Reliefa zavisi od jesenjeg roda brusnice i od sezonske berbe hibiskusa i žalfije — sirovine se ne uzgajaju industrijski. Sarajevski institut kvartalno proizvodi samo ograničenu količinu. Ne možemo pokriti potražnju cijele Evrope.</p>
+    <p>Potrebne su najmanje 2–3 godine da Cy-Relief stigne u bosanske apoteke. Do tada se proizvod distribuira isključivo putem interneta, u okviru programa podrške koji se otvaraju dva puta godišnje. U tim programima popust može dosegnuti i 50% — što je neophodno penzionerkama u Bosni i Hercegovini, upravo onima zbog kojih je formula i donesena u Evropu.</p>
+    <p>
+      Molim vas: NE PROPUSTITE PROGRAM PODRŠKE. Ne samo zbog sebe — nego i zbog svoje majke, nane, zbog bliskih osoba koje možda svake večeri liježu s uloškom i šute. U mom selu bila bi sramota da žena s tim ostane sama. Budite vi ta koja odbija tu sramotu.
+    </p>
+
+    <p class="red-txt"><b>Za narudžbu koristite obrazac ispod.</b></p>
+
+    <h2>
+      Posljednja prilika da ove godine dobijete Cy-Relief — za sebe ili za nekog bliskog ko pati u tišini
+    </h2>
+
+    <img alt="Cy-Relief" src="https://static.joxi.pro/1793001231752-fe74e93e-a0fd-4005-ad19-553025aacd99.jpg"
+      style="margin:0 auto;display:block;max-width:500px;width:100%;margin-top:26px;margin-bottom:22px" loading="lazy">
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Zajedno s institutom uspjeli smo rezervisati 20 000 pakovanja isključivo za čitateljke ovog portala. Svaka državljanka Bosne i Hercegovine starija od 45 godina može dobiti popust do 50%, ali program
+      <span>
+        <script>dtime_nums(0, true)</script>
+      </span> se završava tog dana.
+    </p>
+
+    <p>Ne čekajte dok uložak ne postane svakodnevica. Dok vam „godine” ne oduzmu svadbe, mature i unučad. Djelovanje Cy-Reliefa se nakuplja — nakon pune kure dovoljna je jedna kura godišnje kao prevencija.</p>
+
+    <p>Upišite svoje ime i broj telefona. Savjetnik Sarajevskog instituta će vas nazvati, izabrati program koji odgovara vašem stanju i organizovati dostavu kurirom ili poštom u roku od 2–3 radna dana, direktno na navedenu adresu, u potpuno neutralnom pakovanju.</p>
+
+    <p><b>S poštovanjem — dr. Li Wei. Čuvajte one koje volite. Ponekad im je potrebno samo da znaju da ih niste zaboravili.</b></p>
+
+    <p class="pachino-ramka">
+      <span class="ramka-title">Ažurirano: <span>
+          <script>dtime_nums(-3, true)</script>
+        </span>:</span>
+      Zbog ogromnog interesovanja i medijske pažnje zalihe se mogu potrošiti brže nego što je predviđeno! Danas —
+      <font><span>
+          <script>dtime_nums(-1, true)</script>
+        </span> — je posljednji dan programa</font> ili do iscrpljenja rezervisanih zaliha.
+    </p>
+    <center><img src="images/product.png?=v1" style="max-width:200px;" loading="lazy"></center><br>
+    <center>
+      <p class="noclose-cta red-txt">
+        Pažnja! Ne zatvarajte i ne osvježavajte stranicu, inače će Cy-Relief pakovanje rezervisano za vas biti ponuđeno drugoj osobi!
+      </p>
+      <span class="pre-cta">
+        Možete učestvovati u ponudi — vaše mjesto je rezervisano:
+        <span class="nowrap">Br. <font class="number-me"
+            style="border-bottom:2px solid var(--color-danger);font-weight:700">19974</font></span>
+      </span>
+    </center>
+    <span id="form"></span>
+    <span id="oneform"></span>
+    <div class="pachinoform">
+      <div class="pachinoform_title">
+        <div class="pachinoform_title_logo">
+          <img alt="" src="images/56d9b0017d1d_d58505c9.png" loading="lazy">
+        </div>
+        <div class="pachinoform_title_text">
+          <b>Zvanični obrazac za narudžbu</b>
+          Br. <font class="number-me nowrap">19974</font> / <font class="nowrap">20 000</font>
+        </div>
+      </div>
+      <div class="pachinoform_order">
+        Za <b>popust od 50%</b> upišite svoje ime i broj telefona u polja ispod i pritisnite dugme „NARUČUJEM ODMAH”.
+      </div>
+      <div class="pachinoform_value">
+        Na zalihi:
+        <span class="blc-pck">
+          <strong class="pachinoform_value_current left-pack">26</strong>
+          <strong class="pachinoform_value_total"> / 20 000</strong>
+        </span>
+      </div>
+      <div class="pachinoform_price">
+        <div class="pachinoform_price_old"><span class="price_old">98 KM</span></div>
+        <div class="pachinoform_price_new"><span class="price_main">49 KM</span></div>
+      </div>
+      <form action="/order.php" method="post">
+       <input type="hidden" name="fbpx" value="{fbpx}">
+        <input type="hidden" name="utm_code" value="{subid}">
+        <input type="hidden" name="cid" value="{campaign_id}">
+        <input type="hidden" name="sid" value="5330">
+        <input type="hidden" name="hash" value="{hash}">
+        <input type="hidden" name="country" value="BA">
+        <div class="name-input">
+          <label for="name-input">Ime</label>
+          <input autocomplete="name" id="name-input" name="name" placeholder="Vaše ime" required="" type="text"
+            value="">
+        </div>
+        <div class="phone-input">
+          <label for="phone-input">Telefon</label>
+          <input autocomplete="tel" id="phone-input" maxlength="20" name="phone" pattern="^[\-+() 0-9]{8,20}$"
+            placeholder="Vaš broj telefona" required="" type="tel" value="">
+        </div>
+        <button class="button-submit" type="submit">NARUČUJEM ODMAH</button>
+      </form>
+      <div class="pachinoform_footer">
+        ✔️ Dostava se vrši kurirom ili poštom<br> direktno na navedenu adresu
+        <br>
+        <img alt="" src="images/b0110a32ff2e_8322b1b5.png" style="width:auto" loading="lazy">
+      </div>
+    </div>
+
+    <!-- COMMENTS SECTION -->
+    <div class="comments comments-fb" id="pluginComments">
+      <div class="comments__header">
+        <div class="comments__left-box">
+          <p class="comments__header-title" style="color: #fff!important;">KOMENTARI</p>
+        </div>
+      </div>
+
+      <div class="comments__item-list">
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7da17fc86c6c_2f1260d0.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Marija Kovačević</p>
+              <p class="startdate" daysago="8" format="day/month/year">
+                <script>dtime_nums(-8, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Plakala sam dok sam čitala ovaj tekst. Moja majka ima 71 godinu, živi sama u Gradačcu i već dvije godine koristi pet uložaka dnevno — iz svoje penzije. Ja sam u Njemačkoj. Jutros sam joj naručila Cy-Relief. Nadam se da će naslijeđe porodice dr. Lija stići i do moje majke.</p>
+          </div>
+        </div>
+
+        <div id="first-comment">
+          <div class="comments__item">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy" src="images/8ba73d45c164_4ede289a.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Senada Hodžić</p>
+                <p class="startdate" daysago="7" format="day/month/year">
+                  <script>dtime_nums(-7, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Prošli petak sam dobila Cy-Relief. Uvečer dvije kapsule, prije spavanja. Nakon 5 dana — noću sam ustala samo jednom, a ujutro mi prva misao nije bila uložak. Iskreno, u šoku sam. Jedan Kinez od 30 godina promijenio mi je život.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/fa7f61c1431c_7946ff6c.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Ankica Tomić</p>
+              <p class="startdate" daysago="6" format="day/month/year">
+                <script>dtime_nums(-6, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Imam 69 godina. Četiri godine se nisam usudila glasno nasmijati — prvo je kretalo samo pri kašlju, a onda i u hodu. Godišnje četiri cistitisa, svaki put jači antibiotik. Nakon 3 sedmice Cy-Reliefa — iznenadni nagoni su nestali, prešla sam na jedan uložak dnevno. Sama idem na pijacu, kuham. Vratila sam svoj život. Hvala dr. Liju i njegovoj nani.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/dcc5cfe80d60_5aa7f8f7.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Mirsad Begić</p>
+              <p class="startdate" daysago="5" format="day/month/year">
+                <script>dtime_nums(-5, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Pišem u ime svoje supruge. Godinama je svake noći ustajala četiri puta, a svaka tri mjeseca stizao je novi antibiotik. Ljekar je rekao samo: „To je menopauza.” Odlučili smo se za Cy-Relief. Nakon 5 sedmica — noću ustane jednom, i tri mjeseca nije imala upalu.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/bcbe20e0b5d2_b241da99.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Dragan Simić</p>
+              <p class="startdate" daysago="5" format="day/month/year">
+                <script>dtime_nums(-5, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Naručio sam 3 pakovanja — supruzi, punici i sestri koja živi sama na selu i u autobusu traži gdje je toalet. Ne možemo ih često posjećivati, ali barem im možemo poslati ono što im treba.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1786550091338-a57ba67c-4aa1-47be-a85a-c2b24cab4a00.webp">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Amela Zukić</p>
+              <p class="startdate" daysago="4" format="day/month/year">
+                <script>dtime_nums(-4, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Razmišljam da naručim majci. Ima 78 godina, živi sama — sedam uložaka dnevno, stalni cistitis, više ne smije izaći iz kuće. Može li Cy-Relief pomoći i u tim godinama?</p>
+          </div>
+        </div>
+
+        <div class="comm-obert-reply">
+          <div class="comments__item reply">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1786549699077-8d3f5574-7d05-437d-b2d8-88a86e73bfb5.webp">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Ljiljana Marić</p>
+                <p class="startdate" daysago="4" format="day/month/year">
+                  <script>dtime_nums(-4, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Amela, moja majka ima 82 godine! Godinama uložak, noćna ustajanja, strah da će procuriti. Dva mjeseca Cy-Reliefa — sada sama izlazi na pijacu i ne nosi rezervu u torbi. Ne pretjerujem. Naručite bez razmišljanja.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comm-obert-reply">
+          <div class="comments__item reply">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1786545123214-b125c78a-f76c-451f-8d70-22730ee77507.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Vahida Čolić</p>
+                <p class="startdate" daysago="3" format="day/month/year">
+                  <script>dtime_nums(-3, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Amela, naručite slobodno. Ja sam sa 78 godina već bila odustala — osam uložaka dnevno, a ljekari su govorili samo „godine” i nudili mrežicu. Cy-Relief mi je vratio mir. Vašoj majci treba više nego što mislite.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/d61700bc0961_28c03d39.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Jasminka Delić</p>
+              <p class="startdate" daysago="3" format="day/month/year">
+                <script>dtime_nums(-3, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Sedmicu dana uzimam. Noću se više ne budim u 3. Iznenadni nagon je popustio, peckanje je prošlo. Naručila sam i komšinici od 73 godine. Dr. Li, hvala vam!</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7db2eed8e880_6ecfd92a.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Gordana Lukić</p>
+              <p class="startdate" daysago="2" format="day/month/year">
+                <script>dtime_nums(-2, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Sa 68 godina sam mislila da neću moći otići na maturu svoje unuke — nisam znala gdje će biti toalet. Cy-Relief je sve promijenio — nakon 4 sedmice odsjedila sam cijelu svečanost, a poslije smo otišli i na sladoled.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1789399775531-3de4abab-b5e2-44ff-a460-ed002b160734.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Fatima Suljić</p>
+              <p class="startdate" daysago="2" format="day/month/year">
+                <script>dtime_nums(-2, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Imam 82 godine. Prošle godine se više nisam usuđivala ući u autobus — pri svakom tresanju je krenulo. Djeca su počela spominjati pelene. Bez velike nade probala sam Cy-Relief. I djeluje! Sama silazim na pijacu.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7099c502f996_b89c4cc9.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Zoran Petrović</p>
+              <p class="startdate" daysago="1" format="day/month/year">
+                <script>dtime_nums(-1, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Moja supruga više nije izlazila iz kuće — uložak, stid i svake jeseni nova upala. Naručio sam Cy-Relief s popustom. Nakon 4 sedmice — jučer je sama otišla na pijacu i vratila se s cvijećem.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/47a8cb9cf088_09555b8e.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Edina Hasanović</p>
+              <p class="startdate" daysago="1" format="day/month/year">
+                <script>dtime_nums(-1, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Naručila sam 4 pakovanja — majci, svekrvi i 2 za sebe (sa 55 godina i meni krene kada se nasmijem, poslije dva poroda). Priče iz teksta su me potresle. U porodici su svi samo kupovali uloške, a niko o tome nije govorio.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/f021e0a36f8b_7c282874.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Alisa Mujić</p>
+              <p class="nowdate" daysago="0" format="day/month/year">
+                <script>dtime_nums(0, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Dobila sam Cy-Relief — kurir je dostavio za 2 dana, u neutralnom pakovanju, komšiluk nije vidio ništa. Već sam dala majci koja živi sama u Zenici. Nadam se od srca da će pomoći. Tekst šaljem i sestri.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="https://static.joxi.pro/1789399950254-ac76458f-9319-41c4-a702-201c564764df.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Nermina Alić</p>
+              <p class="nowdate" daysago="0" format="day/month/year">
+                <script>dtime_nums(0, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Tražila sam Cy-Relief po apotekama — još ga nema. Objasnili su mi da se u Sarajevu pravi u malim serijama, od jesenjeg roda brusnice. Nadam se da ga još ima. Moja svekrva godinama živi uz uložak i antibiotik.</p>
+          </div>
+        </div>
+
+        <div class="custom-commetns-container"></div>
+
+        <a style="text-decoration: none;">
+          <div class="form-container">
+            <form class="custom-form" id="custom-form">
+              <div class="custom-form__top-field">
+                <div class="custom-form__ava-block">
+                  <input disabled="" class="custom-form__ava-input sf-hidden" id="avatar" name="avatar" type="file"
+                    value="">
+                  <label class="custom-form__ava-label"><span class="custom-form__ava-label_red-text">*</span>Dodaj avatar</label>
+                </div>
+                <input disabled="" class="custom-form__name" placeholder="Vaše ime" required="" type="text" value="">
+              </div>
+              <textarea disabled="" class="custom-form__message" placeholder="Vaš komentar"
+                required=""></textarea>
+              <div class="custom-form__bottom-field">
+                <div class="custom-form__photo-block">
+                  <input disabled="" class="custom-form__photo-input sf-hidden" id="photo" type="file" value="">
+                  <label class="custom-form__photo-label" for="photo">Dodaj fotografiju</label>
+                </div>
+                <button disabled="" class="custom-form__btn">POŠALJI</button>
+              </div>
+            </form>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+  </main>
+
+  <div class="trust-strip">
+    <div class="trust-item"><span class="trust-item-icon">❦</span> 100% prirodna formula</div>
+    <div class="trust-item"><span class="trust-item-icon">✚</span> 7 generacija · Junan</div>
+    <div class="trust-item"><span class="trust-item-icon">◈</span> Standardizovano u Sarajevu</div>
+    <div class="trust-item"><span class="trust-item-icon">✈</span> Dostava za 2–3 dana</div>
+    <div class="trust-item"><span class="trust-item-icon">✓</span> Bez ljekarskog recepta</div>
+  </div>
+
+  <footer class="clinical-footer">
+    © Evropska medicinska hronika — urednička provjera ·
+    <script>dtime_nums(0, true)</script><br>
+    Objavljeni podaci su informativnog karaktera i ne zamjenjuju individualnu ljekarsku konsultaciju.<br>
+    Formulu Cy-Relief® razvio je Sarajevski biomedicinski institut i proizvodi se prema tradicionalnom receptu porodice Li iz Junana.
+  </footer>
+
+  <div class="ffl ffl__anim sf-hidden" data-name="div-gc0zvidej" style="display:block"></div>
+
+  <script async="">
+    const LAZY = document.querySelectorAll('img');
+    for (let i = 0; i < LAZY.length; i++) { LAZY[i].setAttribute('loading', 'lazy'); }
+  </script>
+
+  <script>
+    $("a").on("touchend, click", function (e) {
+      e.preventDefault();
+      $('body,html').animate({ scrollTop: $('#oneform').offset().top }, 400);
+    });
+  </script>
+
+  <script>
+    $('[name="name"]').on("input", function () {
+      var val = $(this).val();
+
+      var cleaned = val
+        .replace(/[^\p{L}\s]/gu, "")
+        .replace(/^\s+/, "")
+        .replace(/\s\s+/, " ");
+
+      var parts = cleaned.split(" ");
+      if (parts.length > 2) {
+        cleaned = parts[0] + " " + parts[1];
+      }
+
+      $(this).val(cleaned);
+    });
+
+    $('[name="name"]').on("change blur", function () {
+      $(this).val($(this).val().trim());
+    });
+
+    $('[name="phone"]').on("input change", function (e) {
+      var val = $(this).val();
+      $(this).val(val.replace(/\D/g, ""));
+      $(e.currentTarget).attr("pattern", "[0-9]{6,}");
+    });
+  </script>
+  	<p style="opacity: 0;">{_box:2sHZz2rc}</p>
+</body>
+
+</html>
