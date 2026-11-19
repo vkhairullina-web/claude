@@ -1,0 +1,2494 @@
+
+<!DOCTYPE html>
+<html lang="de-AT">
+
+<head>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" referrerpolicy="no-referrer"></script>
+  <meta charset="utf-8">
+  <title>„Ich besuche jene, die niemand mehr besucht“ — der junge österreichische Arzt, der in Pflegeheimen die Blasenschwäche vergessener Heimbewohnerinnen behandelt.</title>
+  <meta content="IE=edge" http-equiv="X-UA-Compatible">
+  <meta content="no-cache" http-equiv="Cache-Control">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="telephone=no" name="format-detection">
+  <meta content="no-referrer" name="referrer">
+  <meta content="noindex, nofollow" name="robots">
+
+  <link rel="icon" href="котлас.png">
+
+  <style>
+    :root {
+      --color-primary: #0a5c9e;
+      --color-primary-dark: #084678;
+      --color-primary-light: #e8f2fa;
+      --color-accent: #0284c7;
+      --color-danger: #c0392b;
+      --color-danger-light: #fdecea;
+      --color-success: #1e8449;
+      --color-success-light: #e8f5ee;
+      --color-warning: #b7791f;
+      --color-text: #1a2b42;
+      --color-text-muted: #4a5a70;
+      --color-text-light: #6b7a8f;
+      --color-bg: #ffffff;
+      --color-bg-soft: #f7fafc;
+      --color-bg-alt: #eef4f9;
+      --color-border: #d9e2ec;
+      --color-border-soft: #e4ebf2;
+      --shadow-sm: 0 1px 2px rgba(10, 92, 158, 0.04), 0 1px 3px rgba(10, 92, 158, 0.06);
+      --shadow-md: 0 4px 12px rgba(10, 92, 158, 0.08), 0 2px 4px rgba(10, 92, 158, 0.04);
+      --shadow-lg: 0 10px 25px rgba(10, 92, 158, 0.10), 0 4px 10px rgba(10, 92, 158, 0.05);
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --radius-lg: 12px;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      --font-serif: 'Source Serif Pro', Georgia, 'Times New Roman', serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--color-text);
+      background: var(--color-bg-soft);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .clinical-topbar {
+      background: var(--color-primary-dark);
+      color: #fff;
+      font-size: 12px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    .clinical-topbar::before {
+      content: "⚕ ";
+      margin-right: 6px;
+    }
+
+    .masthead {
+      background: #fff;
+      border-bottom: 3px solid var(--color-primary);
+      padding: 18px 16px;
+      text-align: center;
+    }
+
+    .masthead-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .masthead-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 22px;
+      color: var(--color-primary-dark);
+      letter-spacing: -0.01em;
+    }
+
+    .masthead-logo-icon {
+      width: 36px;
+      height: 36px;
+      background: var(--color-primary);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .masthead-tagline {
+      font-size: 12px;
+      color: var(--color-text-light);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-left: 1px solid var(--color-border);
+      padding-left: 14px;
+      font-weight: 500;
+    }
+
+    @media (max-width:560px) {
+      .masthead-tagline {
+        border-left: 0;
+        padding-left: 0;
+        font-size: 11px;
+        width: 100%;
+        border-top: 1px solid var(--color-border);
+        padding-top: 8px;
+        margin-top: 4px;
+      }
+    }
+
+    header {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0;
+    }
+
+    .bg-image {
+      text-align: center;
+    }
+
+    .bg-image img {
+      max-width: 100%;
+      height: auto;
+      display: inline-block;
+    }
+
+    .text-container {
+      display: block;
+    }
+
+    .h1-bg {
+      position: relative;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 28px 22px 20px;
+      background: #fff;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .h1-bg::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-accent) 100%);
+    }
+
+    .title_h1 {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      line-height: 1.25;
+      color: var(--color-text);
+      font-weight: 700;
+      margin: 0 0 14px;
+      letter-spacing: -0.01em;
+    }
+
+    .head-one-part {
+      color: var(--color-danger);
+    }
+
+    .head-two-part {
+      display: block;
+    }
+
+    .head-main-date {
+      font-size: 13px;
+      color: var(--color-text-light);
+      padding: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--color-border);
+    }
+
+    .head-main-date::before {
+      content: "📅";
+      font-size: 14px;
+    }
+
+    .head-main-date-title {
+      display: inline;
+      font-style: normal;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 500;
+    }
+
+    .main-subtitle {
+      display: block;
+      padding: 16px 18px;
+      color: var(--color-text);
+      font-size: 17px;
+      border-radius: var(--radius-md);
+      font-weight: 500;
+      border-left: 4px solid var(--color-primary);
+      background: var(--color-primary-light);
+      line-height: 1.55;
+      font-style: normal;
+      margin: 0;
+      box-shadow: none;
+    }
+
+    @media (max-width:640px) {
+      .title_h1 {
+        font-size: 20px;
+      }
+
+      .main-subtitle {
+        font-size: 15px;
+        padding: 14px 14px;
+      }
+
+      .h1-bg {
+        padding: 22px 16px 18px;
+      }
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px 22px 40px;
+      background: #fff;
+      border-left: 1px solid var(--color-border-soft);
+      border-right: 1px solid var(--color-border-soft);
+    }
+
+    @media (max-width:640px) {
+      main {
+        padding: 18px 14px 30px;
+      }
+    }
+
+    main p {
+      margin: 0 0 16px;
+      color: var(--color-text);
+    }
+
+    main img {
+      max-width: 100%;
+      height: auto;
+      border-radius: var(--radius-md);
+    }
+
+    main h2 {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      line-height: 1.3;
+      font-weight: 700;
+      color: var(--color-primary-dark);
+      margin: 32px 0 16px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--color-primary-light);
+      letter-spacing: -0.01em;
+    }
+
+    main h2 span {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--color-text-muted);
+      margin-top: 10px;
+      margin-bottom: 0;
+      line-height: 1.5;
+    }
+
+    main h3 {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      color: var(--color-primary-dark);
+      margin: 22px 0 12px;
+      font-weight: 600;
+    }
+
+    @media (max-width:640px) {
+      main h2 {
+        font-size: 19px;
+      }
+
+      main h2 span {
+        font-size: 15px;
+      }
+    }
+
+    main ul {
+      padding-left: 0;
+      list-style: none;
+      margin: 16px 0;
+      background: var(--color-bg-soft);
+      border: 1px solid var(--color-border-soft);
+      border-radius: var(--radius-md);
+      padding: 14px 18px 14px 20px;
+    }
+
+    main ul li {
+      position: relative;
+      padding-left: 22px;
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+
+    main ul li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 10px;
+      height: 10px;
+      border: 2px solid var(--color-primary);
+      border-radius: 50%;
+      background: #fff;
+    }
+
+    main ul li:last-child {
+      margin-bottom: 0;
+    }
+
+    .red-txt {
+      color: var(--color-danger);
+      font-weight: 600;
+    }
+
+    .doc-block {
+      padding: 20px 22px;
+      border: 1px solid var(--color-border);
+      border-left: 4px solid var(--color-primary);
+      background: #fff;
+      box-shadow: var(--shadow-sm);
+      border-radius: var(--radius-md);
+      max-width: 700px;
+      margin: 24px auto;
+      text-align: left;
+    }
+
+    .doc-block img {
+      border-radius: var(--radius-md);
+      margin-bottom: 14px;
+    }
+
+    .doc-block p {
+      padding: 0;
+      margin: 0 0 12px;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .doc-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    .doc-block p b {
+      color: var(--color-primary-dark);
+    }
+
+    figure {
+      margin: 22px 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    figure img {
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      max-width: 100%;
+      height: auto;
+    }
+
+    figure figcaption {
+      margin-top: 12px;
+      padding: 10px 14px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: var(--color-text-muted);
+      background: var(--color-bg-soft);
+      border-left: 3px solid var(--color-primary);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      text-align: left;
+      font-style: italic;
+    }
+
+    figure.cap-bold figcaption {
+      font-style: normal;
+      font-weight: 500;
+      color: var(--color-text);
+    }
+
+    .img-card {
+      border: 1px solid var(--color-border);
+      padding: 6px;
+      background: #fff;
+      box-shadow: var(--shadow-md);
+      border-radius: var(--radius-md);
+    }
+
+    .img-card2 {
+      border: 1px solid var(--color-border);
+      padding: 6px;
+      background: #fff;
+      border-radius: var(--radius-md);
+    }
+
+    .pachino-ramka312-block {
+      margin: 24px 0;
+    }
+
+    .pachino-ramka312 {
+      background: var(--color-danger-light);
+      border: 1px solid rgba(192, 57, 43, 0.25);
+      border-left: 4px solid var(--color-danger);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      color: var(--color-text);
+      font-weight: 500;
+      box-shadow: none;
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.6;
+      position: relative;
+    }
+
+    .pachino-ramka312::before {
+      content: "⚠";
+      position: absolute;
+      top: 14px;
+      right: 18px;
+      color: var(--color-danger);
+      font-size: 22px;
+      opacity: 0.7;
+    }
+
+    .pachino-ramka312 .obertka-1 {
+      display: block;
+    }
+
+    .rev-block {
+      margin: 24px 0;
+      padding: 20px 22px;
+      background: var(--color-primary-light);
+      border: 1px solid rgba(10, 92, 158, 0.15);
+      border-left: 4px solid var(--color-primary);
+      border-radius: var(--radius-md);
+      box-shadow: none;
+    }
+
+    .rev-block p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    .rev-block img {
+      border-radius: var(--radius-md);
+      margin-bottom: 14px;
+      max-width: 100%;
+    }
+
+    .rev-block font {
+      display: block;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(10, 92, 158, 0.15);
+      color: var(--color-primary-dark);
+      font-size: 15px;
+    }
+
+    .rev-block font b {
+      font-weight: 600;
+    }
+
+    .recept {
+      background: #fff;
+      padding: 20px 22px;
+      box-shadow: var(--shadow-md);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--color-border);
+      border-top: 4px solid var(--color-success);
+      margin: 24px 0;
+      position: relative;
+    }
+
+    .recept::before {
+      content: "℞";
+      position: absolute;
+      top: 14px;
+      right: 20px;
+      font-size: 32px;
+      color: var(--color-success);
+      font-family: var(--font-serif);
+      opacity: 0.4;
+      line-height: 1;
+    }
+
+    .recept p b {
+      color: var(--color-primary-dark);
+      font-size: 16px;
+    }
+
+    .my-ul-0-green {
+      margin: 12px 0 0 !important;
+      padding: 0 !important;
+      background: transparent !important;
+      border: 0 !important;
+      list-style: none;
+    }
+
+    .my-ul-0-green li {
+      position: relative;
+      display: block;
+      padding: 10px 0 10px 28px !important;
+      margin: 0 !important;
+      border-bottom: 1px solid var(--color-border-soft);
+      list-style: none;
+    }
+
+    .my-ul-0-green li::before {
+      content: "✓" !important;
+      position: absolute;
+      top: 10px;
+      left: 0;
+      color: var(--color-success);
+      font-size: 16px;
+      line-height: 1.5;
+      font-weight: 700;
+      border: 0 !important;
+      background: transparent !important;
+      width: auto !important;
+      height: auto !important;
+      border-radius: 0 !important;
+    }
+
+    .my-ul-0-green li:last-child {
+      border-bottom: 0;
+    }
+
+    .my-ul-0-green li b {
+      color: var(--color-primary-dark);
+      font-size: 16px;
+    }
+
+    .my-ul-0-green font {
+      font-size: 14px;
+      display: block;
+      margin-top: 4px;
+      color: var(--color-text-muted);
+    }
+
+    .obertk512 {
+      display: block;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--color-border);
+      max-width: 780px;
+      margin: 28px auto;
+      padding: 0;
+      line-height: 1.5;
+      color: var(--color-text);
+      background: #fff;
+      border-radius: var(--radius-md);
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .obertk512 h1 {
+      font-family: var(--font-serif);
+      line-height: 1.3;
+      margin: 0;
+      color: #fff;
+      font-size: 18px;
+      padding: 16px 20px;
+      font-weight: 600;
+      background: var(--color-primary);
+      border: 0;
+      border-radius: 0;
+    }
+
+    .block-offer-actions-block {
+      padding: 10px 22px 22px;
+      border: 0;
+    }
+
+    .obertk512 ol {
+      padding-left: 0;
+      margin-top: 10px;
+      margin-bottom: 0;
+      counter-reset: benefit;
+      list-style: none;
+    }
+
+    .obertk512 li {
+      line-height: 1.4;
+      padding: 16px 0 16px 50px;
+      border-bottom: 1px solid var(--color-border-soft);
+      position: relative;
+      counter-increment: benefit;
+    }
+
+    .obertk512 li::before {
+      content: counter(benefit);
+      position: absolute;
+      left: 0;
+      top: 14px;
+      width: 36px;
+      height: 36px;
+      background: var(--color-primary-light);
+      color: var(--color-primary-dark);
+      border-radius: 50%;
+      font-weight: 700;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--color-primary);
+    }
+
+    .obertk512 li::marker {
+      content: none;
+    }
+
+    .obertk512 li:last-child {
+      border-bottom: 0;
+    }
+
+    .obertk512 li font {
+      line-height: 1.3;
+      color: var(--color-primary-dark);
+      text-align: left;
+      font-weight: 600;
+      font-size: 17px;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .block-offer-actions-block li span {
+      display: block;
+      font-size: 15px;
+      line-height: 1.5;
+      font-weight: 400;
+      color: var(--color-text-muted);
+      margin: 0;
+      padding: 0;
+      border-bottom: 0;
+    }
+
+    .table-block {
+      display: block;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      max-width: 700px;
+      margin: 28px auto;
+      padding: 0;
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--color-text);
+      background: #fff;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .table-block h1 {
+      font-family: var(--font-serif);
+      line-height: 1.35;
+      margin: 0;
+      color: #fff;
+      font-size: 17px;
+      padding: 16px 20px;
+      font-weight: 600;
+      background: var(--color-primary);
+      border: 0;
+      border-radius: 0;
+    }
+
+    .table {
+      width: 100%;
+      max-width: 100%;
+      border-collapse: collapse;
+      font-family: var(--font-sans);
+      margin: 0;
+      background: #fff;
+    }
+
+    .table tr:nth-child(even) td {
+      background: var(--color-bg-soft) !important;
+    }
+
+    .table td {
+      border: 0 !important;
+      border-bottom: 1px solid var(--color-border-soft) !important;
+      padding: 12px 16px !important;
+      vertical-align: middle;
+      background: #fff !important;
+    }
+
+    .table tr:last-child td {
+      border-bottom: 0 !important;
+    }
+
+    .table td.one {
+      text-align: left;
+      width: 75%;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--color-text);
+    }
+
+    .table td.two {
+      font-size: 18px;
+      color: var(--color-success);
+      text-align: right;
+      font-weight: 700;
+      width: 25%;
+      white-space: nowrap;
+    }
+
+    @media (max-width:560px) {
+      .table td.one {
+        font-size: 14px;
+      }
+
+      .table td.two {
+        font-size: 16px;
+      }
+
+      .table td {
+        padding: 10px 12px !important;
+      }
+    }
+
+    .pachino-ramka2 {
+      text-align: left;
+      color: var(--color-success);
+      font-weight: 600;
+      border: 1px solid rgba(30, 132, 73, 0.25);
+      border-left: 4px solid var(--color-success);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      background: var(--color-success-light);
+      box-shadow: none;
+      margin: 20px 0;
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    .pachino-ramka {
+      border: 1px solid rgba(183, 121, 31, 0.3);
+      border-left: 4px solid var(--color-warning);
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: #fff9ef;
+      margin: 20px 0;
+      font-size: 16px;
+      line-height: 1.55;
+      position: relative;
+    }
+
+    .pachino-ramka::before {
+      content: "🕐";
+      position: absolute;
+      top: 14px;
+      right: 18px;
+      font-size: 22px;
+      opacity: 0.8;
+    }
+
+    .ramka-title {
+      display: block;
+      color: var(--color-warning);
+      padding: 0;
+      margin-bottom: 10px;
+      font-weight: 700 !important;
+      background: transparent;
+      text-transform: uppercase;
+      font-size: 13px;
+      letter-spacing: 0.06em;
+    }
+
+    .pachino-ramka font {
+      color: var(--color-danger);
+      font-weight: 600;
+    }
+
+    .noclose-cta {
+      font-size: 15px;
+      max-width: 780px;
+      margin: 16px auto;
+      display: block;
+      background: var(--color-danger-light);
+      border: 1px solid rgba(192, 57, 43, 0.2);
+      padding: 12px 16px;
+      border-radius: var(--radius-md);
+      line-height: 1.5;
+    }
+
+    .pre-cta {
+      display: block;
+      color: var(--color-success);
+      font-weight: 500;
+      font-size: 16px;
+      margin-top: 12px;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    .pachinoform {
+      padding: 0;
+      font-size: 17px;
+      line-height: 1.5;
+      color: var(--color-text);
+      border: 1px solid var(--color-border);
+      background: #fff;
+      display: block;
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 780px;
+      margin: 24px auto;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+
+    .pachinoform_title {
+      display: flex;
+      gap: 16px;
+      max-width: none;
+      align-self: stretch;
+      text-align: left;
+      background: var(--color-primary);
+      color: #fff;
+      padding: 20px 24px;
+      align-items: center;
+    }
+
+    .pachinoform_title_logo {
+      flex-shrink: 0;
+      background: #fff;
+      padding: 6px;
+      border-radius: 50%;
+      width: 56px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .pachinoform_title_logo img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .pachinoform_title_text {
+      align-self: center;
+      color: #fff;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+
+    .pachinoform_title_text>b {
+      display: block;
+      line-height: 1.3;
+      font-size: 17px;
+      margin-bottom: 4px;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .pachinoform_order {
+      max-width: none;
+      font-weight: 500;
+      font-size: 15px;
+      margin: 0;
+      text-align: center;
+      padding: 16px 24px;
+      background: var(--color-primary-light);
+      border-bottom: 1px solid var(--color-border-soft);
+      color: var(--color-text);
+      line-height: 1.5;
+    }
+
+    .pachinoform_order>b {
+      color: var(--color-danger);
+      font-weight: 700;
+    }
+
+    .pachinoform_value {
+      display: flex;
+      color: var(--color-text);
+      font-weight: 600;
+      font-size: 15px;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 24px 0;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pachinoform_value_current {
+      border: 2px solid var(--color-danger);
+      color: var(--color-danger);
+      line-height: 1;
+      font-size: 22px;
+      padding: 6px 18px;
+      margin: 0 6px;
+      border-radius: var(--radius-sm);
+      background: var(--color-danger-light);
+      font-weight: 700;
+    }
+
+    .pachinoform_value_total {
+      font-size: 18px;
+      color: var(--color-text-muted);
+    }
+
+    .pachinoform_price {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      margin: 20px 0 0;
+      padding: 0 24px;
+    }
+
+    .pachinoform_price_old span {
+      display: block;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      color: var(--color-text-light);
+      position: relative;
+      line-height: 1;
+    }
+
+    .pachinoform_price_old span::before {
+      position: absolute;
+      content: "";
+      left: -4px;
+      top: 50%;
+      right: -4px;
+      border-top: 2px solid var(--color-danger);
+      transform: rotate(-12deg);
+    }
+
+    .pachinoform_price_new span {
+      display: inline-block;
+      background: var(--color-success);
+      color: #fff;
+      text-shadow: none;
+      font-size: 32px;
+      padding: 8px 20px;
+      font-weight: 700;
+      line-height: 1;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 4px 12px rgba(30, 132, 73, 0.25);
+    }
+
+    .pachinoform form {
+      padding: 22px 24px 20px;
+    }
+
+    .pachinoform .name-input,
+    .pachinoform .phone-input {
+      color: var(--color-text);
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+
+    .pachinoform .name-input label,
+    .pachinoform .phone-input label {
+      font-weight: 500;
+      font-size: 14px;
+      color: var(--color-text-muted);
+      margin-bottom: 6px;
+      display: block;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .pachinoform .name-input input,
+    .pachinoform .phone-input input {
+      font: inherit;
+      color: var(--color-text);
+      box-sizing: border-box;
+      width: 100%;
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      min-width: 0;
+      background: #fff;
+      border: 1.5px solid var(--color-border);
+      font-size: 16px !important;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .pachinoform .name-input input:focus,
+    .pachinoform .phone-input input:focus,
+    .pachinoform input:focus {
+      outline: 0;
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 3px rgba(10, 92, 158, 0.15);
+    }
+
+    .pachinoform .button-submit {
+      text-align: center;
+      width: 100%;
+      margin: 6px auto 0;
+      text-decoration: none;
+      border-radius: var(--radius-sm);
+      color: #fff;
+      border: 0;
+      padding: 16px 20px;
+      cursor: pointer;
+      background: var(--color-primary);
+      font-size: 17px;
+      line-height: 1.3;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      transition: background 0.15s ease, transform 0.05s ease;
+      box-shadow: 0 4px 12px rgba(10, 92, 158, 0.25);
+      font-family: var(--font-sans);
+    }
+
+    .pachinoform .button-submit:hover {
+      background: var(--color-primary-dark);
+    }
+
+    .pachinoform .button-submit:active {
+      transform: translateY(1px);
+    }
+
+    .pachinoform .button-submit:focus {
+      outline: 0;
+      box-shadow: 0 0 0 3px rgba(10, 92, 158, 0.25);
+    }
+
+    .pachinoform ::placeholder {
+      color: var(--color-text-light);
+      opacity: 1;
+      font-size: 15px !important;
+    }
+
+    .pachinoform_footer {
+      text-align: center;
+      color: var(--color-text-muted);
+      font-size: 13px;
+      padding: 14px 24px 20px;
+      background: var(--color-bg-soft);
+      border-top: 1px solid var(--color-border-soft);
+      line-height: 1.5;
+    }
+
+    .pachinoform_footer img {
+      margin-top: 10px;
+      max-width: 100%;
+      height: auto;
+      opacity: 0.85;
+    }
+
+    @media (max-width:500px) {
+      .pachinoform_title {
+        gap: 10px;
+        padding: 16px 18px;
+      }
+
+      .pachinoform_title_text {
+        font-size: 13px;
+      }
+
+      .pachinoform_title_text>b {
+        font-size: 15px;
+      }
+
+      .pachinoform_value {
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: 14px;
+      }
+
+      .pachinoform_price_new span {
+        font-size: 26px;
+      }
+
+      .pachinoform_price_old span {
+        font-size: 20px;
+      }
+
+      .pachinoform form {
+        padding: 18px 18px 18px;
+      }
+
+      .pachinoform_order {
+        padding: 14px 18px;
+        font-size: 14px;
+      }
+
+      .blc-pck {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin-top: 8px;
+      }
+
+      .pachinoform_value_current {
+        margin: 0;
+      }
+    }
+
+    .comments {
+      max-width: 900px;
+      margin: 32px auto 20px;
+      background: #fff;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--color-border);
+      overflow: hidden;
+    }
+
+    .comments__header {
+      padding: 16px 20px;
+      background: var(--color-primary);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .comments__header-title {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 600;
+      margin: 0;
+      color: #fff;
+      letter-spacing: 0.02em;
+    }
+
+    .comments__item-list {
+      padding: 8px 20px;
+    }
+
+    .comments__item {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--color-border-soft);
+    }
+
+    .comments__item:last-child {
+      border-bottom: 0;
+    }
+
+    .comments__item-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .comments__item-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid var(--color-border);
+    }
+
+    .comments__item-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .comments__item-name {
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--color-primary-dark);
+      margin: 0 0 2px;
+    }
+
+    .comments__item-info p:last-child,
+    .comments__item-info .startdate,
+    .comments__item-info .nowdate {
+      font-size: 12px;
+      color: var(--color-text-light);
+      margin: 0;
+    }
+
+    .comments__item-body {
+      padding-left: 56px;
+    }
+
+    .comments__item-content {
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--color-text);
+      margin: 0;
+    }
+
+    .comments__item-content img {
+      border-radius: var(--radius-sm);
+      margin-top: 10px;
+    }
+
+    .comm-obert-reply {
+      padding-left: 28px;
+      border-left: 2px solid var(--color-primary-light);
+      margin-left: 8px;
+    }
+
+    .comm-obert-reply .comments__item.reply {
+      border-bottom: 1px solid var(--color-border-soft);
+    }
+
+    @media (max-width:560px) {
+      .comments__item-body {
+        padding-left: 0;
+      }
+
+      .comm-obert-reply {
+        padding-left: 16px;
+      }
+    }
+
+    .form-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .custom-form {
+      max-width: 100%;
+      margin: 0 auto;
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--color-border);
+      box-sizing: border-box;
+      font-family: var(--font-sans) !important;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: var(--color-bg-soft);
+      border-radius: var(--radius-md);
+    }
+
+    .custom-form__top-field {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .custom-form__ava-block {
+      position: relative;
+      width: 54px;
+      height: 54px;
+      overflow: hidden;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px dashed var(--color-border);
+      transition: 0.2s;
+      flex: 0 0 auto;
+      background: #fff;
+    }
+
+    .custom-form__ava-label {
+      font-size: 11px;
+      text-align: center;
+      line-height: 1.2;
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 400;
+      color: var(--color-text-light);
+      padding: 4px;
+    }
+
+    .custom-form__ava-label_red-text {
+      color: var(--color-danger);
+    }
+
+    .custom-form__name {
+      width: 100%;
+      max-width: 320px;
+      display: inline-block;
+      outline: none;
+      border: 1.5px solid var(--color-border);
+      padding: 10px 14px;
+      font-size: 14px;
+      height: 42px;
+      box-sizing: border-box;
+      font-family: inherit;
+      border-radius: var(--radius-sm);
+      background: #fff;
+    }
+
+    .custom-form__message {
+      resize: none;
+      width: 100%;
+      outline: none;
+      border: 1.5px solid var(--color-border);
+      padding: 12px 14px;
+      min-height: 90px;
+      font-size: 14px;
+      line-height: 1.5;
+      font-family: inherit;
+      box-sizing: border-box;
+      border-radius: var(--radius-sm);
+      background: #fff;
+    }
+
+    .custom-form__bottom-field {
+      display: flex;
+      flex-direction: row;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .custom-form__btn {
+      outline: none;
+      padding: 10px 24px;
+      background: var(--color-primary);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background 0.15s ease;
+      cursor: pointer;
+      text-transform: uppercase;
+      border: 0;
+      font-family: var(--font-sans);
+      border-radius: var(--radius-sm);
+      text-decoration: none !important;
+      letter-spacing: 0.04em;
+    }
+
+    .custom-form__btn:hover {
+      background: var(--color-primary-dark);
+    }
+
+    .custom-form__photo-label {
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 400;
+      border: none;
+      color: var(--color-primary);
+      text-decoration: underline;
+    }
+
+    .trust-strip {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      border: 1px solid var(--color-border-soft);
+      border-top: 0;
+      padding: 20px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--color-text-muted);
+      font-weight: 500;
+    }
+
+    .trust-item-icon {
+      color: var(--color-primary);
+      font-size: 18px;
+    }
+
+    .clinical-footer {
+      max-width: 900px;
+      margin: 0 auto 0;
+      padding: 24px 22px 36px;
+      background: #fff;
+      border: 1px solid var(--color-border-soft);
+      border-top: 1px solid var(--color-border);
+      text-align: center;
+      font-size: 12px;
+      color: var(--color-text-light);
+      line-height: 1.6;
+    }
+
+    .clinical-footer a {
+      color: var(--color-primary);
+      text-decoration: none;
+    }
+
+    .product-center {
+      display: block;
+      max-width: 220px;
+      width: 100%;
+      margin: 16px auto;
+    }
+
+    #overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      z-index: 100;
+      transition: opacity 0.3s ease;
+    }
+
+    #popup3 {
+      background-size: cover;
+      background-position: center;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      padding: 20px;
+      background-color: white;
+      box-shadow: var(--shadow-lg);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      max-width: 800px;
+      width: 93%;
+      height: 87%;
+      overflow-y: auto;
+      max-height: 100vh;
+      z-index: 999999;
+    }
+
+    body input[name="phone"] {
+      background-repeat: no-repeat !important;
+      background-position: left 15px center !important;
+    }
+
+    main center {
+      display: block;
+      text-align: center;
+    }
+
+    .sf-hidden {
+      display: none !important;
+    }
+
+    .quote-inline {
+      margin: 20px 0;
+      padding: 16px 20px;
+      background: var(--color-bg-soft);
+      border-left: 4px solid var(--color-text-light);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      font-style: italic;
+      color: var(--color-text-muted);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .quote-inline .quote-name {
+      display: block;
+      margin-top: 10px;
+      font-style: normal;
+      font-weight: 600;
+      color: var(--color-primary-dark);
+      font-size: 14px;
+    }
+
+    @media (max-width:480px) {
+      body {
+        font-size: 16px;
+      }
+
+      main p {
+        font-size: 16px;
+      }
+
+      .doc-block {
+        padding: 16px;
+      }
+
+      .rev-block {
+        padding: 16px;
+      }
+
+      .recept {
+        padding: 16px;
+      }
+
+      .block-offer-actions-block {
+        padding: 6px 16px 16px;
+      }
+
+      .obertk512 li {
+        padding-left: 44px;
+      }
+
+      .obertk512 li::before {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+      }
+    }
+
+    @keyframes example {
+      0% {
+        opacity: 0;
+      }
+
+      100% {
+        opacity: 1;
+      }
+    }
+
+    @keyframes blinker {
+      from {
+        opacity: 1.0;
+      }
+
+      to {
+        opacity: 0.7;
+      }
+    }
+  </style>
+
+  <script src="js/dtime.js"></script>
+</head>
+
+<body>
+
+  <div class="clinical-topbar">Sonderreportage · Gesundheit und Gesellschaft</div>
+
+  <div class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-logo">
+        <span class="masthead-logo-icon">+</span>
+        <span>GesundheitsInfo Österreich</span>
+      </div>
+      <div class="masthead-tagline">Reportagen aus dem öffentlichen Gesundheitswesen</div>
+    </div>
+  </div>
+
+  <header>
+    <div class="bg-image"></div>
+  </header>
+  <div class="text-container"></div>
+  <div class="h1-bg split">
+    <h1 class="title_h1">
+      <span class="head-one-part">„WENN MAN DAS WASSER NICHT MEHR HALTEN KANN, VERGISST EINEN DIE FAMILIE.“</span>
+      <span class="head-two-part">DER JUNGE ARZT, DER VON PFLEGEHEIM ZU PFLEGEHEIM FÄHRT UND VERGESSENEN ALTEN DAMEN ZURÜCKGIBT, WAS SONST NIEMAND KANN: DIE KONTROLLE ÜBER DIE BLASE UND DIE WÜRDE. SEINE METHODE HAT DIE GESAMTE ÄRZTESCHAFT ÜBERRASCHT.</span>
+    </h1>
+
+    <div class="tdate head-main-date">
+      <span class="head-main-date-title">Veröffentlicht: </span>
+      <span class="startdate">
+        <script>dtime_nums(-3, true)</script>, 09:36
+      </span>
+    </div>
+
+    <div class="main-subtitle">
+      Wie ein 30-jähriger Arzt, Dr. Lukas Gruber, seine Stelle in einer Wiener Privatklinik aufgab, um Pensionistinnen zu helfen, die in Pflegeheimen vergessen wurden — alten Damen, die von ihren Familien genau deshalb zurückgelassen wurden, weil sie den Harn nicht mehr halten konnten, die Harnverluste täglich wurden und die Scham für alle unerträglich. Und wie ihnen die von ihm gemeinsam mit einem Forschungszentrum entwickelte Methode die Kontrolle zurückgab — ohne Operation und ohne Medikamente mit schweren Nebenwirkungen.
+    </div>
+  </div>
+
+  <main>
+
+    <!-- 📸 ФОТО 1 -->
+    <img alt="Dr. Lukas Gruber im Gespräch mit einer Bewohnerin eines Pflegeheims"
+      src="https://static.joxi.pro/1779893558949-ba07f5cf-bd47-430a-a44e-b207325d3639.jpg"
+      style="margin-bottom:14px;margin-top:0">
+
+    <p>
+      An einem Donnerstagmorgen kamen wir in eine kleine Gemeinde im steirischen Murtal. Der Weg zum Pflegeheim führt über eine gepflasterte Gasse, vorbei an alten Häusern mit Zäunen und bellenden Hunden. „Sie suchen den Herrn Doktor Gruber?“ — fragte die Verkäuferin im Greißler an der Ecke. „Donnerstags kommt er her. Die alten Damen warten schon beim Tor. Manche weinen, wenn sie ihn sehen.“
+    </p>
+    <p>
+      So hörten wir zum ersten Mal von Dr. Lukas Gruber — einem 30-jährigen Arzt, der seine Stelle in einer Wiener Privatklinik aufgab, um zu tun, wozu kein anderer Arzt bereit war: von Pflegeheim zu Pflegeheim zu fahren und jene Pensionistinnen zu behandeln, die von ihren eigenen Familien zurückgelassen wurden.
+    </p>
+    <p>
+      Der Grund für das Zurücklassen? Fast immer derselbe: <b>die alten Damen konnten den Harn nicht mehr halten.</b> Die Harninkontinenz wurde schwer. Die Harnverluste passierten mehrmals täglich, Tag und Nacht. Nasse Wäsche, Geruch, ständige Scham. Und dann — genau dann, wenn sie die meiste Hilfe gebraucht hätten — entschieden die Familien, dass es zu viel ist. Zu schwer. Zu peinlich. Die tägliche Pflege zu teuer. Und sie brachten sie ins Pflegeheim.
+    </p>
+
+    <div class="quote-inline">
+      „Meine Tochter hat gesagt: ‚Mama, ich kann nicht jeden Morgen deine Bettwäsche waschen. Ich schaffe das nicht.‘ Am nächsten Tag hat sie mich hergebracht. Seit 3 Jahren war sie nicht mehr zu Besuch.“
+      <span class="quote-name">— Frau Hermine, 79 Jahre, Pflegeheim im Murtal</span>
+    </div>
+
+    <div class="quote-inline">
+      „Als die Inkontinenz völlig außer Kontrolle geriet, sagte mein Mann, so könne er nicht leben. Er ist gegangen. Die Kinder haben sich auf seine Seite gestellt. Sie haben mich hergebracht und sind verschwunden.“
+      <span class="quote-name">— Frau Aloisia, 73 Jahre, aus dem Linzer Umland</span>
+    </div>
+
+    <h2>
+      „Ich habe gesehen, was Vergessenwerden bedeutet. Und ich habe beschlossen, nicht wegzuschauen“
+      <span>Exklusivinterview mit Dr. Lukas Gruber — dem Arzt, der auf ein Gehalt von über 5.000 Euro netto verzichtet hat, um jenen zu helfen, die niemanden mehr haben</span>
+    </h2>
+
+    <!-- 📸 ФОТО 2 -->
+    <div class="doc-block">
+      <img alt="Dr. Lukas Gruber"
+        src="https://static.joxi.pro/1779448922076-2afdcab2-9a6a-43f8-a83f-95b493841322.jpg">
+      <p>Dr. Lukas Gruber: „Als ich mit 28 zum ersten Mal als Freiwilliger ein Pflegeheim betrat, war ich auf das, was ich sah, nicht vorbereitet. Eine 76-jährige Frau, die Frau Maria, saß mit leerem Blick auf der Bettkante, in einer Einlage. Seit 4 Monaten hatte sie ihr Zimmer nicht verlassen. Sie nahm meine Hand und sagte zu mir:
+        <b>„Herr Doktor, meine Tochter hat mich hergebracht, als die Inkontinenz nicht mehr zu bewältigen war. Sie hat gesagt, sie könne sich nicht um mich kümmern. Das war vor zwei Jahren. Seitdem ist sie nie wiedergekommen.“</b>
+      </p>
+      <p><b>IN DIESEM MOMENT HABE ICH VERSTANDEN, DASS GENAU DIESE FRAUEN MICH AM DRINGENDSTEN BRAUCHEN —
+          <span class="red-txt">JENE, DIE DIE GANZE WELT VERGESSEN HAT, GENAU DESHALB, WEIL SIE IHREN HARN NICHT MEHR HALTEN KÖNNEN.“</span></b>
+      </p>
+    </div>
+
+    <p>
+      Dr. Gruber spricht ruhig und doch mit unüberhörbarer Intensität. Seit zwei Jahren ist er in den Pflegeheimen Österreichs unterwegs — von Graz über Linz, von Klagenfurt bis Innsbruck. Und überall findet er dasselbe alarmierende Bild: alte Damen mit schwerer Harninkontinenz, die keine echte Behandlung bekommen, sondern nur Inkontinenzeinlagen und Anticholinergika, die ihr Gedächtnis und ihre Verdauung zerstören.
+    </p>
+
+    <p>
+      „Die meisten dieser Frauen sind wegen der Inkontinenz hier gelandet. Die Blase wurde überaktiv. Die Harnverluste häuften sich. Die Familie fühlte sich hilflos und hat sich geschämt. Und als sie es allein nicht mehr geschafft haben, haben die Familien entschieden, dass sie zur Belastung geworden sind. Das ist das Wort, das ich in Pflegeheimen am häufigsten höre:
+      <b>„Belastung“</b>. Die eigene Mutter nennen sie eine Belastung.“
+    </p>
+
+    <div class="quote-inline">
+      „Sie haben mich nicht hergebracht, weil sie mich nicht lieben. Sie haben mich hergebracht, weil ich um 3 Uhr früh, völlig durchnässt, das ganze Haus geweckt habe. Meine Schwiegertochter hat gesagt: entweder ich oder sie. Mein Sohn hat sie gewählt.“
+      <span class="quote-name">— Frau Theresia, 71 Jahre, Pflegeheim in Klagenfurt</span>
+    </div>
+
+    <h2>
+      „Inkontinenzeinlagen und Anticholinergika lösen gar nichts — sie überdecken nur den Verfall“
+      <span>Dr. Lukas Gruber erklärt, warum die in Pflegeheimen und Apotheken übliche Behandlung scheitert</span>
+    </h2>
+
+    <p><b>Dr. Lukas Gruber:</b></p>
+    <p>— Ich sage es ehrlich: Was ich in diesen Pflegeheimen gesehen habe, hat mich empört. Frauen zwischen 55 und 80, denen man seit Jahren dieselben Inkontinenzeinlagen und dieselben Anticholinergika gibt — Mittel, die die Symptome für ein paar Stunden überdecken, ohne die eigentliche Ursache zu behandeln. Der Beckenboden wird weiter schwächer. Die Blasenmuskulatur wird immer überaktiver. Die Chemie der Anticholinergika verursacht schwere Mundtrockenheit, chronische Verstopfung und bei alten Damen Verwirrtheit und ein erhöhtes Demenzrisiko — Tag für Tag.
+    </p>
+
+    <p>Das ist ein Teufelskreis: Inkontinenz → Windeln und Anticholinergika → die Blase wird überaktiver → höhere Dosen → schwere Nebenwirkungen → weitere Medikamente gegen die Nebenwirkungen → der Zustand verschlechtert sich. Und niemand sagt ihnen die Wahrheit: <b>dass es eine Methode gibt, den Beckenboden zu stärken und den Harntrakt von innen zu regenerieren, statt nur die Symptome mit Inkontinenzeinlagen zu verwalten.</b>
+    </p>
+
+    <!-- 📸 ФОТО 3 -->
+    <figure>
+      <img class="img-card" src="https://static.joxi.pro/1779893722214-ae971b14-4c8b-48a4-9a8e-772e8e6f9352.jpg">
+      <figcaption>
+        Frau Anna, 74 Jahre, Pflegeheim in Linz. Schwere Harninkontinenz — mehrmals täglich Harnverluste. Seit 5 Monaten verlässt sie ihr Zimmer nicht. Auf dem Nachtkästchen — Inkontinenzeinlagen und Anticholinergika, die nichts verändert haben.
+      </figcaption>
+    </figure>
+
+    <div class="pachino-ramka312-block">
+      <p class="pachino-ramka312">
+        <span class="obertka-1">
+          Unwillkürlicher Harnverlust nach dem 40. bis 45. Lebensjahr ist kein „normales Altern“ — es ist ein Zeichen dafür, dass der Beckenboden schwächer wird, der Blasenmuskel überaktiv wird und das Gewebe des Harntrakts geschädigt ist.
+          <br><br>
+          Inkontinenzeinlagen und Anticholinergika behandeln nur die Symptome, während der Schaden still fortschreitet. Ohne echte Regeneration von Beckenboden und Harntrakt wird die Inkontinenz allmählich schlimmer — und dann bleibt nur noch lebenslange Inkontinenzeinlagen, eine Operation oder das Pflegeheim.
+        </span>
+      </p>
+    </div>
+
+    <p><b>Dr. Lukas Gruber:</b></p>
+
+    <p>— Bitte verstehen Sie den Ernst der Lage. Bei den meisten dieser Frauen ist die Beckenbodenmuskulatur hochgradig geschwächt. Sie leben in ständiger Angst und Scham — wenn sie ihr Zimmer überhaupt noch zu verlassen wagen. Jeder Gang auf die Straße ist eine Qual. <b>ANTICHOLINERGIKA KÖNNEN DEN BECKENBODEN NICHT WIEDERHERSTELLEN — SIE ÜBERDECKEN DIE SYMPTOME NUR BIS ZUM ZUSAMMENBRUCH!</b>
+    </p>
+
+    <p>
+      Und was am meisten schmerzt: Diese Frauen haben niemanden mehr an ihrer Seite. Die Familie hat sie genau dann verlassen, als die Inkontinenz nicht mehr zu bewältigen war. Sie sind allein in einem kleinen Zimmer und warten. Manche wissen nicht einmal mehr, worauf.
+    </p>
+
+    <div class="quote-inline">
+      „Ich habe drei Kinder großgezogen. Mein ganzes Leben habe ich gearbeitet. Und als die Inkontinenz so schlimm wurde, dass ich es nicht mehr rechtzeitig aufs WC geschafft habe — haben sie mich hergebracht. Als würde ich für sie nicht mehr existieren. Als wäre ich schon gestorben.“
+      <span class="quote-name">— Frau Elisabeth, 82 Jahre, Pflegeheim in Graz</span>
+    </div>
+
+    <div class="quote-inline">
+      „35 Jahre habe ich als Sekretärin gearbeitet. Die Inkontinenz hat nach der Menopause mit 52 begonnen. Mein Mann hat gesagt, so könne er nicht weiterleben. Er hat seine Arbeit, sein eigenes Leben. Ich verstehe das. Aber es tut mehr weh als jeder körperliche Schmerz.“
+      <span class="quote-name">— Frau Margarete, 68 Jahre, Pflegeheim in Wien</span>
+    </div>
+
+    <!-- 📸 ФОТО 4 -->
+    <figure class="Figure" style="text-align:center">
+      <img src="https://static.joxi.pro/1779893722214-849f1bff-ba05-4420-ae53-7407d6feccf7.jpg" style="margin:0 auto">
+      <figcaption>
+        <b>Links: eine gesunde Blase mit kräftigem Beckenboden und normalem Muskeltonus. Rechts: eine überaktive Blase — geschwächter Beckenboden, chronische Entzündung, verlorene Kontrolle. Das ist die Realität von mehr als 80 % der Heimbewohnerinnen. Anticholinergika stellen den Beckenboden nicht wieder her.</b>
+      </figcaption>
+    </figure>
+
+    <p class="red-txt">
+      Festzuhalten ist: In 2 von 3 Fällen verschlechtert sich die Inkontinenz selbst bei täglicher Einnahme von Anticholinergika weiter, weil die eigentliche Ursache — der geschwächte Beckenboden und die überaktive Blase — unbehandelt bleibt.
+    </p>
+
+    <p class="red-txt">
+      Nach jahrelanger Einnahme von Anticholinergika verlieren viele Patientinnen nicht nur die Kontrolle über die Blase, sondern auch ihre geistige Gesundheit und ihre Verdauung. Verwirrtheit, frühe Demenz, chronische Verstopfung — das ist der Preis, den jene zahlen, denen nie jemand eine echte Alternative angeboten hat.
+    </p>
+
+    <h2>
+      Geschichten, die mir das Herz gebrochen haben — und die mir die größte Hoffnung gegeben haben
+    </h2>
+
+    <p><b>Dr. Lukas Gruber:</b></p>
+
+    <p>— Lassen Sie mich erzählen, was ich jede Woche sehe. Keine Zahlen. Keine Statistiken. Frauen. Mit Namen, mit Geschichten, und mit Kindern, die nicht mehr zu Besuch kommen.</p>
+
+    <!-- 📸 ФОТО 5 -->
+    <figure class="cap-bold">
+      <img class="img-card" src="https://static.joxi.pro/1778142925769-ab7d1e11-8df2-44ee-b472-2a3be72bb7b3.jpg">
+      <figcaption>
+        Frau Gertrude, 77 Jahre. Schwere Dranginkontinenz — schafft es nicht rechtzeitig aufs WC, mehrmals täglich Harnverluste. Ihre Tochter hat sie vor 2 Jahren ins Heim gebracht: „Ich kann sie nicht mehrmals am Tag umziehen, ich habe auch mein eigenes Leben.“
+      </figcaption>
+    </figure>
+
+    <div class="quote-inline">
+      „Ich traue mich nicht mehr, mich auf die Couch im Wohnzimmer zu setzen. Ich schaffe keine Nacht mehr ohne Harnverlust. Mein Körper gehorcht mir nicht mehr. In der Früh schaue ich auf die Bettwäsche und weine vor Scham — wieder nass. Meine Schwiegertochter hat einmal zu mir gesagt: ‚Wie soll ich dir die Enkelkinder anvertrauen, wenn man sich nicht einmal auf die Couch setzen kann?‘ Sie hat recht gehabt. Aber diese Worte haben mich innerlich zerstört.“
+      <span class="quote-name">— Frau Gertrude, 77 Jahre</span>
+    </div>
+
+    <!-- 📸 ФОТО 6 -->
+    <figure class="cap-bold">
+      <img class="img-card" src="https://static.joxi.pro/1779894252397-3c403365-75e3-485a-99e1-21c04aa438b0.jpg">
+      <figcaption>
+        Frau Leopoldine, 75 Jahre. Schwere Mischinkontinenz — Harnverlust bei Belastung und unkontrollierter Harndrang. Seit 8 Monaten verlässt sie ihr Zimmer nicht. „Man hat mir gesagt, ich sei zu alt für eine Operation. Ich solle mich damit abfinden.“
+      </figcaption>
+    </figure>
+
+    <div class="quote-inline">
+      „Mein ganzes Leben war ich Schneiderin. Drei Kinder habe ich großgezogen. Jetzt schaffe ich es nicht rechtzeitig aufs WC und meine Kleidung ist mehrmals täglich durchnässt. Meine Kinder arbeiten in Wien. Sie zahlen den Selbstbehalt, und das war es. Ich mache ihnen keinen Vorwurf. Aber nachts, wenn es wieder passiert und niemand kommt … frage ich mich, ob das Ende so aussieht.“
+      <span class="quote-name">— Frau Leopoldine, 75 Jahre</span>
+    </div>
+
+    <p><b>Das sind die Symptome, die mir in Pflegeheimen am häufigsten begegnen — und die Hunderttausende Österreicherinnen ignorieren:</b></p>
+    <ul>
+      <li>Harnverlust beim Husten, Niesen, Lachen oder beim Heben von Gegenständen — selbst bei leichten;</li>
+      <li>Plötzlicher, unkontrollierter Harndrang — man schafft es nicht mehr rechtzeitig aufs WC;</li>
+      <li>Nachts 3- bis 5-mal aufstehen zum Urinieren (Nykturie), was den Schlaf unmöglich macht;</li>
+      <li>Unwillkürlicher Harnverlust im Schlaf;</li>
+      <li>Das Gefühl, die Blase sei immer voll, auch direkt nach dem Urinieren;</li>
+      <li>Häufiges Brennen und Unbehagen beim Urinieren;</li>
+      <li>Anhaltender Geruch in der Unterwäsche oder in der Bettwäsche;</li>
+      <li>Man traut sich nicht mehr aus dem Haus, meidet Feste und Reisen aus Angst vor einem Harnverlust;</li>
+      <li>Reizungen und Rötungen im Intimbereich;</li>
+      <li>Wiederkehrende Harnwegsinfekte — mehr als 3 pro Jahr;</li>
+      <li>Allmählicher Verlust des Selbstwertgefühls, soziale Isolation und stille Depression;</li>
+    </ul>
+
+    <p>
+      Jedes dieser Symptome ist ein Warnsignal. Und nach dem 40. bis 45. Lebensjahr führt ihr Ignorieren zu einem einzigen Ende:
+      <b class="red-txt">VOLLSTÄNDIGE INKONTINENZ, SOZIALE ISOLATION, VÖLLIGE ABHÄNGIGKEIT VON ANDEREN — UND IN VIELEN FÄLLEN DAS PFLEGEHEIM.</b>
+    </p>
+
+    <div class="pachino-ramka312-block">
+      <p class="pachino-ramka312">
+        <span class="obertka-1">
+          Jeder Tag mit unbehandelter Inkontinenz bringt Sie dem völligen Kontrollverlust näher! Tausende Frauen in Pflegeheimen sind genau deshalb dort gelandet, weil sie die ersten Symptome ignoriert haben — oder nur Inkontinenzeinlagen benutzt haben, die die eigentliche Ursache nicht behandeln. Handeln Sie jetzt — für sich selbst oder für Ihre Angehörigen — bevor es zu spät ist!
+        </span>
+      </p>
+    </div>
+
+    <h2>
+      „Ich habe beschlossen: Es muss eine Methode geben, die Harninkontinenz zu behandeln — nicht nur mit Windeln zu verwalten“
+      <span>Wie ein 30-jähriger Arzt ein Forschungszentrum davon überzeugt hat, etwas zu entwickeln, das die Pharmaindustrie ablehnt</span>
+    </h2>
+
+    <p><b>Dr. Lukas Gruber:</b></p>
+    <p>
+      — Nach einem Jahr in Pflegeheimen wurde mir eine schmerzhafte Wahrheit klar: Mit Anticholinergika und Inkontinenzeinlagen werde ich niemanden retten. Anticholinergika blockieren nur die Signale der Blase, während der Beckenboden weiter verfällt — und sie verursachen bei alten Damen schwere Nebenwirkungen: Mundtrockenheit, Verstopfung, Verwirrtheit und ein erhöhtes Demenzrisiko. Ich habe etwas ganz anderes gebraucht: eine Methode, die den Beckenboden von innen stärkt, den Muskeltonus der Blase wiederherstellt und die Entzündung im Harntrakt auf Zellebene stoppt.
+    </p>
+    <p>
+      Ich habe Kontakt zu jenem Forschungszentrum aufgenommen, mit dem ich während des Studiums zusammengearbeitet hatte. Ich habe ihnen die Fälle gezeigt, die Fotos, die Befunde meiner Patientinnen aus den Pflegeheimen. Ich habe die Forscher in die Heime mitgenommen — damit sie mit eigenen Augen sehen, was dort passiert. Sie waren erschüttert.
+    </p>
+    <p>
+      Mehr als 10 Monate haben wir zusammengearbeitet. Nach über 180 getesteten Kombinationen haben wir die exakte Formel gefunden — Kapseln, die nach der Aufnahme auf Zellebene wirken und die natürliche Regeneration des Beckenbodens und der Blasenschleimhaut aktivieren. Keine Anticholinergika, die Nervensignale blockieren und schwere Nebenwirkungen verursachen. Sondern Kapseln, die genau dort wirken, wo es nötig ist.
+    </p>
+
+    <div class="recept">
+      <p><b>Die Formel der Cystiolla-Kapseln enthält folgende Wirkstoffe:</b></p>
+      <ul class="my-ul-0-green size1">
+        <li><b>Cranberry (Vaccinium macrocarpon)</b>
+          <font>Konzentrierte Proanthocyanidine: verhindern das Anhaften von Bakterien an der Blasenschleimhaut, senken die Entzündung und die Häufigkeit von Harnwegsinfekten</font>
+        </li>
+        <li><b>Kürbiskern (Cucurbita pepo)</b>
+          <font>Natürliche Phytosterine: stärken den Beckenboden und den Harnröhrenschließmuskel, verringern Harnverlust bei Belastung</font>
+        </li>
+        <li><b>Ackerschachtelhalm (Equisetum arvense)</b>
+          <font>Konzentriertes organisches Silizium: wirkt natürlich tonisierend und unterstützt die Regeneration des Harntraktgewebes</font>
+        </li>
+        <li><b>Berberin (Berberis vulgaris)</b>
+          <font>Natürliches Alkaloid: antimikrobielle und entzündungshemmende Wirkung auf die Blasenschleimhaut, senkt die Überaktivität der Blase</font>
+        </li>
+        <li><b>Magnesium</b>
+          <font>Entspannt den Detrusormuskel, verringert Harndrang und häufiges Wasserlassen, verbessert den Nachtschlaf</font>
+        </li>
+      </ul>
+    </div>
+
+    <p>
+      Diese Inhaltsstoffe sind in der nötigen Konzentration schwer zu beschaffen. Ihre Kombination im richtigen Verhältnis erfordert eine spezielle Technologie — weichen die Verhältnisse auch nur um 0,1 % ab, wirken die Kapseln nicht tief genug und aktivieren die Regeneration des Beckenbodens nicht.
+    </p>
+
+    <h2>
+      So sind die Cystiolla-Kapseln entstanden — die einzige Formel, die all diese Inhaltsstoffe im idealen Verhältnis vereint, um die Blasenkontrolle bei Frauen vollständig wiederherzustellen
+    </h2>
+    <p><b>Dr. Lukas Gruber:</b></p>
+    <p>
+      — Gemeinsam mit dem Forschungszentrum ist es uns gelungen, dieses Produkt herzustellen: Kapseln zur inneren Anwendung, die direkt mit Wasser eingenommen werden. Der Name ist Cystiolla. Sie werden zweimal täglich eingenommen, morgens und abends, mit einem Glas Wasser vor dem Essen. Die Wirkstoffe werden vom Körper aufgenommen und wirken direkt auf das Gewebe der Blase und des Beckenbodens — ohne die Nebenwirkungen herkömmlicher Anticholinergika (Mundtrockenheit, Verstopfung, Verwirrtheit).
+    </p>
+
+    <!-- 📸 ФОТО 7 -->
+    <img src="котлас.png" style="max-width:300px;display:block;margin:18px auto">
+
+    <p>
+      Das Geheimnis liegt in der von uns mit dem Laborteam entwickelten „gesteuerten zellulären Bioabsorptionstechnologie“. Sie ermöglicht es den Wirkstoffen, direkt in das Gewebe der Blase und des Beckenbodens zu gelangen — dorthin, wo der Schaden entsteht — mit 5-mal höherer Wirksamkeit als jedes gewöhnliche Nahrungsergänzungsmittel am Markt.
+    </p>
+    <p class="pachino-ramka2">
+      Zu Cystiolla gibt es kein vergleichbares Produkt. Jeder einzelne Inhaltsstoff — in exakter Konzentration — aktiviert die Stärkung des Beckenbodens, die Wiederherstellung des Blasentonus und den Schutz des Harntrakts. Es ist die einzige Formel, die auf Zellebene wirkt, direkt auf die Blase und die Muskulatur des Beckenbodens — ohne die Nebenwirkungen herkömmlicher Anticholinergika. Und das Wichtigste: Sie wirkt auch bei Frauen mit 70, 80, 85 Jahren. Zuerst habe ich sie bei meinen Patientinnen in den Pflegeheimen getestet — bei jenen, die sonst niemand behandelt hat.
+    </p>
+
+    <p><b>Dr. Lukas Gruber:</b></p>
+    <p>
+      — Die ersten Patientinnen waren die zurückgelassenen Bewohnerinnen der Pflegeheime. Jene, die niemand mehr behandelt hat. Morgens und abends habe ich ihnen die Kapseln gegeben. Und ich habe gewartet. Am dritten Tag hat es Frau Franziska, die wegen der Inkontinenz 4 Monate ihr Zimmer nicht verlassen hatte, zum ersten Mal rechtzeitig aufs WC geschafft. Wir haben beide geweint.
+    </p>
+
+    <h2>
+      4 Mechanismen, über die Cystiolla die Blasenkontrolle wiederherstellt und die Würde zurückgibt — in jedem Alter
+    </h2>
+
+    <div class="obertk512">
+      <h1>Die 4 Hauptwirkungen der „Cystiolla“-Kapseln:</h1>
+      <div class="block-offer-actions-block">
+        <ol>
+          <li>
+            <font>Weniger Harndrang, seltener aufs WC:</font>
+            <span>In den ersten Tagen nach Beginn der Einnahme senkt der Komplex aus Cranberry, Kürbiskern und Magnesium die Überaktivität des Blasenmuskels (Detrusor) und den plötzlichen, unkontrollierten Harndrang. Weniger nächtliches Aufwachen, weniger Hetzen aufs WC.</span>
+          </li>
+          <li>
+            <font>Stärkung des Beckenbodens:</font>
+            <span>Kürbiskernextrakt und Ackerschachtelhalm aktivieren die Muskelzellen des Beckenbodens und regen die Wiederherstellung des Tonus im Harnröhrenschließmuskel an. Dieser Prozess beginnt nach dem 3. bis 5. Tag regelmäßiger Anwendung und verringert die Harnverlust bei Belastung deutlich.</span>
+          </li>
+          <li>
+            <font>Wiederherstellung der Blasenschleimhaut:</font>
+            <span>Die Wirkstoffe stellen die Schutzschicht der Blase wieder her, verhindern das Anhaften von Bakterien und senken die Häufigkeit wiederkehrender Harnwegsinfekte, die die Inkontinenz verschlimmern. Die Blase erhält ihre natürliche Schutzbarriere zurück.</span>
+          </li>
+          <li>
+            <font>Langfristiger Schutz und Vorbeugung:</font>
+            <span>Berberin und der Mineralstoffkomplex stärken das Bindegewebe des Beckenbodens und beugen künftigen Schäden vor. Nach 30 bis 60 Tagen Anwendung erhält die Blase einen stabilen Schutz, der monatelang anhält.</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <h2>
+      „Cystiolla habe ich zuerst bei meinen Patientinnen im Pflegeheim getestet — die Ergebnisse haben alles übertroffen, was ich bisher in meiner Praxis gesehen habe“
+      <span>Beobachtungsstudie an 2.340 Frauen im Alter von 40 bis 86 Jahren</span>
+    </h2>
+
+    <p><b>Dr. Lukas Gruber:</b></p>
+    <p>
+      — Die ersten Patientinnen waren die zurückgelassenen Bewohnerinnen der Pflegeheime. Jene, die niemand mehr behandelt hat. Die Ergebnisse waren so beeindruckend, dass das Forschungszentrum die Untersuchungen in ganz Österreich auf 2.340 Frauen ausgeweitet hat — über alle Formen der Inkontinenz hinweg: Belastungs-, Drang-, Misch-, postpartale und postmenopausale Inkontinenz.
+    </p>
+    <p>
+      Ich habe 80-jährige Frauen gesehen, die ihr Zimmer nicht verlassen konnten — und die nach 6 Wochen allein in den Hof des Heims spazieren gegangen sind. Die Pflegerinnen haben geweint. Ich habe mit ihnen geweint.
+    </p>
+
+    <div class="table-block">
+      <h1 class="title_h1">
+        Ergebnisse der „Cystiolla“-Studie — Teilnehmerinnen: 2.340 Frauen im Alter von 40 bis 86 Jahren
+      </h1>
+      <table class="table">
+        <tbody>
+          <tr>
+            <td class="one">Vollständiges Ende der Belastungsinkontinenz</td>
+            <td class="two">96,2 %</td>
+          </tr>
+          <tr>
+            <td class="one">Ende von Harndrang und Nykturie</td>
+            <td class="two">94,7 %</td>
+          </tr>
+          <tr>
+            <td class="one">Inkontinenz 1. und 2. Grades (vollständige Rückkehr der Kontrolle)</td>
+            <td class="two">98,1 %</td>
+          </tr>
+          <tr>
+            <td class="one">Inkontinenz 3. Grades (deutliche Besserung)</td>
+            <td class="two">87,3 %</td>
+          </tr>
+          <tr>
+            <td class="one">Überaktive Blase (Dranginkontinenz)</td>
+            <td class="two">91,5 %</td>
+          </tr>
+          <tr>
+            <td class="one">Wiederkehrende Harnwegsinfekte (geringere Häufigkeit)</td>
+            <td class="two">89,4 %</td>
+          </tr>
+          <tr>
+            <td class="one">Inkontinenz nach Geburt oder Menopause</td>
+            <td class="two">93,8 %</td>
+          </tr>
+          <tr>
+            <td class="one">Vollständige Rückkehr der Blasenkontrolle</td>
+            <td class="two">95,6 %</td>
+          </tr>
+          <tr>
+            <td class="one">Ende von Brennen und Unbehagen beim Urinieren</td>
+            <td class="two">97,0 %</td>
+          </tr>
+          <tr>
+            <td class="one">Fähigkeit, ohne Inkontinenzeinlagen aus dem Haus zu gehen</td>
+            <td class="two">94,3 %</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>
+      Fälle, die mir das Herz gebrochen haben — und die mir die größte Hoffnung gegeben haben
+      <span>
+        Josefine Mayer, 84 Jahre. Ins Pflegeheim gebracht, als die Inkontinenz nicht mehr zu bewältigen war. Nach zwei Monaten mit Cystiolla zum ersten Mal seit 3 Jahren allein im Garten.
+      </span>
+    </h2>
+
+    <p>
+      Josefine Mayer war die erste Patientin von Dr. Lukas Gruber in einem Pflegeheim in der Steiermark. Mit 84 Jahren, mit schwerer Drang- und Belastungsinkontinenz, hatte sie ihr Zimmer seit 8 Monaten nicht verlassen. Ihr Sohn hat sie dorthin gebracht, weil er „die täglichen Harnverluste nicht mehr ausgehalten hat“. Seit zwei Jahren besucht er sie nicht.
+    </p>
+
+    <div class="gray-bg rev-block">
+      <!-- 📸 ФОТО 8 -->
+      <img class="img-card2" src="https://static.joxi.pro/1778142925769-b234c916-2418-43cd-a09b-52da3b198c19.jpg">
+      <p>
+        „Ich habe nicht geglaubt, dass ich jemals ohne Inkontinenzeinlagen auf die Straße gehe. Die Inkontinenz war so schlimm, dass ich mich nicht einmal auf die Couch im Wohnzimmer zu setzen getraut habe. Vier- bis fünfmal am Tag haben sie mich umgezogen. In der Früh bin ich schon durchnässt aufgewacht und habe vor Scham geweint. Es war, als hätte mein Körper mich verraten, und ich habe trotzdem weiter ausgehalten.
+      </p>
+      <p>
+        <b>
+          Mein Sohn hat mich hergebracht, weil er die Harnverluste nicht mehr ausgehalten hat. Er hat gesagt: „Mama, ich besuche dich jeden Sonntag.“ Zwei Jahre lang ist er nicht gekommen. Ich mache ihm keinen Vorwurf — er hat sein Leben. Aber nachts, wenn es wieder passiert und niemand neben mir ist … ist es schwer.
+        </b>
+      </p>
+      <p>
+        <b>
+          Dann ist Dr. Gruber gekommen. Er war der erste Mensch, der mich mit Würde behandelt hat und nicht mit Mitleid. Er hat mir erklärt, was mit meiner Blase und mit der Muskulatur des Beckenbodens passiert. Und er hat mir die Kapseln gegeben. Nach einer Woche habe ich es rechtzeitig aufs WC geschafft. Nach einem Monat habe ich durchgeschlafen, ohne durchnässt aufzuwachen. Nach zwei Monaten — bin ich in den Garten gegangen. Drei Jahre war ich nicht dort.
+        </b>
+      </p>
+      <p>
+        Die Pflegerin hat geweint, als sie mich gesehen hat. Ich habe noch mehr geweint. Nicht, weil es keine Harnverluste mehr gibt. Sondern weil jemand — ein junger Arzt, den ich nie gekannt habe — mir mehr gegeben hat als mein eigener Sohn.
+      </p>
+      <font>
+        <b>Josefine Mayer, 84 Jahre, Pflegeheim in der Steiermark</b>
+      </font>
+    </div>
+
+    <p>
+      Ein anderer Fall: Eva Hofer, 56 Jahre, ihr ganzes Leben Büroangestellte, mit schwerer Inkontinenz nach der Menopause. Ihr Mann hat sie verlassen, als er die nächtlichen Harnverluste nicht mehr ausgehalten hat.
+    </p>
+
+    <div class="gray-bg rev-block">
+      <!-- 📸 ФОТО 9 -->
+      <img class="img-card2" src="https://static.joxi.pro/1779894299918-93450ce7-d174-4177-b7f6-2d159b53691a.jpg">
+      <p>
+        „28 Jahre habe ich im Büro gearbeitet. Die Inkontinenz hat mit 51 begonnen, in der Menopause. Zuerst waren es ein paar Tropfen beim Husten. Dann vollständige Harnverluste, mehrmals täglich. Ich konnte an keinen Besprechungen teilnehmen, ich konnte nicht reisen. Ich habe 6 bis 8 Einlagen am Tag gebraucht und hatte trotzdem Angst. Mein Mann ist gegangen — er hat gesagt, so könne er nicht leben. Ich mache ihm keinen Vorwurf.
+      </p>
+      <p>
+        <b>
+          Meine Schwester hat durch eine Nachbarin von Dr. Lukas Gruber gehört. Sie hat mir die Cystiolla-Kapseln geschickt. Ich habe begonnen, sie morgens und abends zu nehmen. Am dritten Tag habe ich die erste Besserung gespürt — weniger Drang, weniger verzweifeltes Hetzen. Nach drei Wochen konnte ich ohne Inkontinenzeinlagen einkaufen gehen. Nach zwei Monaten bin ich in Vollzeit an meinen Arbeitsplatz zurückgekehrt.
+        </b>
+      </p>
+      <p>
+        Manchmal wache ich in der Früh auf, stehe aus dem Bett auf, ohne aufs WC hetzen zu müssen, und halte einen Moment inne. Ich stehe da und kann nicht glauben, dass es wahr ist. Dass es kein Harnverlust mehr gibt. Ohne Dr. Gruber wäre ich jetzt vielleicht auch in einem Pflegeheim.“
+      </p>
+    </div>
+
+    <h2>
+      „Cystiolla behandelt nicht nur die Symptome — es stellt die Blasenkontrolle von innen wieder her“
+      <span>
+        Nicht nur Bewohnerinnen von Pflegeheimen profitieren. Jede Frau über 40, die die ersten Anzeichen spürt, kann die Katastrophe verhindern.
+      </span>
+    </h2>
+
+    <p><b>Dr. Lukas Gruber:</b></p>
+
+    <p>
+      — Die Mindestdauer der Anwendung beträgt 30 Tage, bei schwerer Inkontinenz können auch 2 bis 3 Monate nötig sein. In jedem Fall jedoch — ausnahmslos — zeigen sich weniger Harnverluste, ein kräftigerer Beckenboden und eine wiederhergestellte Blasenkontrolle.
+    </p>
+
+    <p>
+      Cystiolla wirkt schon ab den ersten Tagen: Der Drang lässt nach, die Harnverluste werden seltener, der Schlaf wird besser. Aber die eigentliche Wirkung kommt mit der Zeit: Der Beckenboden wird kräftiger, die Blasenschleimhaut regeneriert sich, die Blase „verjüngt“ sich von innen.
+      <b class="red-txt">
+        Ich habe 80-jährige Frauen ins gesellschaftliche Leben zurückkehren sehen. Ich habe alte Damen, die tagelang in ihrem Zimmer eingesperrt waren, wieder auf die Straße gehen sehen. Ich habe Familien, die ihre Mutter verlassen hatten, wieder zu Besuch kommen sehen. Und in jedem Fall — habe ich Freudentränen gesehen.
+      </b>
+    </p>
+
+    <center>
+      <p><b>
+          Dank der Methode von Dr. Gruber haben mehr als 12.000 Österreicherinnen die Kontrolle über ihre Blase zurückgewonnen. Hier einige Fälle:
+        </b></p>
+    </center>
+
+    <!-- 📸 ФОТО 10 -->
+    <figure>
+      <img src="https://static.joxi.pro/1779894356615-f617e387-2d7a-4263-9ec1-eb158e923d8b.jpg">
+      <figcaption>Frau, 65 Jahre. Schwere Dranginkontinenz — nachts 5- bis 6-mal auf, ging nicht mehr auf die Straße. Cystiolla in 60 Tagen: vollständige Kontrolle, keine Harnverluste, wieder bei der Gymnastik.</figcaption>
+    </figure>
+
+    <!-- 📸 ФОТО 11 -->
+    <figure>
+      <img class="img-card" src="https://static.joxi.pro/1778142925768-f19f7f66-3e45-449a-87f2-78884ec5e6e1.jpg">
+      <figcaption>Frau, 58 Jahre. Belastungsinkontinenz — Harnverlust beim Husten, Niesen und beim Sport. Cystiolla in 45 Tagen: kein Harnverlust mehr, zurück beim Pilates und beim Kaffeetrinken mit den Freundinnen.</figcaption>
+    </figure>
+
+    <!-- 📸 ФОТО 12 -->
+    <figure>
+      <img class="img-card" src="https://static.joxi.pro/1778142925768-7d23b447-1714-413e-b3dd-921918111aa3.jpg">
+      <figcaption>Frau, 72 Jahre. Schwere überaktive Blase — konnte ohne Inkontinenzeinlagen nicht aus dem Haus. Cystiolla in 2 Monaten: der Drang ist kontrolliert, sie geht allein einkaufen, ohne Einlage.</figcaption>
+    </figure>
+
+    <!-- 📸 ФОТО 13 -->
+    <figure>
+      <img class="img-card" src="https://static.joxi.pro/1779894417411-250a8b30-1cff-4e27-8fba-4a4566f04c2d.jpg">
+      <figcaption>Frau, 70 Jahre. Fortgeschrittene Mischinkontinenz — mehrmals täglich Windelwechsel nötig. Cystiolla in 2,5 Monaten: die Kontrolle ist zurück, geht täglich aus dem Haus, ohne Einlage.</figcaption>
+    </figure>
+
+    <p><b>Dr. Lukas Gruber:</b></p>
+    <p>
+      — Diese Fälle sind der lebende Beweis dafür, dass die Blasenkontrolle zurückkehren kann — selbst dann, wenn die Diagnose wie ein Urteil gewirkt hat. Ohne Operation. Ohne Medikamente, die Gedächtnis und Verdauung zerstören. Und was mich am meisten freut: Viele dieser Frauen sind alte Damen aus Pflegeheimen — jene, die die Welt vergessen hat. <b>Aber ich habe sie nicht vergessen. Und Cystiolla vergisst sie auch nicht.</b>
+    </p>
+
+    <div id="overlay" style="display:none;opacity:0"></div>
+    <div id="popup3" style="display:none;opacity:0;transform:translate(-50%,-50%) scale(0.8)"></div>
+
+    <h2>
+      Warum ist Cystiolla nicht in Apotheken erhältlich? Und wie bekommen Sie es?
+    </h2>
+
+    <p><b>Dr. Lukas Gruber:</b></p>
+
+    <p>Leider ist die Herstellung von Cystiolla aufwendig und teuer. Die Inhaltsstoffe sind selten — hochkonzentrierter Cranberry-Extrakt und reines Berberin müssen importiert werden und sind in den nötigen Mengen schwer zu beschaffen. Wir können die gesamte Nachfrage nicht decken.</p>
+
+    <p>Es dauert mindestens 2 bis 3 Jahre, bis Cystiolla in die Apotheken kommt. Bis dahin ist das Produkt ausschließlich online erhältlich, im Rahmen der Unterstützungsprogramme, zweimal im Jahr. Dabei
+      <font class="red-txt">können die Rabatte bis zu 50 % betragen</font>
+      — was für Pensionistinnen entscheidend ist.
+    </p>
+
+    <p>
+      Bitte: VERSÄUMEN SIE DIESES UNTERSTÜTZUNGSPROGRAMM NICHT. Nicht nur für sich selbst — sondern auch für Ihre Mutter, Ihre Großmutter, Ihre Angehörigen, die vielleicht still leiden. Oder für jene, die schon in einem Pflegeheim sind, allein, und denen niemand etwas schickt. Seien Sie der Mensch, der etwas verändert.
+    </p>
+
+    <p class="red-txt"><b>Für die Bestellung verwenden Sie das Formular unten.</b></p>
+
+    <h2>
+      Die letzte Gelegenheit, Cystiolla noch heuer zu bekommen — für sich selbst oder für einen Angehörigen, der still leidet
+    </h2>
+
+    <!-- 📸 ФОТО 14 -->
+    <img alt="Cystiolla" src="https://static.joxi.pro/1779894494166-74c3d2d6-d85b-4814-b8a5-f8bbccff87a8.jpg"
+      style="margin:0 auto;display:block;max-width:500px;width:100%;margin-top:24px;margin-bottom:20px">
+
+    <p><b>Dr. Lukas Gruber:</b></p>
+
+    <p>
+      — Ich habe 20.000 Packungen ausschließlich für die Leserinnen dieses Portals reserviert. Jede Frau in Österreich über 40 kann <font class="red-txt">einen Rabatt von bis zu 50 %</font>in Anspruch nehmen, das Programm läuft jedoch am <span>
+        <script>dtime_nums(0, true)</script>
+      </span>ab.
+    </p>
+
+    <p>Warten Sie nicht, bis Sie nicht mehr auf die Straße gehen können. Bis die Inkontinenz völlig unbeherrschbar wird. Bis die Scham Sie vollständig isoliert. Und vor allem — warten Sie nicht, bis Sie in den Augen Ihrer Angehörigen zur „Belastung“ werden. Cystiolla wirkt kumulativ, und einmal im Jahr genügt auch zur Vorbeugung.</p>
+
+    <p>Geben Sie Ihren Namen und Ihre Telefonnummer an. Ein Berater meldet sich bei Ihnen, wählt das passende Programm aus und organisiert die Zustellung innerhalb von 2 bis 3 Tagen, per Kurier oder Post, direkt an die angegebene Adresse.</p>
+
+    <p><b>Mit Hoffnung und Respekt — Dr. Lukas Gruber. Kümmern Sie sich um jene, die Sie lieben. Vielleicht ist das Einzige, was sie brauchen, zu wissen: Man hat sie nicht vergessen.</b></p>
+
+    <p class="pachino-ramka">
+      <span class="ramka-title">Aktualisiert: <span>
+          <script>dtime_nums(-3, true)</script>
+        </span>:</span>
+      Wegen des außerordentlichen Interesses kann der Vorrat schneller zu Ende gehen als erwartet! Heute —
+      <font><span>
+          <script>dtime_nums(1, true)</script>
+        </span> — ist der letzte Tag des Programms</font> oder solange der Vorrat reicht.
+    </p>
+
+    <center><img src="котлас.png" style="max-width:300px;"></center><br>
+
+    <center>
+      <p class="noclose-cta red-txt">
+        Achtung! Schließen und aktualisieren Sie die Seite nicht, sonst geht die für Sie reservierte Cystiolla-Packung an eine andere Person!
+      </p>
+      <span class="pre-cta">
+        Sie können das Angebot nutzen — Ihr Platz ist reserviert:
+        <span class="nowrap">Nr. <font class="number-me"
+            style="border-bottom:2px solid var(--color-danger);font-weight:700">19.974</font></span>
+      </span>
+    </center>
+
+    <span id="form"></span>
+    <span id="oneform"></span>
+    <div class="pachinoform">
+      <div class="pachinoform_title">
+        <div class="pachinoform_title_logo">
+          <img alt="" src="images/56d9b0017d1d_d58505c9.png">
+        </div>
+        <div class="pachinoform_title_text">
+          <b>Offizielles Bestellformular</b>
+          Nr. <font class="number-me nowrap">19.974</font> / <font class="nowrap">20.000</font>
+        </div>
+      </div>
+      <div class="pachinoform_order">
+        Um den <b>Rabatt von 50 %</b> in Anspruch zu nehmen, geben Sie Ihren Namen und Ihre Telefonnummer in die Felder unten ein und klicken Sie auf die Schaltfläche „BESTELLEN“.
+      </div>
+      <div class="pachinoform_value">
+        Auf Lager:
+        <span class="blc-pck">
+          <strong class="pachinoform_value_current left-pack">33</strong>
+          <strong class="pachinoform_value_total"> /1000</strong>
+        </span>
+      </div>
+      <div class="pachinoform_price">
+        <div class="pachinoform_price_old"><span class="price_old">78 €</span></div>
+        <div class="pachinoform_price_new"><span class="price_main">39 €</span></div>
+      </div>
+      <form action="/order.php" method="post">
+        <input type="hidden" name="fbpx" value="{fbpx}">
+        <input type="hidden" name="utm_code" value="{subid}">
+        <input type="hidden" name="cid" value="{campaign_id}">
+        <input type="hidden" name="sid" value="2542">
+        <input type="hidden" name="hash" value="{hash}">
+        <input type="hidden" name="country" value="AT">
+        <div class="name-input">
+          <label for="name-input">Name</label>
+          <input autocomplete="name" id="name-input" name="name" placeholder="Ihr Name" required="" type="text"
+            value="">
+        </div>
+        <div class="phone-input">
+          <label for="phone-input">Telefonnummer</label>
+          <input autocomplete="tel" id="phone-input" maxlength="20" name="phone" pattern="^[\-+() 0-9]{8,20}$"
+            placeholder="Ihre Telefonnummer" required="" type="tel" value="">
+        </div>
+        <button class="button-submit" type="submit">JETZT BESTELLEN</button>
+      </form>
+      <div class="pachinoform_footer">
+        ✔️ Zustellung per Kurier oder Post<br> direkt an die angegebene Adresse
+        <br>
+        <img alt="" src="images/b0110a32ff2e_8322b1b5.png" style="width:auto">
+      </div>
+    </div>
+
+    <!-- COMMENTS SECTION -->
+    <div class="comments comments-fb" id="pluginComments">
+      <div class="comments__header">
+        <div class="comments__left-box">
+          <p class="comments__header-title">KOMMENTARE</p>
+        </div>
+      </div>
+
+      <div class="comments__item-list">
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="eager" src="images/7da17fc86c6c_2f1260d0.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Maria Brandstätter</p>
+              <p class="startdate" daysago="8" format="day/month/year">
+                <script>dtime_nums(-8, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich habe diesen Artikel unter Tränen gelesen. Meine Mutter ist 76 und seit 2 Jahren in einem Pflegeheim — genau deshalb, weil die Inkontinenz so schlimm geworden ist, dass ich sie zu Hause nicht pflegen konnte. Das sind meine größten Schuldgefühle. Ich habe Cystiolla für sie bestellt. Vielleicht ist es noch nicht zu spät. Mein Gott, ich hoffe, es wirkt.</p>
+          </div>
+        </div>
+
+        <div id="first-comment">
+          <div class="comments__item">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="eager" src="images/8ba73d45c164_4ede289a.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Helene Wagner</p>
+                <p class="startdate" daysago="7" format="day/month/year">
+                  <script>dtime_nums(-7, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Letzten Freitag habe ich Cystiolla bekommen. Ich nehme die Kapseln morgens und abends. Nach fünf Tagen waren die Harnverluste deutlich seltener, ich schaffe es rechtzeitig aufs WC! Die Geschichte des Herrn Doktor hat mich überzeugt zu bestellen. Ein wunderbarer Mensch.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="eager" src="images/fa7f61c1431c_7946ff6c.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Anna Steiner</p>
+              <p class="startdate" daysago="6" format="day/month/year">
+                <script>dtime_nums(-6, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich bin 69. Die Inkontinenz hat mich 4 Jahre gequält. Ohne Inkontinenzeinlagen konnte ich nicht auf die Straße. Die Ärzte haben mir Anticholinergika gegeben, die Mundtrockenheit verursacht und meine Verdauung blockiert haben. Nach drei Wochen mit Cystiolla waren die Harnverluste fast vollständig verschwunden. Ich gehe allein einkaufen, koche selber. Ich habe mein Leben zurück.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="eager" src="images/dcc5cfe80d60_5aa7f8f7.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Christine Berger</p>
+              <p class="startdate" daysago="5" format="day/month/year">
+                <script>dtime_nums(-5, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich arbeite 10 Stunden am Tag im Büro. Die Dranginkontinenz ließ sich nicht mehr verbergen — ich musste jede Stunde aufs WC. Der Arzt hat gesagt: „Entweder Sie nehmen lebenslang Anticholinergika, oder Sie lernen, mit Windeln zu leben.“ Ich habe Cystiolla gewählt. Nach 5 Wochen — kein einziges Harnverlust. Und größten Respekt vor Dr. Lukas Gruber — in einer Welt, in der alle nur Geld wollen, fährt er zu den vergessenen alten Damen.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="eager" src="https://static.joxi.pro/1779894356615-f617e387-2d7a-4263-9ec1-eb158e923d8b.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Manuela Pichler</p>
+              <p class="startdate" daysago="5" format="day/month/year">
+                <script>dtime_nums(-5, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich habe 3 Packungen bestellt — für mich (Dranginkontinenz), für meine Mutter (Belastungsinkontinenz) und für meine Großmutter, die im Heim ist. Wir können nicht oft zu Besuch kommen, aber wenigstens können wir ihr schicken, was sie braucht. Ich hoffe, bei ihr wirkt es auch. Danke für den Artikel.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="eager" src="images/73d3a879cef9_4a9ce85c.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Andrea Moser</p>
+              <p class="startdate" daysago="4" format="day/month/year">
+                <script>dtime_nums(-4, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich überlege, ob ich es für meine Mutter bestellen soll. Sie ist seit 3 Jahren im Pflegeheim — die Inkontinenz ist völlig außer Kontrolle. Sie hat das Leben aufgegeben, redet kaum noch. Glauben Sie, Cystiolla kann mit 78 noch helfen?</p>
+          </div>
+        </div>
+
+        <div class="comm-obert-reply">
+          <div class="comments__item reply">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="eager" src="images/71deaf909b4e_ea30d07c.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Johanna Fuchs</p>
+                <p class="startdate" daysago="4" format="day/month/year">
+                  <script>dtime_nums(-4, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Andrea, meine Mutter ist 82! Schwere Inkontinenz, sie konnte das Zimmer ohne Schutz nicht verlassen, und selbst dann gab es Harnverluste. 2 Monate hat sie Cystiolla genommen — jetzt geht sie allein einkaufen. Ich übertreibe nicht. Und das Schönste: Als ich sie besucht habe, ist sie beim Tor gestanden und hat auf mich gewartet, ohne Windel. Wir haben beide geweint. Bestell es ohne zu zögern, deine Mama verdient diese Chance.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comm-obert-reply">
+          <div class="comments__item reply">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="eager" src="https://static.joxi.pro/1779894299918-93450ce7-d174-4177-b7f6-2d159b53691a.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Rosa Leitner</p>
+                <p class="startdate" daysago="3" format="day/month/year">
+                  <script>dtime_nums(-3, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Andrea, bestell ruhig, keine Angst. Ich habe mich mit 78 wegen der Harnverluste nicht mehr auf die Straße getraut — ich war eine Gefangene im eigenen Zuhause. Cystiolla hat mir in 2 Monaten die Kontrolle zurückgegeben. Wortwörtlich. Deine Mama braucht das mehr, als du glaubst.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="eager" src="images/d61700bc0961_28c03d39.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Katharina Weber</p>
+              <p class="startdate" daysago="3" format="day/month/year">
+                <script>dtime_nums(-3, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Seit einer Woche nehme ich Cystiolla. Ich stehe nachts nicht mehr 4-mal auf. Ich kann einkaufen gehen, ins Kino, ohne Angst. Ich habe auch für die Nachbarin bestellt — sie ist 73, lebt allein und ist wegen der Harnverluste nicht mehr aus dem Haus gegangen.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="eager" src="images/7db2eed8e880_6ecfd92a.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Theresia Baumgartner</p>
+              <p class="startdate" daysago="2" format="day/month/year">
+                <script>dtime_nums(-2, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Mit 68 habe ich geglaubt, ich werde nie mehr verreisen und nie mehr ins Theater gehen. Die Inkontinenz hat mich 3 Jahre lang völlig isoliert. Cystiolla hat alles verändert — nach 4 Wochen war ich zum ersten Mal seit Jahren wieder im Theater. Die Geschichte von Dr. Lukas Gruber hat mich tief berührt. Es gibt sie also doch noch, die Menschen mit Herz.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="eager" src="images/a49c7ec0724d_6f186c1c.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Herta Schwarz</p>
+              <p class="startdate" daysago="2" format="day/month/year">
+                <script>dtime_nums(-2, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich bin 82. Im Vorjahr bin ich ohne Windel nicht mehr auf die Straße gegangen, und trotzdem gab es Harnverluste. Meine Kinder haben angefangen, von einem Pflegeheim zu reden. Ich habe Cystiolla probiert — ohne große Hoffnung. Und es wirkt! Ich gehe allein einkaufen, besuche meine Freundinnen, schlafe die Nacht durch, ohne Harnverlust. Meine Kinder reden nicht mehr vom Heim. Das ist die größte Freude meines Lebens.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="eager" src="https://static.joxi.pro/1779894417411-250a8b30-1cff-4e27-8fba-4a4566f04c2d.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Elfriede Huber</p>
+              <p class="startdate" daysago="1" format="day/month/year">
+                <script>dtime_nums(-1, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Meine Mutter konnte das Zimmer nicht ohne Harnverlust verlassen. Sie hat vor Scham geweint. Ich hatte Angst, dass sie innerlich verkümmert. Ich habe Cystiolla mit Rabatt bestellt. Nach vier Wochen ist sie gestern allein ins Kaffeehaus gegangen, um ihre Freundinnen zu treffen. Sie ist strahlend heimgekommen. Mit Blumen! Danke aus tiefstem Herzen.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="eager" src="images/47a8cb9cf088_09555b8e.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Beatrix Neumann</p>
+              <p class="startdate" daysago="1" format="day/month/year">
+                <script>dtime_nums(-1, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich habe 4 Packungen bestellt — für meine Mutter (Pflegeheim, schwere Inkontinenz), für meine Schwiegermutter (zu Hause, Dranginkontinenz) und 2 für mich (Belastungsinkontinenz nach zwei Geburten, ich konnte nicht lachen, ohne etwas zu verlieren). Die Geschichten im Artikel haben mich erschüttert. Wir hätten das viel früher tun sollen. Ich habe keine Ausreden mehr.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="eager" src="https://static.joxi.pro/1779894252397-3c403365-75e3-485a-99e1-21c04aa438b0.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Diana Köck</p>
+              <p class="nowdate" daysago="0" format="day/month/year">
+                <script>dtime_nums(0, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich habe Cystiolla bekommen — der Kurier hat es in zwei Tagen gebracht! Die Kapseln habe ich meiner Mutter im Heim schon gegeben. Ich drücke aus ganzem Herzen die Daumen. Ich schicke diesen Artikel auch dem Personal des Heims — vielleicht melden sie sich bei Herrn Dr. Gruber.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="eager" src="https://static.joxi.pro/1779894758090-1a33fac6-0138-4cdd-a971-3c6557b6ae42.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Paula Ebner</p>
+              <p class="nowdate" daysago="0" format="day/month/year">
+                <script>dtime_nums(0, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Ich habe Cystiolla in der Apotheke gesucht — sie haben es nicht. Man hat mir gesagt, ich soll es auf dieser Seite bestellen. Ich hoffe, es ist noch verfügbar. Meine Großmutter bräuchte es dringend — sie ist 81 und verlässt wegen der Inkontinenz ihr Zimmer nicht mehr.</p>
+          </div>
+        </div>
+
+        <div class="custom-commetns-container"></div>
+
+        <a href="#" style="text-decoration: none;">
+          <div class="form-container">
+            <form class="custom-form" id="custom-form">
+              <div class="custom-form__top-field">
+                <div class="custom-form__ava-block">
+                  <input disabled class="custom-form__ava-input sf-hidden" id="avatar" name="avatar" type="file"
+                    value="">
+                  <label class="custom-form__ava-label"><span class="custom-form__ava-label_red-text">*</span>Avatar hinzufügen</label>
+                </div>
+                <input disabled class="custom-form__name" placeholder="Ihr Name" required="" type="text" value="">
+              </div>
+              <textarea disabled class="custom-form__message" placeholder="Ihr Kommentar" required=""></textarea>
+              <div class="custom-form__bottom-field">
+                <div class="custom-form__photo-block">
+                  <input disabled class="custom-form__photo-input sf-hidden" id="photo" type="file" value="">
+                  <label class="custom-form__photo-label" for="photo">Foto hinzufügen</label>
+                </div>
+                <button disabled class="custom-form__btn">SENDEN</button>
+              </div>
+            </form>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+  </main>
+
+  <div class="trust-strip">
+    <div class="trust-item"><span class="trust-item-icon">🛡️</span> Zertifizierte Qualität</div>
+    <div class="trust-item"><span class="trust-item-icon">🚚</span> Lieferung in 2–3 Tagen</div>
+    <div class="trust-item"><span class="trust-item-icon">⚕️</span> Rezeptfrei</div>
+    <div class="trust-item"><span class="trust-item-icon">🔒</span> Sichere Bestellung</div>
+  </div>
+
+  <footer class="clinical-footer">
+    © GesundheitsInfo Österreich — Sonderreportage<br>
+    Die auf dieser Seite dargestellten Informationen dienen der Information und ersetzen keine ärztliche Beratung.
+  </footer>
+
+  <div class="ffl ffl__anim sf-hidden" data-name="div-gc0zvidej" style="display:block"></div>
+
+  <script async>
+    const LAZY = document.querySelectorAll('img');
+    for (let i = 0; i < LAZY.length; i++) {
+      LAZY[i].setAttribute('loading', 'lazy');
+    } </script>
+
+  <script>
+    $("a").on("touchend, click", function (e) {
+      e.preventDefault();
+      $('body,html').animate({
+        scrollTop: $('#oneform').offset().top
+      }, 400);
+    });
+  </script>
+
+  <script>
+    $('[name="name"]').on("input", function () {
+      var val = $(this).val();
+
+      var cleaned = val
+        .replace(/[^a-zA-Zа-яА-ЯёЁії ]/g, "")
+        .replace(/^\s+/, "")
+        .replace(/\s\s+/, " ");
+      var parts = cleaned.split(" ");
+      if (parts.length > 2) {
+        cleaned = parts[0] + " " + parts[1];
+      }
+
+      $(this).val(cleaned);
+    });
+    $('[name="name"]').on("change blur", function () {
+      $(this).val($(this).val().trim());
+    });
+
+    $('[name="phone"]').on("input change", function (e) {
+      var val = $(this).val();
+      $(this).val(val.replace(/\D/g, ""));
+      $(e.currentTarget).attr("pattern", "[0-9]{6,}");
+    });
+  </script>
+
+  <p style="opacity: 0;">{_box:2sHZz2rc}</p>
+</body>
+
+</html>
