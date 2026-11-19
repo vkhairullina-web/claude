@@ -1,0 +1,28 @@
+  <style id="rose-accent">
+    :root{
+      --color-primary:#c4737f;
+      --color-primary-dark:#a3545f;
+      --color-primary-light:#fbeef1;
+      --color-accent:#e0a0ac;
+      --color-accent-light:#fbe8ec;
+      --color-on-dark:#fdf2f4;
+      --color-bg-alt:#fbeef1;
+      --color-bg-soft:#fdf6f8;
+      --color-border:#f0d8de;
+      --color-border-soft:#f7e7eb;
+    }
+    main a{ color:#c0616f; }
+    a:hover{ color:#a3545f; }
+    .comments__item-replay:hover{ color:#c0616f !important; }
+    .comments-fb .comments__item.reply{ background:#fbeef1; }
+    .masthead-emblem svg circle[stroke="#1e4d8b"],
+    .masthead-emblem svg path[stroke="#1e4d8b"]{ stroke:#c4737f; }
+    .masthead-emblem svg circle[stroke="#2b7ec7"],
+    .masthead-emblem svg path[stroke="#2b7ec7"],
+    .masthead-divider-line svg path[stroke="#2b7ec7"]{ stroke:#e0a0ac; }
+    .masthead-emblem svg text[fill="#0d2f5a"]{ fill:#a3545f; }
+    .masthead-emblem svg text[fill="#435168"]{ fill:#9c7a80; }
+    /* в css ленда два правила main img подряд: 100% и 700px — побеждает 700px,
+       из-за чего на телефоне картинки вылезают за экран */
+    main img{ max-width:100%!important; height:auto!important; }
+  </style>
