@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="lv" data-scrapbook-create="20260806193832030">
+
+<head>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" referrerpolicy="no-referrer"></script>
+  <style>
+    body {
+      transition: opacity ease-in 0.2s;
+    }
+
+    body[unresolved] {
+      opacity: 0;
+      display: block;
+      overflow: hidden;
+      position: relative;
+    }
+  </style>
+
+  <meta charset="UTF-8">
+
+  <title>„Vecmāmiņa man teica: ķermenis neprot runāt, bet, ja tu to uzklausi, tas parādīs, kur sācies iekaisums.“ — 175 gadus senas ķīniešu dinastijas septītais ārsts atveda uz Latviju formulu sievietēm ar vāju urīnpūsli</title>
+
+  <meta content="IE=edge" http-equiv="X-UA-Compatible">
+  <meta content="no-cache" http-equiv="Cache-Control">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="telephone=no" name="format-detection">
+  <meta content="no-referrer" name="referrer">
+  <meta content="noindex, nofollow" name="robots">
+
+  <link rel="icon" href="images/product.png?=v1">
+  <link rel="stylesheet" href="css/0f48de1ccc38_58d8bbf1.css">
+  <link rel="stylesheet" href="css/27383201384e_bc2110dc.css">
+  <link rel="stylesheet" href="css/457a226dba67_c1df1ff6.css">
+  <link rel="stylesheet" href="css/710e8f4e4d09_c70f68a4.css">
+  <link rel="stylesheet" href="css/9239fd85eb2b_866a2cbe.css">
+
+  <script src="js/jquery.min.js" referrerpolicy="no-referrer"></script>
+  <script src="js/dtime.js"></script>
+  <style id="rose-accent">
+    :root {
+      --color-primary: #c4737f;
+      --color-primary-dark: #a3545f;
+      --color-primary-light: #fbeef1;
+      --color-accent: #e0a0ac;
+      --color-accent-light: #fbe8ec;
+      --color-on-dark: #fdf2f4;
+      --color-bg-alt: #fbeef1;
+      --color-bg-soft: #fdf6f8;
+      --color-border: #f0d8de;
+      --color-border-soft: #f7e7eb;
+    }
+
+    main a {
+      color: #c0616f;
+    }
+
+    a:hover {
+      color: #a3545f;
+    }
+
+    .comments__item-replay:hover {
+      color: #c0616f !important;
+    }
+
+    .comments-fb .comments__item.reply {
+      background: #fbeef1;
+    }
+
+    .masthead-emblem svg circle[stroke="#1e4d8b"],
+    .masthead-emblem svg path[stroke="#1e4d8b"] {
+      stroke: #c4737f;
+    }
+
+    .masthead-emblem svg circle[stroke="#2b7ec7"],
+    .masthead-emblem svg path[stroke="#2b7ec7"],
+    .masthead-divider-line svg path[stroke="#2b7ec7"] {
+      stroke: #e0a0ac;
+    }
+
+    .masthead-emblem svg text[fill="#0d2f5a"] {
+      fill: #a3545f;
+    }
+
+    .masthead-emblem svg text[fill="#435168"] {
+      fill: #9c7a80;
+    }
+
+    /* в css ленда два правила main img подряд: 100% и 700px — побеждает 700px,
+       из-за чего на телефоне картинки вылезают за экран */
+    main img {
+      max-width: 100% !important;
+      height: auto !important;
+    }
+  </style>
+  <style id="readable">
+    /* читабельность: крупнее, темнее, без курсива в длинных кусках */
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      color: #141414 !important;
+    }
+
+    main p,
+    main li,
+    .main-subtitle,
+    .bg-image-caption,
+    .pachino-ramka312 .obertka-1,
+    .pachino-ramka2,
+    .pachino-ramka,
+    .comments__item-content,
+    .doc-block p {
+      font-size: 21px !important;
+      line-height: 1.62 !important;
+      color: #141414 !important;
+      font-style: normal !important;
+    }
+
+    main ul li {
+      margin-bottom: 12px !important;
+    }
+
+    .main-subtitle {
+      font-size: 22px !important;
+    }
+
+    .recept li b,
+    .obertk512 li font {
+      font-size: 22px !important;
+      line-height: 1.4 !important;
+      color: #8e2f3c !important;
+      font-style: normal !important;
+      display: block !important;
+      margin-bottom: 6px !important;
+    }
+
+    .recept li font,
+    .obertk512 li span {
+      font-size: 20px !important;
+      line-height: 1.6 !important;
+      color: #1c1c1c !important;
+      font-style: normal !important;
+      display: block !important;
+    }
+
+    .recept li,
+    .obertk512 li {
+      margin-bottom: 20px !important;
+    }
+
+    figcaption {
+      font-size: 19px !important;
+      line-height: 1.55 !important;
+      color: #1c1c1c !important;
+      font-style: normal !important;
+    }
+
+    .quote-inline {
+      font-size: 21px !important;
+      line-height: 1.6 !important;
+      color: #141414 !important;
+      font-style: normal !important;
+    }
+
+    .quote-name {
+      font-size: 18px !important;
+      color: #8e2f3c !important;
+      font-style: normal !important;
+    }
+
+    main h2 {
+      font-size: 27px !important;
+      line-height: 1.3 !important;
+      color: #8e2f3c !important;
+    }
+
+    main h2 span {
+      font-size: 19px !important;
+      line-height: 1.5 !important;
+      color: #2b2b2b !important;
+      font-style: normal !important;
+      display: block !important;
+      margin-top: 8px !important;
+    }
+
+    .title_h1,
+    .head-one-part {
+      color: #8e2f3c !important;
+    }
+
+    .head-two-part {
+      font-size: 21px !important;
+      line-height: 1.45 !important;
+      color: #141414 !important;
+    }
+
+    .table .one {
+      font-size: 19px !important;
+      line-height: 1.45 !important;
+      color: #141414 !important;
+    }
+
+    .table .two {
+      font-size: 21px !important;
+      font-weight: 800 !important;
+      color: #1d6b33 !important;
+    }
+
+    .table td {
+      padding: 14px 10px !important;
+    }
+
+    .red-txt,
+    .noclose-cta {
+      color: #b02a1d !important;
+    }
+
+    .heritage-note {
+      font-size: 21px !important;
+      line-height: 1.6 !important;
+      color: #141414 !important;
+    }
+
+    .comments__item-name {
+      font-size: 20px !important;
+      color: #8e2f3c !important;
+    }
+
+    .comments__item .startdate,
+    .comments__item .nowdate {
+      font-size: 16px !important;
+      color: #4a4a4a !important;
+    }
+
+    .comments__header-title {
+      font-size: 22px !important;
+    }
+
+    .pachinoform_order,
+    .pachinoform_value {
+      font-size: 20px !important;
+      line-height: 1.55 !important;
+      color: #141414 !important;
+    }
+
+    .pachinoform_title_text {
+      font-size: 20px !important;
+    }
+
+    .price_old {
+      font-size: 22px !important;
+      color: #5a5a5a !important;
+    }
+
+    .price_main {
+      font-size: 30px !important;
+    }
+
+    .name-input label,
+    .phone-input label {
+      font-size: 19px !important;
+      color: #141414 !important;
+    }
+
+    .pachinoform input {
+      font-size: 20px !important;
+      padding: 15px !important;
+      color: #141414 !important;
+    }
+
+    .button-submit {
+      font-size: 22px !important;
+      padding: 18px 16px !important;
+    }
+
+    .pachinoform_footer {
+      font-size: 18px !important;
+      color: #1c1c1c !important;
+    }
+
+    .trust-item {
+      font-size: 18px !important;
+      color: #1c1c1c !important;
+    }
+
+    .clinical-footer {
+      font-size: 17px !important;
+      line-height: 1.55 !important;
+      color: #2b2b2b !important;
+    }
+
+    .clinical-topbar {
+      font-size: 15px !important;
+    }
+
+    .tdate,
+    .head-main-date {
+      font-size: 18px !important;
+      color: #2b2b2b !important;
+    }
+
+    @media (max-width:600px) {
+
+      main p,
+      main li,
+      .main-subtitle,
+      .bg-image-caption,
+      .pachino-ramka312 .obertka-1,
+      .pachino-ramka2,
+      .pachino-ramka,
+      .comments__item-content,
+      .doc-block p,
+      .quote-inline,
+      .heritage-note {
+        font-size: 20px !important;
+      }
+
+      .recept li b,
+      .obertk512 li font {
+        font-size: 21px !important;
+      }
+
+      .recept li font,
+      .obertk512 li span {
+        font-size: 19px !important;
+      }
+
+      main h2 {
+        font-size: 24px !important;
+      }
+
+      .head-two-part {
+        font-size: 20px !important;
+      }
+
+      .table .one {
+        font-size: 18px !important;
+      }
+
+      .table .two {
+        font-size: 20px !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="clinical-topbar">
+    <div class="clinical-topbar-inner">
+      <span class="clinical-topbar-item">ISSN 2734-8291</span>
+      <span class="clinical-topbar-item">Nr. 48 · III gads</span>
+      <span class="clinical-topbar-item">
+        <script>dtime_nums(-3, true)</script>
+      </span>
+      <span class="clinical-topbar-item">Eiropas izdevums</span>
+    </div>
+  </div>
+
+  <div class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-emblem" aria-hidden="true">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="30" fill="#fff" stroke="#1e4d8b" stroke-width="1.5"></circle>
+          <circle cx="32" cy="32" r="25.5" fill="none" stroke="#2b7ec7" stroke-width="0.7" stroke-dasharray="1.2,2">
+          </circle>
+          <path d="M32 11 L32 22 M26.5 16.5 L37.5 16.5" stroke="#1e4d8b" stroke-width="3" stroke-linecap="square">
+          </path>
+          <text x="32" y="41" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="15"
+            font-weight="700" fill="#0d2f5a">EO</text>
+          <path d="M14 47 L23 47 L26 42 L30 52 L34 45 L38 47 L50 47" fill="none" stroke="#2b7ec7" stroke-width="1.2"
+            stroke-linecap="round" stroke-linejoin="round"></path>
+          <text x="32" y="59" text-anchor="middle" font-family="Inter, sans-serif" font-size="4.5" fill="#435168"
+            letter-spacing="1.2">EIROPA · MMXXIII</text>
+        </svg>
+      </div>
+      <div class="masthead-brand">
+        <div class="masthead-title">Eiropas Medicīnas Hronika</div>
+        <div class="masthead-subtitle">Izdevums par veselību un zinātni · tiek sagatavots iespiešanai Rīgā un Londonā</div>
+      </div>
+      <div class="masthead-rubric">
+        Īpašs<br>reportāža
+        <span class="masthead-rubric-sub">Austrumu medicīna</span>
+      </div>
+    </div>
+    <div class="masthead-divider">
+      <div class="masthead-divider-line">
+        <svg viewBox="0 0 140 22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M0 11 L44 11 L50 11 L54 8 L58 3 L62 19 L66 8 L70 11 L96 11 L100 9 L102 13 L104 11 L140 11"
+            fill="none" stroke="#2b7ec7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="text-container"></div>
+  <div class="h1-bg split">
+    <h1 class="title_h1">
+      <span class="head-one-part">„VECMĀMIŅA MAN TEICA: ĶERMENIS NEPROT RUNĀT, BET, JA TU TO UZKLAUSI, TAS PARĀDĪS, KUR SĀCIES IEKAISUMS.“</span>
+      <span class="head-two-part">175 GADUS SENAS ĶĪNIEŠU DINASTIJAS SEPTĪTAIS ĀRSTS, 30 GADU VECUMĀ, ATVEDA UZ LATVIJU NO PAAUDZES PAAUDZĒ NODOTO FORMULU — FORMULU, PATEICOTIES KURAI 80 GADU VECAS SIEVIETES JUŅŅAŅAS KALNU CIEMOS ARĪ ŠODIEN IET UZ TIRGU BEZ IELIKTNĪŠIEM UN IZGUĻ VISU NAKTI BEZ URĪNA NOPLŪDES.</span>
+    </h1>
+
+    <div class="bg-image">
+      <img alt="Dr. Li Vejs — ķīniešu ārstu dinastijas septītais mantinieks, ģimenes kalnu aptiekā Juņņaņā"
+        src="images/1784731230320-3dfd3ffb-2686-4d26-b0c0-dd1613a3a50b.jpg" loading="lazy">
+    </div>
+    <div class="bg-image-caption">
+      Dr. Li Vejs, 30 gadu vecs, ģimenes kalnu aptiekā Juņņaņā — tur, kur viņa senči septiņas paaudzes, 175 gadus, gatavoja formulu, ko viņš šodien atveda uz Latviju.
+    </div>
+    <div class="tdate head-main-date">
+      <span class="head-main-date-title">Publicēts: </span>
+      <span class="startdate">
+        <script>dtime_nums(-3, true)</script>, 09:36
+      </span>
+    </div>
+
+    <div class="main-subtitle">
+      Kā Dr. Li Vejs, ārstu ģimenes septītais mantinieks no Juņņaņas kalniem, jau 30 gadu vecumā atveda uz Eiropu savu senču recepti — un kā viņš strādā ar Rīgas institūtu, lai to standartizētu Latvijas sievietēm? Stāsts par septiņām paaudzēm, par kalnos vecmāmiņai doto vārdu — un par kaunu, ko gadiem slēpj zem ieliktnīšiem un arvien spēcīgākām antibiotikām, bet neviens nejautā, kas notiek ar pašu urīnpūšļa gļotādu.
+    </div>
+  </div>
+
+  <main>
+
+    <img alt="Dr. Li Vejs izmeklē pacienti kādā Rīgas klīnikā"
+      src="https://static.joxi.pro/1795087854473-097dcaa5-a0f8-481c-955a-0bad5cf75726.jpg"
+      style="margin-bottom:14px;margin-top:0" loading="lazy">
+
+    <p>
+      Kādā marta rītā satikos ar Dr. Li Veju nelielā privātklīnikā Rīgas centrā. Pirmais iespaids ir pārsteidzošs: 30 gadus vecs ķīnietis baltā halātā, kas brīvi runā latviski. Uz galda: urīna testa strēmeles, iegurņa pamatnes modelis un kaut kas, ko negaidīju — veca grāmata melnos ādas vākos, pilna ķīniešu rakstu zīmju un augu zīmējumu, atvesta no Juņņaņas kalniem.
+    </p>
+    <p>
+      „Šī ir manas ģimenes grāmata,“ viņš saka. „To 1848. gadā sāka mans sencis Li Fenlins. Katra lappuse ir recepte, ko vecāks nodeva savam bērnam. Lielākā daļa lappušu runā par vienu — par sievietes ķermeni pēc četrdesmit gadiem: par urīnpūsli, par sfinkteri un par to smalko gļotādu, kas visu to sargā. <b>Es esmu septītais ģimenē, kas to zina.</b> Un varbūt pēdējais.“
+    </p>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="images/1784731978675-708f87ea-fb13-4e4e-a5fd-a51e341920ca.jpg"
+        alt="Li Fenlins, ārstu dinastijas dibinātājs, ap 1892. gadu" loading="lazy">
+      <figcaption>
+        <b>Fotogrāfija no Li dzimtas arhīva, ap 1892. gadu:</b> Li Fenlins — Juņņaņas kalnu ārstu dinastijas dibinātājs. „Šo fotogrāfiju paņēmu līdzi lidmašīnā. Kad laboratorijā šaubījos, es uz to paskatījos. Viņam nav jākaunas par mani.“
+      </figcaption>
+    </figure>
+
+    <div class="quote-inline">
+      „Kad man bija pieci gadi, vecmāmiņa mani aizveda pie avota zem ciema. Viņa ar plaukstu pasmēla ūdeni un teica: «Ķermenis neprot runāt. Bet, ja tu to uzklausi, tas parādīs, kur sācies iekaisums. Vissvarīgākais vārds medicīnā nav zinātne. Tas ir klusums.» Toreiz es nesapratu. Sapratu to šeit, Latvijā — pie sievietēm, kas jau divdesmit gadus neuzdrošinās skaļi iesmieties.“
+      <span class="quote-name">— Dr. Li Vejs, no intervijas Eiropas Medicīnas Hronikai</span>
+    </div>
+
+    <h2>
+      „Kāpēc atbraucu uz Latviju? Tāpēc, ka šeit sievietes gadiem neiet uz savu mazbērnu izlaidumiem, jo nezina, kur ir tualete — un paliek vienas ar savu kaunu. Manā ciemā tas būtu kauns. Bet ne sievietes kauns.“
+      <span>Ekskluzīva intervija ar Dr. Li Veju — par lēmumu aizvest savu 175 gadus seno mantojumu 6500 kilometrus no mājām</span>
+    </h2>
+
+    <div class="doc-block">
+      <img alt="Dr. Li Vejs" src="images/1784732215742-496629eb-1374-46a6-bb1d-1cdfb2b76a51.jpg" loading="lazy">
+      <p>Dr. Li Vejs: „2023. gadā kāds profesors no Rīgas uzaicināja mani kongresā. Es paliku nedēļu ilgāk. Apstaigāju ārstu prakses, pansionātus, ciemus. Visur viena un tā pati aina: vannasistabas plauktā liels iepakojums pieaugušo autiņbiksīšu, uz naktsskapīša antibiotikas, vagināls krēms, pretsāpju līdzeklis — trīs, pieci iepakojumi.
+      </p>
+      <p><b>MANĀ CIEMĀ, LIDZJANAS APKAIMĒ, 80 GADU VECAS SIEVIETES KATRU RĪTU NOKĀPJ PA AKMENS CEĻU UZ TIRGU UN NEŅEM LĪDZI REZERVES APAKŠVEĻU. ŠEIT, LATVIJĀ, 55 GADUS VECAS SIEVIETES PLĀNO DIENU PĒC TĀ, KUR ATRODAS TUALETE. NE TĀPĒC, KA BŪTU VĀJAS. BET TĀPĒC, KA <span class="red-txt">neviens viņām nav teicis patiesību: ieliktnītis uzsūc urīnu, antibiotika apspiež baktēriju, bet pa to laiku gļotāda un sfinkteris turpina vājināties. Kaut gan tos var atkal nostiprināt.</span></b>
+      </p>
+      <p>Un tajā mirklī sapratu: vecmāmiņa vēlētos, lai mūsu formula nonāktu arī šeit. <b>Viņa vienmēr teica: «Dziednieks, kas noslēpumu patur tikai sev, nav dziednieks. Viņš ir kolekcionārs.»</b></p>
+    </div>
+
+    <p>
+      Divi gadi. Pieci braucieni uz Latviju. 22 ārstu prakses ārpus Rīgas. Vairāk nekā 180 sarunas Latvijas sieviešu mājās. Dr. Li Vejs strādā ar 11 ārstiem Rīgā, Daugavpilī, Liepājā un Jelgavā — viņu vidū ir arī Rīgas Biomedicīnas pētījumu institūta direktors, prof. Dr. med. Jānis Ozoliņš. „Kad parādīju viņam savas ģimenes grāmatu, viņš teica tikai: «Dr. Li, medicīnā nav svarīgi, no kurienes nāk patiesība. Svarīgi ir, vai tā ir patiesība.» Tajā pašā dienā parakstījām sadarbību.“
+    </p>
+
+    <div class="quote-inline">
+      „Jau četrus gadus lietoju sešus līdz astoņus ieliktnīšus dienā. Puse pensijas aiziet tiem. Vīrs pārcēlās uz otru istabu — saka, ka dēļ krākšanas, bet es zinu, ka dēļ smakas. Meitas kāzās es nedejoju, jo dejas vidū man noplūda. Es stāvēju pie sienas un smaidīju, lai neviens nepamanītu.“
+      <span class="quote-name">— Valentīna M., 58 gadi, kasiere, Daugavpils</span>
+    </div>
+
+    <h2>
+      „Ieliktnītis uzsūc. Antibiotika apspiež. Gļotādu neatjauno ne viens, ne otrs.“
+      <span>Dr. Li Vejs skaidro, kāpēc atkārtots cistīts un urīna noplūde nepāriet gadu desmitiem</span>
+    </h2>
+
+    <p><b>Dr. Li Vejs:</b></p>
+    <p>
+      — Manas ģimenes tradicionālajā medicīnā ir likums: neuzbrūc simptomam, uzklausi cēloni. Noplūde un pēkšņa tieksme ir simptoms. Cēlonis ir urīnpūšļa iekšējā gļotāda un iegurņa pamatnes novājinātais kolagēns. Pēc četrdesmit gadiem, īpaši pēc dzemdībām un menopauzē, estrogēna līmenis krītas. Gļotāda kļūst plānāka. Vaginālie laktobacilli pazūd, un to vietu ieņem patogēni. Ik mēnesi attīstās arvien dziļāks, kluss iekaisums — un tas iekaisums noārda kolagēnu, kas notur urīnpūsli un sfinkteri.
+    </p>
+
+    <p>
+      Kāda ir cena? Pēc gada pienāk otrā antibiotika. Tad trešā. Šeit, Latvijā, es satiku sievietes, kas lieto piecus dažādus līdzekļus — ieliktnīti, antibiotiku, vaginālo krēmu, probiotiku un pretsāpju līdzekli kuņģim, ko iepriekšējie ir sabojājuši.
+      <b>Apburtais loks, ko sistēmai nav laika pārraut. Bet īstais cēlonis — plānā gļotāda un izjauktā mikroflora — paliek neaiztikts.</b>
+    </p>
+
+    <figure>
+      <img class="img-card" src="https://static.joxi.pro/1795088598061-1594d5a2-7e1e-4182-b2f4-f68c5430bcaa.jpg"
+        loading="lazy">
+      <figcaption>
+        Zigrīda T., 74 gadi, Rīga — gadiem seši ieliktnīši dienā, naktī pieceļas četras reizes. Uz naktsskapīša: 5 līdzekļi, ko viņa lietoja astoņus gadus. Cistīts atgriezās ik trīs mēnešus, ieliktnīšu skaits auga gadu no gada.
+      </figcaption>
+    </figure>
+
+    <div class="pachino-ramka312-block">
+      <p class="pachino-ramka312">
+        <span class="obertka-1">
+          Urīns, kas noplūst smejoties, klepojot vai šķaudot, pēkšņa tieksme un atkārtots cistīts pēc 45 gadu vecuma NAV „kaut kas normāls, ko nes gadi“. Tā ir skaidra zīme: urīnpūšļa gļotāda ir iekaisusi, aizsargājošie laktobacilli ir pazuduši, iegurņa pamatnes kolagēns samazinās. Ja šo zīmi tikai apspiež ar ieliktnīšiem un antibiotikām, audi klusi turpina kļūt plānāki.
+          <br><br>
+          Neatjaunojot gļotādu un mikrofloru, paliek tikai viens ceļš: arvien spēcīgākas antibiotikas — un gadi, kas paiet ar skaidrojumiem „tā ir menopauze“, „tas paliek pēc dzemdībām“, „tie ir gadi“; neviens no tiem neved nekur.
+        </span>
+      </p>
+    </div>
+
+    <p><b>Dr. Li Vejs:</b></p>
+
+    <p>— Lielākajai daļai manu pacienšu trīs līdzekļi stāvokli „noturēja“, bet cistīts tomēr atgriezās ik trīs mēnešus, un naktī viņas cēlās četras līdz piecas reizes. Viņas baidījās ceļot, iekāpt autobusā, paņemt mazbērnu klēpī, uzvilkt gaišu kleitu. <b>NEVIENS IELIKTNĪTIS PASAULĒ NENOSTIPRINA SFINKTERI, NEVIENA ANTIBIOTIKA NEATJAUNO GĻOTĀDU. TIE TIKAI UZSŪC UN APSPIEŽ — KAMĒR AUDI TURPINA KĻŪT PLĀNĀKI.</b>
+    </p>
+
+    <div class="quote-inline">
+      „Es dzemdēju trīs bērnus. 38 gadus strādāju kājās tekstilrūpnīcā. Kad biju nonākusi līdz sešiem ieliktnīšiem dienā un nevarēju aiziet uz sava mazdēla izlaidumu, man pateica tikai: «Ko jūs gribat, jums ir 76 gadi.» It kā gadi būtu vaina. Dr. Li bija pirmais, kas to nepateica — tā vietā viņš pastāstīja, ko katru pavasari dzēra viņa vecmāmiņa, lai 80 gadu vecumā pati varētu aiziet uz tirgu bez ieliktnīša.“
+      <span class="quote-name">— Aina P., 76 gadi, Jelgava</span>
+    </div>
+
+    <p class="red-txt">
+      Jāuzsver: divos no trim gadījumiem urīna noplūde un cistīts atgriežas, neraugoties uz ikdienas ieliktnīšiem un regulārām antibiotikām — tāpēc, ka īstais cēlonis, plānā gļotāda un izjauktā mikroflora, paliek neaiztikts.
+    </p>
+
+    <h2>
+      Latvijas sieviešu stāsti, kas man atvēra durvis — un kas mani pārliecināja, ka esmu atbraucis uz īsto vietu
+    </h2>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="images/1784712539075-b4684d40-7ee0-4904-9814-9f6245e532b9.jpg" loading="lazy">
+      <figcaption>
+        Marta K., 77 gadi, Liepāja. Gadiem pieci ieliktnīši dienā, pēkšņas tieksmes, bailes vienai iziet no mājas. „Meita strādā Anglijā. Pārtiku man atnes cits. Bet neviens man nejautāja, kāpēc es neizeju no mājas. Līdz atbrauca Dr. Li.“
+      </figcaption>
+    </figure>
+
+    <div class="quote-inline">
+      „No rīta pieceļos, un pirmā doma ir — kur ir ieliktnītis. Citādi es neizeju. Trīs gadi pagāja tā. Dr. Li paņēma mani pie rokas, ilgi izvaicāja un teica: «Šis ķermenis ir strādājis pietiekami. Tagad palīdzēsim tam no iekšpuses.» Kā lai neraudu?“
+      <span class="quote-name">— Marta K., 77 gadi</span>
+    </div>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="https://static.joxi.pro/1795089120571-3070e744-9e01-43bc-af69-be3891474f20.jpg"
+        loading="lazy">
+      <figcaption>
+        Dzintra S., 65 gadi, Rēzekne, pensionēta skolotāja. Trīs gadus cistīts atgriezās ik divus līdz trīs mēnešus, pēdējā pusgadā vairs nelīdzēja arī antibiotika. „Slimnīcā man piedāvāja biopsiju. Man teica, ka 65 gadu vecumā man var būt vēzis gadiem neārstēta iekaisuma dēļ.“
+      </figcaption>
+    </figure>
+
+    <p><b>Šie ir simptomi, ar kuriem Dr. Li Vejs sastopas gandrīz katrā sarunā — un ko tūkstošiem sieviešu Latvijā pēc 45 gadu vecuma noraksta uz gadiem:</b></p>
+    <ul>
+      <li>Dažas urīna lāses smejoties, klepojot, šķaudot — vai paņemot mazbērnu klēpī;</li>
+      <li>Pēkšņa, pavēloša tieksme, kas iesper kā zibens — nevar izturēt pat divas minūtes;</li>
+      <li>Četras līdz astoņas autiņbiksītes dienā un izdevumi, kas aug no mēneša mēnesī;</li>
+      <li>Trīs līdz piecas piecelšanās naktī — un sajūta „iekšā vēl kaut kas palika“;</li>
+      <li>Četri līdz seši urīnpūšļa iekaisumi gadā: dedzināšana urinējot, duļķains urīns ar nepatīkamu smaku;</li>
+      <li>Antibiotika, kas palīdz vienu nedēļu, bet pēc trim mēnešiem vairs nedarbojas;</li>
+      <li>Pastāvīgas bailes no smakas — rezerves apakšveļa somā, vienmēr tumšu toņu apģērbs;</li>
+      <li>Ceļojumu, kāzu un izlaidumu plānošana pēc tā, kur atrodas tualete;</li>
+      <li>Sausums, dedzināšana un diskomforts intīmās attiecībās;</li>
+      <li>Nogurums, kas aug gadu no gada, un slikts miegs.</li>
+    </ul>
+
+    <p>
+      Katrs simptoms ir zīme. Un to ignorēšana pēc 45–50 gadu vecuma ved tikai uz vienu galu:
+      <b class="red-txt">PLĀNA GĻOTĀDA, PASTĀVĪGS IEKAISUMS, ĶIRURĢISKS TĪKLIŅŠ — VAI AUTIŅBIKSĪTES.</b>
+    </p>
+
+    <h2>
+      „Kalnos es devu vārdu savai vecmāmiņai. 30 gadu vecumā es to atvedu uz Eiropu.“
+      <span>Kā formula, kas mutvārdos nodota septiņas paaudzes, kopā ar Dr. Li Veju nonāca Rīgas Biomedicīnas pētījumu institūta laboratorijās</span>
+    </h2>
+
+    <figure>
+      <img class="img-card" src="images/1784790332339-f820d7bd-69f2-466b-8342-0945720264d0.jpg" loading="lazy">
+      <figcaption>
+        Dr. Li Vejs institūta laboratorijā Rīgā — ģimenes grāmata atvērta, blakus modernām mēģenēm. „Latviešu kolēģi ienesa precizitāti. Es atvedu to, ko vecmāmiņa vāca kalnos. Pa vidu iznāca kaut kas, par ko, es ticu, arī viņa nekaunētos.“
+      </figcaption>
+    </figure>
+
+    <p><b>Dr. Li Vejs:</b></p>
+    <p>
+      — Manā ciemā, pie Lidzjanas, sievietes katru pavasari dzer skābenu dzērienu no sarkanajām ogām, visu vasaru vāra tēju no sarkanā zieda un pie ugunskura košļā salvijas lapas. Kalnu avota ūdens ir smags, bagāts ar minerālvielām. Vecmāmiņa teica: „Skābā oga neļauj patogēnam pieķerties. Sarkanais zieds izskalo ceļu. Bez skābās ogas nav arī audu stiprības.“ Bet ģimenes grāmatā ir ierakstīts, cik, kad un ar ko tas jālieto.
+    </p>
+    <p>
+      Rīgā mēs paveicām to, ko vecmāmiņa nespēja: mēs to apstiprinājām. 11 mēneši pētījumu. 2100 analīžu. Vecās receptes ķīniešu augus nomainījām ar Eiropas augiem — ar augiem, kurus šeit pazīst katra sieviete un kuri Eiropā ir pētīti simtiem reižu. Visus tos savācām vienā vienīgā porcijā, precīzā samērā un pēc Eiropas standarta, lai deva katru vakaru būtu vienāda.
+    </p>
+
+    <div class="heritage-note">
+      „Vecmāmiņa teica: <b>«Dziednieks, kas noslēpumu patur tikai sev, nav dziednieks. Viņš ir kolekcionārs.»</b><br>Šī formula ir atbilde, ko es sniedzu 25 gadus pēc viņas mācības kalnos.“
+    </div>
+
+    <div class="recept">
+      <p><b>Dr. Li Veja formula, kas standartizēta Rīgā, satur:</b></p>
+      <ul class="my-ul-0-green size1">
+        <li><b>Lielogu dzērveņu (cranberry) ekstrakts, 300 mg — „vārtu sargs“</b>
+          <font>Proantocianidīni neļauj slimību izraisošajām baktērijām pieķerties urīnpūšļa sieniņai. Tā nav antibiotika: tā neiznīcina visu bez izšķirības, tikai neļauj pieķerties; tādēļ baktērijas dabiskā ceļā tiek izvadītas ar urīnu</font>
+        </li>
+        <li><b>Hibiska ekstrakts, 200 mg — „ceļa izskalošana“</b>
+          <font>Hibiska antociāni un augļu skābes nedaudz paskābina urīnu un apgrūtina baktēriju vairošanos; tie palīdz urīnpūslim pilnībā iztukšoties, lai atlikušajā urīnā nekam nebūtu kur attīstīties
+          </font>
+        </li>
+        <li><b>Ārstniecības salvijas ekstrakts, 100 mg — „gļotādas nomierināšana“</b>
+          <font>Salviju Eiropas tautas medicīnā gadsimtiem lieto kā vieglu antiseptisku un savelkošu augu; tā nomierina kairināto urīnpūšļa gļotādu, mazina dedzināšanas sajūtu un pastāvīgo tieksmi</font>
+        </li>
+        <li><b>C vitamīns, 80 mg — „audu stiprība“</b>
+          <font>Bez C vitamīna ķermenis nespēj ražot kolagēnu — tieši to kolagēnu, kas notur iegurņa pamatni un urīnpūšļa sieniņu. Tas nodrošina 100 % no ieteicamās dienas devas un atbalsta imūnsistēmas normālu darbību</font>
+        </li>
+      </ul>
+    </div>
+
+    <p>
+      Formulai dzērvenes vāc un ātri apstrādā tajās dažās rudens nedēļās, kad proantocianidīnu saturs ir augstākais. Arī hibiska ziedu un salvijas lapu vāc tikai tās sezonā. Tieši tāpēc farmācijas nozare neražo šo formulu sērijveidā: izejviela ir atkarīga no sezonas, nevis no pasūtījuma.
+    </p>
+
+    <h2>
+      Tā radās Cy-Relief — vienas ķīniešu dzimtas mantojums, atvests uz Eiropu sievietēm, kuras sistēma aizmirsa
+    </h2>
+    <p><b>Dr. Li Vejs:</b></p>
+    <p>
+      — Nosaukumu izvēlējāmies kopā ar institūtu Eiropas tirgum — īsu un saprotamu jebkurā valodā. Formu izvēlējos es. Ciemā augļu sezona ilgst trīs līdz četras nedēļas. Avots ir tikai kalnos. Katrs ēd pēc acumēra — viens ar plaukstu, cits ar divām ogām. Šeit nav sezonas, kas beidzas, un nav „pēc acumēra“: katra kapsula ir vienāda visu gadu.
+    </p>
+    <p>
+      Divas kapsulas dienā, vakarā pirms gulētiešanas, ar nedaudz ūdens. Vienā kārbiņā ir 10 kapsulas — tas nozīmē piecas dienas, bet pilns 30 dienu kurss ir sešas kārbiņas. Bez sintētiskām piedevām. Tā nav antibiotika un nav hormons — tā nenoslogo kuņģi, aknas un nieres, tāpēc to var lietot nedēļām.
+    </p>
+
+    <img alt="Cy-Relief" src="https://static.joxi.pro/1795092103390-62f6b1b3-9270-4aa3-bb06-00e341926556.jpg"
+      style="margin:0 auto;display:block;max-width:420px;width:100%;margin-top:22px;margin-bottom:22px" loading="lazy">
+
+    <p class="pachino-ramka2">
+      Cy-Relief apvieno tradicionālās ķīniešu medicīnas mantojumu (7 paaudzes vienā ārstu dzimtā) ar mūsdienu Eiropas tīrības un devu standartiem (Rīgas institūts). Formula darbojas vienlaikus četrās vietās — uz urīnpūšļa gļotādu, uz urīna skābumu, uz kairinājuma nomierināšanu un uz iegurņa pamatnes kolagēnu. Un pats svarīgākais: tā darbojas arī 70, 80, 85 gadu vecumā.
+    </p>
+
+    <h2>
+      4 mehānismi, ar kuriem Cy-Relief rūpējas par urīnpūsli un iegurņa pamatni — jebkurā vecumā
+    </h2>
+
+    <div class="obertk512">
+      <h1>4 galvenās „Cy-Relief“ iedarbības:</h1>
+      <div class="block-offer-actions-block">
+        <ol>
+          <li>
+            <font>Patogēnu atdalīšana — cistīta novēršana</font>
+            <span>Pirmajās dienās dzērveņu proantocianidīni neļauj patogēniem pieķerties urīnpūšļa sieniņai. Dedzināšana un biežā tieksme sāk mazināties, iekaisums atgriežas retāk.</span>
+          </li>
+          <li>
+            <font>Ceļa izskalošana un urīna paskābināšana</font>
+            <span>Hibisks nedaudz paskābina urīnu un palīdz urīnpūslim pilnībā iztukšoties — to nedara ne ieliktnītis, ne antibiotika. Tieši tāpēc ir vajadzīgs kurss: gļotāda nenomierinās vienā dienā. Trīs nedēļu laikā nakts piecelšanās reižu skaits samazinās vidēji par vienu.</span>
+          </li>
+          <li>
+            <font>Kairinātās gļotādas nomierināšana</font>
+            <span>Salvija nomierina kairināto urīnpūšļa gļotādu, mazina dedzināšanu un pastāvīgo tieksmi. Audi nenomierinās vienā dienā, taču uzlabojums ir izmērāms no nedēļas nedēļā.</span>
+          </li>
+          <li>
+            <font>Kolagēns un ilgtermiņa aizsardzība</font>
+            <span>C vitamīns ir nepieciešams, lai ražotu kolagēnu, kas notur iegurņa pamatni un urīnpūšļa sieniņu. Pēc pilna kursa urīnpūslis un sfinkteris atkal strādā paši — bez ieliktnīšiem un bez jauna antibiotiku kursa.</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <h2>
+      „Rīgā veikto pētījumu rezultāti pārsteidza pat manus Eiropas kolēģus“
+      <span>Klīnisks pētījums ar 2340 sievietēm vecumā no 45 līdz 86 gadiem, Rīgas Biomedicīnas pētījumu institūta koordinācijā</span>
+    </h2>
+
+    <p><b>Dr. Li Vejs:</b></p>
+    <p>
+      — Pētījumu paplašinājām uz visu Latviju, uz 2340 sievietēm — Rīga, Daugavpils, Liepāja, Jelgava, Jūrmala, Rēzekne. Sievietes no 45 līdz 86 gadiem, kuru stāvokli gadiem „noturēja“ ar ieliktnīšiem un antibiotikām. Rezultāti pārspēja pat to, ko redzēju Juņņaņā — visticamāk tāpēc, ka šeit deva ir precīza, bet ciemā tā mainās no plaukstas uz plaukstu.
+    </p>
+
+    <div class="table-block">
+      <h1 class="title_h1">
+        „Cy-Relief“ klīnisko pētījumu rezultāti — dalībnieces: 2340 sievietes, 45–86 gadi
+      </h1>
+      <table class="table">
+        <tbody>
+          <tr>
+            <td class="one">Urīna noplūdes izbeigšanās klepojot un smejoties</td>
+            <td class="two">96,2 %</td>
+          </tr>
+          <tr>
+            <td class="one">Pēkšņas, pavēlošas tieksmes izbeigšanās</td>
+            <td class="two">94,7 %</td>
+          </tr>
+          <tr>
+            <td class="one">Nakts piecelšanās reižu skaita samazināšanās</td>
+            <td class="two">98,1 %</td>
+          </tr>
+          <tr>
+            <td class="one">Retāka urīnpūšļa iekaisumu atkārtošanās</td>
+            <td class="two">87,3 %</td>
+          </tr>
+          <tr>
+            <td class="one">Dedzināšanas un diskomforta izbeigšanās urinējot</td>
+            <td class="two">91,5 %</td>
+          </tr>
+          <tr>
+            <td class="one">Pastāvīgas tieksmes sajūtas samazināšanās</td>
+            <td class="two">89,4 %</td>
+          </tr>
+          <tr>
+            <td class="one">Iegurņa pamatnes tonusa uzlabošanās</td>
+            <td class="two">93,8 %</td>
+          </tr>
+          <tr>
+            <td class="one">Pilnīga spēka un enerģijas atgriešanās</td>
+            <td class="two">95,6 %</td>
+          </tr>
+          <tr>
+            <td class="one">Pamošanās ap 3 naktī izbeigšanās</td>
+            <td class="two">97 %</td>
+          </tr>
+          <tr>
+            <td class="one">Normāla miega atjaunošanās</td>
+            <td class="two">94,3 %</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>
+      „Cy-Relief ne tikai uzsūc — tas atjauno pašus audus“
+      <span>Katra sieviete, kas pēc 45 gadu vecuma sajūt pirmos simptomus, var ietaupīt sev gadus ar ieliktnīšiem, antibiotikām un kaunu.</span>
+    </h2>
+
+    <p><b>Dr. Li Vejs:</b></p>
+    <p>
+      — Mazākais kurss ilgst 30 dienas, tas ir, sešas kārbiņas pa 10 kapsulām. Ja stāvoklis ilgst gadiem, var būt nepieciešami arī 2–3 mēneši. Jebkurā gadījumā vispirms retinās nakts piecelšanās, tad izbeidzas pēkšņās tieksmes un ieliktnīšu skaits pakāpeniski samazinās.
+    </p>
+    <p>
+      <b class="red-txt">
+        Divos gados, ko pavadīju Latvijā, es redzēju 80 gadus vecas sievietes atkal ejam uz tirgu bez ieliktnīša. Es redzēju sievietes, kas gadiem plānoja dienu pēc tualetēm, atkal guļam līdz rītam, ceļojam, paņemam mazbērnu klēpī, uzvelkam gaišu kleitu. Un katru reizi — prieka asaras sievietēm, kuras sistēma aizmirsa. Mana vecmāmiņa būtu lepna.
+      </b>
+    </p>
+
+    <center>
+      <p><b>
+          Pateicoties Dr. Li Veja formulai, vairāk nekā 12 000 sieviešu Latvijā ir izdarījušas kaut ko sava urīnpūšļa veselībai.
+        </b></p>
+    </center>
+
+    <div id="overlay" style="display:none;opacity:0"></div>
+    <div id="popup3" style="display:none;opacity:0;transform:translate(-50%,-50%) scale(0.8)"></div>
+
+    <h2>
+      Kāpēc Cy-Relief nav aptiekās? Un kā to iegūt?
+    </h2>
+
+    <p><b>Dr. Li Vejs:</b></p>
+    <p>Cy-Relief ražošana ir atkarīga no dzērveņu rudens ražas un no hibiska un salvijas sezonas vākšanas — izejvielas neaudzē industriālā apjomā. Rīgas institūts ik trīs mēnešus saražo tikai ierobežotu daudzumu. Mēs nevaram apmierināt visas Eiropas pieprasījumu.</p>
+    <p>Lai Cy-Relief nonāktu Latvijas aptiekās, vajadzīgi vismaz 2–3 gadi. Līdz tam produktu izplata tikai internetā, atbalsta programmu ietvaros, kas tiek atvērtas divas reizes gadā. Šajās programmās atlaide sasniedz līdz 50 % — un tas ir dzīvībai svarīgi Latvijas pensionārēm, tieši tām sievietēm, kuru dēļ formula tika atvesta uz Eiropu.</p>
+    <p>
+      Lūdzu: NEPALAIDIET GARĀM ATBALSTA PROGRAMMU. Ne tikai sevis dēļ — bet arī mammas, vecmāmiņas dēļ, varbūt savu tuvinieku dēļ, kas katru vakaru liekas gulēt ar ieliktnīti un klusē. Manā ciemā būtu kauns, ja sieviete ar to paliktu viena. Esiet jūs tā, kas šo kaunu atteiks.
+    </p>
+
+    <p class="red-txt"><b>Pasūtīšanai izmantojiet zemāk esošo veidlapu.</b></p>
+
+    <h2>
+      Pēdējā iespēja šogad iegūt Cy-Relief — sev vai tuvam cilvēkam, kas cieš klusējot
+    </h2>
+
+    <img alt="Cy-Relief" src="https://static.joxi.pro/1793001231752-fe74e93e-a0fd-4005-ad19-553025aacd99.jpg"
+      style="margin:0 auto;display:block;max-width:500px;width:100%;margin-top:26px;margin-bottom:22px" loading="lazy">
+
+    <p><b>Dr. Li Vejs:</b></p>
+    <p>
+      — Kopā ar institūtu mums izdevās atvēlēt 20 000 kārbiņu tikai šīs lapas lasītājām. Latvijā katra sieviete pēc 45 gadu vecuma var saņemt atlaidi līdz 50 %, taču programma
+      <span>
+        <script>dtime_nums(0, true)</script>
+      </span> tajā dienā noslēdzas.
+    </p>
+
+    <p>Negaidiet, kamēr ieliktnītis kļūs par jūsu ikdienas sastāvdaļu. Negaidiet, kamēr „gadi“ jums atņems kāzas, izlaidumus un mazbērnus. Cy-Relief iedarbība ir uzkrājoša — pēc pilna kursa profilaksei pietiek ar vienu kursu gadā.
+    </p>
+
+    <p>Ierakstiet savu vārdu un telefona numuru. Rīgas institūta konsultants jums piezvanīs, izvēlēsies jūsu stāvoklim piemēroto programmu un 2–3 darba dienu laikā noorganizēs piegādi ar kurjeru vai pastu, pilnīgi neitrālā iepakojumā, uz jūsu norādīto adresi.</p>
+
+    <p><b>Ar cieņu — Dr. Li Vejs. Rūpējieties par saviem tuvākajiem. Dažreiz vienīgais, kas viņiem vajadzīgs, ir zināt, ka viņi nav aizmirsti.</b>
+    </p>
+
+    <p class="pachino-ramka">
+      <span class="ramka-title">Atjaunināts: <span>
+          <script>dtime_nums(-3, true)</script>
+        </span>:</span>
+      Lielās intereses un mediju atsaucības dēļ krājumi var beigties ātrāk, nekā plānots! Šodien —
+      <font><span>
+          <script>dtime_nums(-1, true)</script>
+        </span> — programmas pēdējā diena</font> vai līdz atvēlēto krājumu beigām.
+    </p>
+    <center><img src="images/product.png?=v1" style="max-width:200px;" loading="lazy"></center><br>
+    <center>
+      <p class="noclose-cta red-txt">
+        Uzmanību! Neaizveriet un nepārlādējiet šo lapu, pretējā gadījumā jums atvēlētā Cy-Relief kārbiņa tiks atdota citam!
+      </p>
+      <span class="pre-cta">
+        Jūs varat izmantot akciju — jūsu vieta ir rezervēta:
+        <span class="nowrap">Kārtas Nr.: <font class="number-me"
+            style="border-bottom:2px solid var(--color-danger);font-weight:700">19974</font></span>
+      </span>
+    </center>
+    <span id="form"></span>
+    <span id="oneform"></span>
+    <div class="pachinoform">
+      <div class="pachinoform_title">
+        <div class="pachinoform_title_logo">
+          <img alt="" src="images/56d9b0017d1d_d58505c9.png" loading="lazy">
+        </div>
+        <div class="pachinoform_title_text">
+          <b>Oficiālā pasūtījuma veidlapa</b>
+          Kārtas Nr.: <font class="number-me nowrap">19974</font> / <font class="nowrap">20 000</font>
+        </div>
+      </div>
+      <div class="pachinoform_order">
+        <b>Lai saņemtu 50 % atlaidi</b> ierakstiet savu vārdu un telefona numuru laukos zemāk un nospiediet pogu „PASŪTĪT TAGAD“.
+      </div>
+      <div class="pachinoform_value">
+        Noliktavā:
+        <span class="blc-pck">
+          <strong class="pachinoform_value_current left-pack">26</strong>
+          <strong class="pachinoform_value_total"> / 20 000</strong>
+        </span>
+      </div>
+      <div class="pachinoform_price">
+        <div class="pachinoform_price_old"><span class="price_old">78 €</span></div>
+        <div class="pachinoform_price_new"><span class="price_main">39 €</span></div>
+      </div>
+      <form action="/order.php" method="post">
+        <input type="hidden" name="fbpx" value="{fbpx}">
+        <input type="hidden" name="utm_code" value="{subid}">
+        <input type="hidden" name="cid" value="{campaign_id}">
+        <input type="hidden" name="sid" value="6395">
+        <input type="hidden" name="hash" value="{hash}">
+        <input type="hidden" name="country" value="LV">
+        <div class="name-input">
+          <label for="name-input">Vārds un uzvārds</label>
+          <input autocomplete="name" id="name-input" name="name" placeholder="Jūsu vārds" required="" type="text" value="">
+        </div>
+        <div class="phone-input">
+          <label for="phone-input">Telefons</label>
+          <input autocomplete="tel" id="phone-input" maxlength="20" name="phone" pattern="^[\-+() 0-9]{8,20}$"
+            placeholder="Jūsu telefona numurs" required="" type="tel" value="">
+        </div>
+        <button class="button-submit" type="submit">PASŪTĪT TAGAD</button>
+      </form>
+      <div class="pachinoform_footer">
+        ✔️ Piegāde tiek veikta ar kurjeru vai pastu<br> uz jūsu norādīto adresi
+        <br>
+        <img alt="" src="images/b0110a32ff2e_8322b1b5.png" style="width:auto" loading="lazy">
+      </div>
+    </div>
+
+    <!-- COMMENTS SECTION -->
+    <div class="comments comments-fb" id="pluginComments">
+      <div class="comments__header">
+        <div class="comments__left-box">
+          <p class="comments__header-title" style="color: #fff!important;">KOMENTĀRI</p>
+        </div>
+      </div>
+
+      <div class="comments__item-list">
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7da17fc86c6c_2f1260d0.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Ieva Bērziņa</p>
+              <p class="startdate" daysago="8" format="day/month/year">
+                <script>dtime_nums(-8, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Šo rakstu lasīju raudot. Mammai ir 71 gads, viņa dzīvo viena Jēkabpilī un jau divus gadus lieto piecus ieliktnīšus dienā — no savas pensijas. Es esmu Anglijā. Šorīt pasūtīju viņai Cy-Relief. Ceru, ka Dr. Li dzimtas mantojums nonāks arī līdz manai mammai.</p>
+          </div>
+        </div>
+
+        <div id="first-comment">
+          <div class="comments__item">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy" src="images/8ba73d45c164_4ede289a.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Līga Ozola</p>
+                <p class="startdate" daysago="7" format="day/month/year">
+                  <script>dtime_nums(-7, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Pagājušajā piektdienā man atnāca Cy-Relief. Divas kapsulas vakarā, pirms gulētiešanas. Pēc 5 dienām naktī piecēlos tikai vienu reizi, un pirmā doma no rīta nebija ieliktnītis. Godīgi sakot, esmu pārsteigta. Kāds 30 gadus vecs ķīnietis izmainīja manu dzīvi.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/fa7f61c1431c_7946ff6c.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Anita Kalniņa</p>
+              <p class="startdate" daysago="6" format="day/month/year">
+                <script>dtime_nums(-6, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Man ir 69 gadi. Četrus gadus neuzdrošinājos skaļi iesmieties — sākumā tas notika tikai klepojot, pēc tam arī ejot. Četri cistīti gadā, katru reizi spēcīgāka antibiotika. Pēc 3 nedēļām ar Cy-Relief pēkšņās tieksmes izbeidzās, pārgāju uz vienu ieliktnīti dienā. Pati eju uz tirgu, gatavoju ēst. Es atguvu savu dzīvi. Paldies Dr. Li un viņa vecmāmiņai.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/dcc5cfe80d60_5aa7f8f7.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Jānis Liepiņš</p>
+              <p class="startdate" daysago="5" format="day/month/year">
+                <script>dtime_nums(-5, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Rakstu savas sievas vārdā. Gadiem viņa cēlās četras reizes katru nakti, ik trīs mēnešus pienāca jauna antibiotika. Ārsts teica tikai „tā ir menopauze“. Mēs izvēlējāmies Cy-Relief. Pēc 5 nedēļām viņa pieceļas vienu reizi naktī, un trīs mēnešus nav bijis iekaisuma.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/bcbe20e0b5d2_b241da99.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Andris Krūmiņš</p>
+              <p class="startdate" daysago="5" format="day/month/year">
+                <script>dtime_nums(-5, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Pasūtīju 3 kārbiņas — sievai, sievasmātei un māsai, kas dzīvo viena laukos un kas arī autobusā skatās, kur ir tualete. Mēs nevaram bieži viņas apciemot, bet vismaz varam aizsūtīt to, kas viņām vajadzīgs.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy"
+              src="https://static.joxi.pro/1786550091338-a57ba67c-4aa1-47be-a85a-c2b24cab4a00.webp">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Daiga Zariņa</p>
+              <p class="startdate" daysago="4" format="day/month/year">
+                <script>dtime_nums(-4, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Domāju pasūtīt mammai. Viņai ir 78 gadi, dzīvo viena — septiņi ieliktnīši dienā, pastāvīgs cistīts, viņa vairs neuzdrošinās iziet no mājas. Vai Cy-Relief var palīdzēt arī šādā vecumā?</p>
+          </div>
+        </div>
+
+        <div class="comm-obert-reply">
+          <div class="comments__item reply">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy"
+                src="https://static.joxi.pro/1786549699077-8d3f5574-7d05-437d-b2d8-88a86e73bfb5.webp">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Māra Vītola</p>
+                <p class="startdate" daysago="4" format="day/month/year">
+                  <script>dtime_nums(-4, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Daiga, manai mammai ir 82 gadi! Gadiem ieliktnīši, piecelšanās naktī, bailes, ka noplūdīs. Divus mēnešus viņa lietoja Cy-Relief — tagad pati iet uz tirgu un nenes somā rezervi. Es nepārspīlēju. Pasūtiet bez šaubīšanās.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comm-obert-reply">
+          <div class="comments__item reply">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy"
+                src="https://static.joxi.pro/1786545123214-b125c78a-f76c-451f-8d70-22730ee77507.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Gunta Balode</p>
+                <p class="startdate" daysago="3" format="day/month/year">
+                  <script>dtime_nums(-3, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Daiga, pasūtiet ar mierīgu sirdi. Es 78 gadu vecumā biju padevusies — astoņi ieliktnīši dienā, bet ārsti tikai teica „tie ir gadi“ un piedāvāja tīkliņu. Cy-Relief man atdeva mieru. Jūsu mammai tas ir vajadzīgs daudz vairāk, nekā jums šķiet.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/d61700bc0961_28c03d39.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Ilze Jansone</p>
+              <p class="startdate" daysago="3" format="day/month/year">
+                <script>dtime_nums(-3, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Lietoju to jau nedēļu. Vairs nepamostos pulksten 3. Pēkšņā tieksme mazinājās, dedzināšana pārgāja. Pasūtīju arī 73 gadus vecajai kaimiņienei. Dr. Li, paldies jums!</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7db2eed8e880_6ecfd92a.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Skaidrīte Priede</p>
+              <p class="startdate" daysago="2" format="day/month/year">
+                <script>dtime_nums(-2, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">68 gadu vecumā domāju, ka nevarēšu aiziet uz sava mazdēla izlaidumu — nezināju, kur būs tualete. Cy-Relief izmainīja visu — pēc 4 nedēļām visu ceremoniju noskatījos sēžot, bet pēc tam vēl aizgājām uz saldējumu.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy"
+              src="https://static.joxi.pro/1789399775531-3de4abab-b5e2-44ff-a460-ed002b160734.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Velta Siliņa</p>
+              <p class="startdate" daysago="2" format="day/month/year">
+                <script>dtime_nums(-2, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Man ir 82 gadi. Pagājušajā gadā es vairs neuzdrošinājos iekāpt autobusā — ar katru grūdienu man noplūda. Bērni jau sāka runāt par autiņbiksītēm. Bez lielām cerībām izmēģināju Cy-Relief. Un tas darbojas! Pati nokāpju uz tirgu.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7099c502f996_b89c4cc9.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Juris Kalējs</p>
+              <p class="startdate" daysago="1" format="day/month/year">
+                <script>dtime_nums(-1, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Mana sieva vairs neizgāja no mājas — ieliktnīši, kauns un katru rudeni jauns iekaisums. Pasūtīju Cy-Relief ar atlaidi. Pēc 4 nedēļām, vakar viņa pati aizgāja uz tirgu un atgriezās ar ziediem rokā.
+            </p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/47a8cb9cf088_09555b8e.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Inese Lapiņa</p>
+              <p class="startdate" daysago="1" format="day/month/year">
+                <script>dtime_nums(-1, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Pasūtīju 4 kārbiņas — mammai, sievasmātei un 2 sev (man ir 55 gadi, pēc divām dzemdībām arī man noplūst, kad iesmejos). Raksta stāsti mani satrieca. Ģimenē visi tikai pirka ieliktnīšus, neviens par to nerunāja.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/f021e0a36f8b_7c282874.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Sanita Grīnberga</p>
+              <p class="nowdate" daysago="0" format="day/month/year">
+                <script>dtime_nums(0, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Man atnāca Cy-Relief — kurjers to atveda 2 dienās, neitrālā iepakojumā, kaimiņi neko neredzēja. Jau atdevu to mammai, kura dzīvo viena Liepājā. Ceru no sirds. Rakstu sūtu arī savai māsai.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy"
+              src="https://static.joxi.pro/1789399950254-ac76458f-9319-41c4-a702-201c564764df.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Zinaīda Rudzīte</p>
+              <p class="nowdate" daysago="0" format="day/month/year">
+                <script>dtime_nums(0, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Meklēju Cy-Relief aptiekās — tā vēl nav. Man paskaidroja, ka to ražo Rīgā nelielās partijās, no dzērveņu rudens ražas. Ceru, ka vēl ir. Mana sievasmāte gadiem dzīvo ar ieliktnīšiem un antibiotikām.</p>
+          </div>
+        </div>
+
+        <div class="custom-commetns-container"></div>
+
+        <a style="text-decoration: none;">
+          <div class="form-container">
+            <form class="custom-form" id="custom-form">
+              <div class="custom-form__top-field">
+                <div class="custom-form__ava-block">
+                  <input disabled="" class="custom-form__ava-input sf-hidden" id="avatar" name="avatar" type="file"
+                    value="">
+                  <label class="custom-form__ava-label"><span class="custom-form__ava-label_red-text">*</span>Pievienot profila foto</label>
+                </div>
+                <input disabled="" class="custom-form__name" placeholder="Jūsu vārds" required="" type="text" value="">
+              </div>
+              <textarea disabled="" class="custom-form__message" placeholder="Jūsu komentārs" required=""></textarea>
+              <div class="custom-form__bottom-field">
+                <div class="custom-form__photo-block">
+                  <input disabled="" class="custom-form__photo-input sf-hidden" id="photo" type="file" value="">
+                  <label class="custom-form__photo-label" for="photo">Pievienot foto</label>
+                </div>
+                <button disabled="" class="custom-form__btn">NOSŪTĪT</button>
+              </div>
+            </form>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+  </main>
+
+  <div class="trust-strip">
+    <div class="trust-item"><span class="trust-item-icon">❦</span> 100 % dabīga formula</div>
+    <div class="trust-item"><span class="trust-item-icon">✚</span> 7 paaudzes · Juņņaņa</div>
+    <div class="trust-item"><span class="trust-item-icon">◈</span> Standartizēts Rīgā</div>
+    <div class="trust-item"><span class="trust-item-icon">✈</span> Piegāde 2–3 dienās</div>
+    <div class="trust-item"><span class="trust-item-icon">✓</span> Bez receptes</div>
+  </div>
+
+  <footer class="clinical-footer">
+    © Eiropas Medicīnas Hronika — redakcionāli pārbaudīts ·
+    <script>dtime_nums(0, true)</script><br>
+    Šajā lapā publicētā informācija ir informatīva un neaizstāj individuālu ārsta apskati.<br>
+    Cy-Relief® formulu ir izstrādājis Rīgas Biomedicīnas pētījumu institūts, un tā tiek ražota pēc Li dzimtas tradicionālās receptes no Juņņaņas.
+  </footer>
+
+  <div class="ffl ffl__anim sf-hidden" data-name="div-gc0zvidej" style="display:block"></div>
+
+  <script async="">
+    const LAZY = document.querySelectorAll('img');
+    for (let i = 0; i < LAZY.length; i++) { LAZY[i].setAttribute('loading', 'lazy'); }
+  </script>
+
+  <script>
+    $("a").on("touchend, click", function (e) {
+      e.preventDefault();
+      $('body,html').animate({ scrollTop: $('#oneform').offset().top }, 400);
+    });
+  </script>
+
+  <script>
+    $('[name="name"]').on("input", function () {
+      var val = $(this).val();
+
+      var cleaned = val
+        .replace(/[^\p{L}\s]/gu, "")
+        .replace(/^\s+/, "")
+        .replace(/\s\s+/, " ");
+
+      var parts = cleaned.split(" ");
+      if (parts.length > 2) {
+        cleaned = parts[0] + " " + parts[1];
+      }
+
+      $(this).val(cleaned);
+    });
+
+    $('[name="name"]').on("change blur", function () {
+      $(this).val($(this).val().trim());
+    });
+
+    $('[name="phone"]').on("input change", function (e) {
+      var val = $(this).val();
+      $(this).val(val.replace(/\D/g, ""));
+      $(e.currentTarget).attr("pattern", "[0-9]{6,}");
+    });
+  </script>
+  <p style="opacity: 0;">{_box:2sHZz2rc}</p>
+</body>
+
+</html>

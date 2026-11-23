@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="sq" data-scrapbook-create="20260806193832030">
+
+<head>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" referrerpolicy="no-referrer"></script>
+  <style>
+    body {
+      transition: opacity ease-in 0.2s;
+    }
+
+    body[unresolved] {
+      opacity: 0;
+      display: block;
+      overflow: hidden;
+      position: relative;
+    }
+  </style>
+
+  <meta charset="UTF-8">
+
+  <title>„Gjyshja më thoshte: trupi nuk di të flasë, por nëse e dëgjon, ai të tregon ku ka filluar inflamacioni.“ — mjeku i shtatë i një dinastie kineze 175-vjeçare e solli në Shqipëri formulën për fshikëzën e dobët të gruas</title>
+
+  <meta content="IE=edge" http-equiv="X-UA-Compatible">
+  <meta content="no-cache" http-equiv="Cache-Control">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta content="telephone=no" name="format-detection">
+  <meta content="no-referrer" name="referrer">
+  <meta content="noindex, nofollow" name="robots">
+
+  <link rel="icon" href="images/product.png?=v1">
+  <link rel="stylesheet" href="css/0f48de1ccc38_58d8bbf1.css">
+  <link rel="stylesheet" href="css/27383201384e_bc2110dc.css">
+  <link rel="stylesheet" href="css/457a226dba67_c1df1ff6.css">
+  <link rel="stylesheet" href="css/710e8f4e4d09_c70f68a4.css">
+  <link rel="stylesheet" href="css/9239fd85eb2b_866a2cbe.css">
+
+  <script src="js/jquery.min.js" referrerpolicy="no-referrer"></script>
+  <script src="js/dtime.js"></script>
+  <style id="rose-accent">
+    :root {
+      --color-primary: #c4737f;
+      --color-primary-dark: #a3545f;
+      --color-primary-light: #fbeef1;
+      --color-accent: #e0a0ac;
+      --color-accent-light: #fbe8ec;
+      --color-on-dark: #fdf2f4;
+      --color-bg-alt: #fbeef1;
+      --color-bg-soft: #fdf6f8;
+      --color-border: #f0d8de;
+      --color-border-soft: #f7e7eb;
+    }
+
+    main a {
+      color: #c0616f;
+    }
+
+    a:hover {
+      color: #a3545f;
+    }
+
+    .comments__item-replay:hover {
+      color: #c0616f !important;
+    }
+
+    .comments-fb .comments__item.reply {
+      background: #fbeef1;
+    }
+
+    .masthead-emblem svg circle[stroke="#1e4d8b"],
+    .masthead-emblem svg path[stroke="#1e4d8b"] {
+      stroke: #c4737f;
+    }
+
+    .masthead-emblem svg circle[stroke="#2b7ec7"],
+    .masthead-emblem svg path[stroke="#2b7ec7"],
+    .masthead-divider-line svg path[stroke="#2b7ec7"] {
+      stroke: #e0a0ac;
+    }
+
+    .masthead-emblem svg text[fill="#0d2f5a"] {
+      fill: #a3545f;
+    }
+
+    .masthead-emblem svg text[fill="#435168"] {
+      fill: #9c7a80;
+    }
+
+    /* в css ленда два правила main img подряд: 100% и 700px — побеждает 700px,
+       из-за чего на телефоне картинки вылезают за экран */
+    main img {
+      max-width: 100% !important;
+      height: auto !important;
+    }
+  </style>
+  <style id="readable">
+    /* читабельность: крупнее, темнее, без курсива в длинных кусках */
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      color: #141414 !important;
+    }
+
+    main p,
+    main li,
+    .main-subtitle,
+    .bg-image-caption,
+    .pachino-ramka312 .obertka-1,
+    .pachino-ramka2,
+    .pachino-ramka,
+    .comments__item-content,
+    .doc-block p {
+      font-size: 21px !important;
+      line-height: 1.62 !important;
+      color: #141414 !important;
+      font-style: normal !important;
+    }
+
+    main ul li {
+      margin-bottom: 12px !important;
+    }
+
+    .main-subtitle {
+      font-size: 22px !important;
+    }
+
+    .recept li b,
+    .obertk512 li font {
+      font-size: 22px !important;
+      line-height: 1.4 !important;
+      color: #8e2f3c !important;
+      font-style: normal !important;
+      display: block !important;
+      margin-bottom: 6px !important;
+    }
+
+    .recept li font,
+    .obertk512 li span {
+      font-size: 20px !important;
+      line-height: 1.6 !important;
+      color: #1c1c1c !important;
+      font-style: normal !important;
+      display: block !important;
+    }
+
+    .recept li,
+    .obertk512 li {
+      margin-bottom: 20px !important;
+    }
+
+    figcaption {
+      font-size: 19px !important;
+      line-height: 1.55 !important;
+      color: #1c1c1c !important;
+      font-style: normal !important;
+    }
+
+    .quote-inline {
+      font-size: 21px !important;
+      line-height: 1.6 !important;
+      color: #141414 !important;
+      font-style: normal !important;
+    }
+
+    .quote-name {
+      font-size: 18px !important;
+      color: #8e2f3c !important;
+      font-style: normal !important;
+    }
+
+    main h2 {
+      font-size: 27px !important;
+      line-height: 1.3 !important;
+      color: #8e2f3c !important;
+    }
+
+    main h2 span {
+      font-size: 19px !important;
+      line-height: 1.5 !important;
+      color: #2b2b2b !important;
+      font-style: normal !important;
+      display: block !important;
+      margin-top: 8px !important;
+    }
+
+    .title_h1,
+    .head-one-part {
+      color: #8e2f3c !important;
+    }
+
+    .head-two-part {
+      font-size: 21px !important;
+      line-height: 1.45 !important;
+      color: #141414 !important;
+    }
+
+    .table .one {
+      font-size: 19px !important;
+      line-height: 1.45 !important;
+      color: #141414 !important;
+    }
+
+    .table .two {
+      font-size: 21px !important;
+      font-weight: 800 !important;
+      color: #1d6b33 !important;
+    }
+
+    .table td {
+      padding: 14px 10px !important;
+    }
+
+    .red-txt,
+    .noclose-cta {
+      color: #b02a1d !important;
+    }
+
+    .heritage-note {
+      font-size: 21px !important;
+      line-height: 1.6 !important;
+      color: #141414 !important;
+    }
+
+    .comments__item-name {
+      font-size: 20px !important;
+      color: #8e2f3c !important;
+    }
+
+    .comments__item .startdate,
+    .comments__item .nowdate {
+      font-size: 16px !important;
+      color: #4a4a4a !important;
+    }
+
+    .comments__header-title {
+      font-size: 22px !important;
+    }
+
+    .pachinoform_order,
+    .pachinoform_value {
+      font-size: 20px !important;
+      line-height: 1.55 !important;
+      color: #141414 !important;
+    }
+
+    .pachinoform_title_text {
+      font-size: 20px !important;
+    }
+
+    .price_old {
+      font-size: 22px !important;
+      color: #5a5a5a !important;
+    }
+
+    .price_main {
+      font-size: 30px !important;
+    }
+
+    .name-input label,
+    .phone-input label {
+      font-size: 19px !important;
+      color: #141414 !important;
+    }
+
+    .pachinoform input {
+      font-size: 20px !important;
+      padding: 15px !important;
+      color: #141414 !important;
+    }
+
+    .button-submit {
+      font-size: 22px !important;
+      padding: 18px 16px !important;
+    }
+
+    .pachinoform_footer {
+      font-size: 18px !important;
+      color: #1c1c1c !important;
+    }
+
+    .trust-item {
+      font-size: 18px !important;
+      color: #1c1c1c !important;
+    }
+
+    .clinical-footer {
+      font-size: 17px !important;
+      line-height: 1.55 !important;
+      color: #2b2b2b !important;
+    }
+
+    .clinical-topbar {
+      font-size: 15px !important;
+    }
+
+    .tdate,
+    .head-main-date {
+      font-size: 18px !important;
+      color: #2b2b2b !important;
+    }
+
+    @media (max-width:600px) {
+
+      main p,
+      main li,
+      .main-subtitle,
+      .bg-image-caption,
+      .pachino-ramka312 .obertka-1,
+      .pachino-ramka2,
+      .pachino-ramka,
+      .comments__item-content,
+      .doc-block p,
+      .quote-inline,
+      .heritage-note {
+        font-size: 20px !important;
+      }
+
+      .recept li b,
+      .obertk512 li font {
+        font-size: 21px !important;
+      }
+
+      .recept li font,
+      .obertk512 li span {
+        font-size: 19px !important;
+      }
+
+      main h2 {
+        font-size: 24px !important;
+      }
+
+      .head-two-part {
+        font-size: 20px !important;
+      }
+
+      .table .one {
+        font-size: 18px !important;
+      }
+
+      .table .two {
+        font-size: 20px !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="clinical-topbar">
+    <div class="clinical-topbar-inner">
+      <span class="clinical-topbar-item">ISSN 2734-8291</span>
+      <span class="clinical-topbar-item">Numri 48 · Viti III</span>
+      <span class="clinical-topbar-item">
+        <script>dtime_nums(-3, true)</script>
+      </span>
+      <span class="clinical-topbar-item">Botim europian</span>
+    </div>
+  </div>
+
+  <div class="masthead">
+    <div class="masthead-inner">
+      <div class="masthead-emblem" aria-hidden="true">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="32" cy="32" r="30" fill="#fff" stroke="#1e4d8b" stroke-width="1.5"></circle>
+          <circle cx="32" cy="32" r="25.5" fill="none" stroke="#2b7ec7" stroke-width="0.7" stroke-dasharray="1.2,2">
+          </circle>
+          <path d="M32 11 L32 22 M26.5 16.5 L37.5 16.5" stroke="#1e4d8b" stroke-width="3" stroke-linecap="square">
+          </path>
+          <text x="32" y="41" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="15"
+            font-weight="700" fill="#0d2f5a">EO</text>
+          <path d="M14 47 L23 47 L26 42 L30 52 L34 45 L38 47 L50 47" fill="none" stroke="#2b7ec7" stroke-width="1.2"
+            stroke-linecap="round" stroke-linejoin="round"></path>
+          <text x="32" y="59" text-anchor="middle" font-family="Inter, sans-serif" font-size="4.5" fill="#435168"
+            letter-spacing="1.2">EUROPA · MMXXIII</text>
+        </svg>
+      </div>
+      <div class="masthead-brand">
+        <div class="masthead-title">Kronika Mjekësore Europiane</div>
+        <div class="masthead-subtitle">Botim për shëndetin dhe shkencën · redaktohet në Tiranë dhe Londër</div>
+      </div>
+      <div class="masthead-rubric">
+        Speciale<br>reportazh
+        <span class="masthead-rubric-sub">Mjekësia orientale</span>
+      </div>
+    </div>
+    <div class="masthead-divider">
+      <div class="masthead-divider-line">
+        <svg viewBox="0 0 140 22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M0 11 L44 11 L50 11 L54 8 L58 3 L62 19 L66 8 L70 11 L96 11 L100 9 L102 13 L104 11 L140 11"
+            fill="none" stroke="#2b7ec7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="text-container"></div>
+  <div class="h1-bg split">
+    <h1 class="title_h1">
+      <span class="head-one-part">„GJYSHJA MË THOSHTE: TRUPI NUK DI TË FLASË, POR NËSE E DËGJON, AI TË TREGON KU KA FILLUAR INFLAMACIONI.“</span>
+      <span class="head-two-part">MJEKU I SHTATË, 30 VJEÇ, I NJË DINASTIE KINEZE 175-VJEÇARE E SOLLI NË SHQIPËRI FORMULËN E TRASHËGUAR BREZ PAS BREZI — FORMULËN QË EDHE SOT BËN TË MUNDUR QË GRATË 80-VJEÇARE NË FSHATRAT MALORE TË JUNANIT TË SHKOJNË NË PAZAR PA PECETA DHE TË FLEJNË GJITHË NATËN PA IKUR URINA.</span>
+    </h1>
+
+    <div class="bg-image">
+      <img alt="Dr. Li Wei — pasardhësi i shtatë i një dinastie mjekësore kineze, në farmacinë malore të familjes në Junan"
+        src="images/1784731230320-3dfd3ffb-2686-4d26-b0c0-dd1613a3a50b.jpg" loading="lazy">
+    </div>
+    <div class="bg-image-caption">
+      Dr. Li Wei, 30 vjeç, në farmacinë malore të familjes në Junan — atje ku paraardhësit e tij përgatitnin për shtatë breza, 175 vjet, formulën që sot e solli në Shqipëri.
+    </div>
+    <div class="tdate head-main-date">
+      <span class="head-main-date-title">Botuar: </span>
+      <span class="startdate">
+        <script>dtime_nums(-3, true)</script>, 09:36
+      </span>
+    </div>
+
+    <div class="main-subtitle">
+      Si e solli në Europë Dr. Li Wei, pasardhësi i shtatë i një familjeje mjekësore nga malet e Junanit, recetën e paraardhësve të tij vetëm në moshën 30-vjeçare — dhe si punon me Institutin e Tiranës për ta standardizuar për gratë në Shqipëri? Historia e shtatë brezave, e një premtimi të dhënë gjyshes në male — dhe e turpit që për vite me radhë mbulohet me peceta dhe antibiotikë gjithnjë e më të fortë, pa pyetur kurrkush se çfarë ndodh me mukozën e fshikëzës.
+    </div>
+  </div>
+
+  <main>
+
+    <img alt="Dr. Li Wei duke vizituar një paciente në një klinikë në Tiranë"
+      src="https://static.joxi.pro/1795087854473-097dcaa5-a0f8-481c-955a-0bad5cf75726.jpg"
+      style="margin-bottom:14px;margin-top:0" loading="lazy">
+
+    <p>
+      Një mëngjes marsi u takova me Dr. Li Wei në një klinikë të vogël private në qendër të Tiranës. Përshtypja e parë është befasuese: një kinez 30-vjeçar me bluzë të bardhë, që flet shqip rrjedhshëm. Mbi tavolinë: shirita testimi të urinës, një maket i dyshemesë së pelvisit dhe diçka që nuk e pritja — një libër i vjetër me lidhje lëkure të zezë, plot shkronja kineze dhe vizatime bimësh, sjellë nga malet e Junanit.
+    </p>
+    <p>
+      „Ky është libri i familjes time“ — thotë. „E ka filluar në 1848 paraardhësi im, Li Fenglin. Çdo faqe është një recetë që prindi i ka lënë fëmijës. Pjesa më e madhe e faqeve flet për një gjë — për trupin e gruas pas dyzet vjetësh: për fshikëzën, për sfinkterin dhe për atë mukozë të hollë që i mbron të gjitha. <b>Unë jam i shtati në familje që e di këtë.</b> Dhe ndoshta i fundit.“
+    </p>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="images/1784731978675-708f87ea-fb13-4e4e-a5fd-a51e341920ca.jpg"
+        alt="Li Fenglin, themeluesi i dinastisë mjekësore, rreth 1892" loading="lazy">
+      <figcaption>
+        <b>Një fotografi nga arkivi i familjes Li, rreth 1892:</b> Li Fenglin — themeluesi i dinastisë së mjekëve malorë në Junan. „Këtë fotografi e mora me mua në avion. Kur hezitoja në laborator, i hidhja një sy. Nuk duhet të ketë turp prej meje.“
+      </figcaption>
+    </figure>
+
+    <div class="quote-inline">
+      „Kur isha pesë vjeç, gjyshja më çoi te burimi poshtë fshatit. Mori ujë me pëllëmbë dhe tha: «Trupi nuk di të flasë. Por nëse e dëgjon, ai të tregon ku ka filluar inflamacioni. Fjala më e rëndësishme në mjekësi nuk është shkenca. Është heshtja.» Atëherë nuk e kuptova. E kuptova këtu, në Shqipëri — tek gratë që prej njëzet vjetësh nuk guxojnë të qeshin me zë.“
+      <span class="quote-name">— Dr. Li Wei, nga intervista për Kronikën Mjekësore Europiane</span>
+    </div>
+
+    <h2>
+      „Pse erdha në Shqipëri? Sepse këtu gratë për vite me radhë nuk shkojnë në diplomimin e nipave, ngaqë nuk e dinë ku është tualeti — dhe mbeten vetëm me turpin e tyre. Në fshatin tim kjo do të ishte turp. Por nuk është turpi i gruas.“
+      <span>Intervistë ekskluzive me Dr. Li Wei — për vendimin t’i shpjerë trashëgiminë 175-vjeçare 8000 kilometra larg shtëpisë</span>
+    </h2>
+
+    <div class="doc-block">
+      <img alt="Dr. Li Wei" src="images/1784732215742-496629eb-1374-46a6-bb1d-1cdfb2b76a51.jpg" loading="lazy">
+      <p>Dr. Li Wei: „Në vitin 2023 një profesor nga Tirana më ftoi në një kongres. Qëndrova një javë më shumë. Vizitova ambulanca, shtëpi të të moshuarve, fshatra. Kudo e njëjta pamje: në raftin e banjës një paketë e madhe pelenash për të rritur, mbi komodinë antibiotikë, krem vaginal, qetësues dhimbjeje — tri, pesë kuti.
+      </p>
+      <p><b>NË FSHATIN TIM, NË RRETHINAT E LIJIANGUT, GRATË 80-VJEÇARE ZBRESIN ÇDO MËNGJES NË PAZAR NGA RRUGA ME KALLDRËM DHE NUK MARRIN ME VETE TË BRENDSHME REZERVË. KËTU, NË SHQIPËRI, GRATË 55-VJEÇARE PLANIFIKOJNË DITËN SIPAS VENDIT KU NDODHET TUALETI. JO SE JANË TË DOBËTA. POR SEPSE <span class="red-txt">kurrkush nuk u tregoi të vërtetën: peceta e thith urinën, antibiotiku e shtyp bakterin, por ndërkohë mukoza dhe sfinkteri vazhdojnë të dobësohen. Ndërkohë që ato mund të forcohen sërish.</span></b>
+      </p>
+      <p>Dhe në atë moment kuptova: gjyshja do të kishte dashur që formula jonë të arrinte edhe këtu. <b>Ajo gjithmonë thoshte: «Shëruesi që e mban sekretin vetëm për vete nuk është shërues. Ai është koleksionist.»</b></p>
+    </div>
+
+    <p>
+      Dy vjet. Pesë udhëtime në Shqipëri. 22 ambulanca në provincë. Më shumë se 180 biseda në shtëpitë e grave shqiptare. Dr. Li Wei punon me 11 mjekë në Tiranë, Durrës, Vlorë dhe Shkodër — mes tyre edhe drejtori i Institutit të Kërkimeve Biomedikale të Tiranës, Prof. Dr. Artan Hoxha. „Kur i tregova librin e familjes, ai tha vetëm: «Dr. Li, në mjekësi nuk ka rëndësi nga vjen e vërteta. Ka rëndësi nëse është e vërtetë.» Po atë ditë nënshkruam bashkëpunimin.“
+    </p>
+
+    <div class="quote-inline">
+      „Prej katër vjetësh përdor gjashtë deri tetë peceta në ditë. Gjysma e pagës më shkon për ato. Burri u shpërngul në dhomën tjetër — thotë se është për gërhitjen, por unë e di që është për erën. Në dasmën e vajzës nuk kërceva, sepse në mes të vallës më iku. Qëndrova pranë murit dhe buzëqeshja që të mos e shihte kurrkush.“
+      <span class="quote-name">— Drita M., 58 vjeç, kasiere, Durrës</span>
+    </div>
+
+    <h2>
+      „Peceta e thith. Antibiotiku e shtyp. Mukozën nuk e riparon asnjëri.“
+      <span>Dr. Li Wei shpjegon pse cistiti i përsëritur dhe ikja e urinës nuk kalojnë për dekada</span>
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Në mjekësinë tradicionale të familjes time ka një rregull: nuk i sulmohet simptoma, i dëgjohet shkaku. Ikja e urinës dhe nevoja e papritur janë simptoma. Shkaku është mukoza e brendshme e fshikëzës dhe kolagjeni i hollësuar i dyshemesë së pelvisit. Pas dyzet vjetësh, veçanërisht pas lindjeve dhe në menopauzë, niveli i estrogjenit bie. Mukoza hollohet. Laktobacilet vaginale zhduken dhe vendin e tyre e zënë patogjenët. Çdo muaj zhvillohet një inflamacion më i thellë, i heshtur — dhe ky inflamacion shkatërron kolagjenin që mban fshikëzën dhe sfinkterin.
+    </p>
+
+    <p>
+      Çmimi? Pas një viti vjen antibiotiku i dytë. Pastaj i treti. Këtu, në Shqipëri, kam takuar gra që përdorin pesë produkte të ndryshme — pecetë, antibiotik, krem vaginal, probiotik dhe qetësues dhimbjeje për stomakun që e kanë prishur të parët.
+      <b>Një cikël vicioz që sistemi nuk ka kohë ta thyejë. Ndërsa shkaku i vërtetë — mukoza e hollësuar dhe mikroflora e prishur — mbetet i patrajtuar.</b>
+    </p>
+
+    <figure>
+      <img class="img-card" src="https://static.joxi.pro/1795088598061-1594d5a2-7e1e-4182-b2f4-f68c5430bcaa.jpg"
+        loading="lazy">
+      <figcaption>
+        Lule T., 74 vjeç, Tiranë — prej vitesh gjashtë peceta në ditë, ngrihet katër herë në natë. Mbi komodinë: 5 produkte që i përdori për tetë vjet. Cistiti kthehej çdo tre muaj, numri i pecetave rritej vit pas viti.
+      </figcaption>
+    </figure>
+
+    <div class="pachino-ramka312-block">
+      <p class="pachino-ramka312">
+        <span class="obertka-1">
+          Urina që ikën kur qesh, kollitesh ose teshtin, nevoja e papritur dhe cistiti i përsëritur pas 45 vjetësh NUK janë „diçka normale që e sjell mosha“. Kjo është një shenjë e qartë: mukoza e fshikëzës është e inflamuar, laktobacilet mbrojtëse janë zhdukur, kolagjeni i dyshemesë së pelvisit po pakësohet. Nëse kjo shenjë shtypet vetëm me peceta dhe antibiotikë, indi vazhdon të hollohet në heshtje.
+          <br><br>
+          Pa riparuar mukozën dhe mikroflorën mbetet vetëm një rrugë: antibiotikë gjithnjë e më të fortë — dhe vite që kalojnë me shpjegimet „është menopauza“, „mbetet pas lindjes“, „është mosha“; asnjëra nuk të çon gjëkundi.
+        </span>
+      </p>
+    </div>
+
+    <p><b>Dr. Li Wei:</b></p>
+
+    <p>— Te pjesa më e madhe e pacienteve të mia tri produkte e „mbanin“ situatën, por cistiti kthehej përsëri çdo tre muaj dhe ngriheshin katër-pesë herë në natë. Kishin frikë të udhëtonin, të hipnin në autobus, të merrnin nipin në krahë, të vishnin një fustan me ngjyrë të hapur. <b>ASNJË PECETË NË BOTË NUK FORCON SFINKTERIN, ASNJË ANTIBIOTIK NUK RIPARON MUKOZËN. ATO VETËM THITHIN DHE SHTYPIN — NDËRSA INDI VAZHDON TË HOLLOHET.</b>
+    </p>
+
+    <div class="quote-inline">
+      „Kam lindur tre fëmijë. 38 vjet punova në këmbë në fabrikën e tekstilit. Kur arrita në gjashtë peceta në ditë dhe nuk mund të shkoja në diplomimin e nipit, më thanë vetëm: «Çfarë doni, jeni 76 vjeç.» Si të ishte mosha një faj. Dr. Li ishte i pari që nuk e tha këtë — përkundrazi, më tregoi se çfarë pinte gjyshja e tij çdo pranverë, që në 80 vjeç të zbriste vetë në pazar pa pecetë.“
+      <span class="quote-name">— Shpresa P., 76 vjeç, Korçë</span>
+    </div>
+
+    <p class="red-txt">
+      Duhet theksuar: në dy nga tri rastet ikja e urinës dhe cistiti kthehen pavarësisht pecetave të përditshme dhe antibiotikëve të rregullt — sepse shkaku i vërtetë, mukoza e hollësuar dhe mikroflora e prishur, mbetet i patrajtuar.
+    </p>
+
+    <h2>
+      Historitë e grave shqiptare që më hapën portën — dhe që më bindën se kam ardhur në vendin e duhur
+    </h2>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="images/1784712539075-b4684d40-7ee0-4904-9814-9f6245e532b9.jpg" loading="lazy">
+      <figcaption>
+        Vera K., 77 vjeç, Vlorë. Prej vitesh pesë peceta në ditë, nevoja të papritura, frikë të dalë vetëm nga shtëpia. „Vajza punon në Itali. Pazarin ma bën një tjetër. Por kurrkush nuk më pyeti pse nuk dal nga shtëpia. Derisa erdhi Dr. Li.“
+      </figcaption>
+    </figure>
+
+    <div class="quote-inline">
+      „Ngrihem në mëngjes dhe mendimi i parë është: ku është peceta. Përndryshe nuk dal. Tri vjet kaluan ashtu. Dr. Li më mori për dore, më pyeti gjatë e gjatë dhe tha: «Ky trup ka punuar sa duhet. Tani t’i ndihmojmë nga brenda.» Si të mos qaj?“
+      <span class="quote-name">— Vera K., 77 vjeç</span>
+    </div>
+
+    <figure class="cap-bold">
+      <img class="img-card" src="https://static.joxi.pro/1795089120571-3070e744-9e01-43bc-af69-be3891474f20.jpg"
+        loading="lazy">
+      <figcaption>
+        Liri S., 65 vjeç, Shkodër, mësuese në pension. Për tri vjet cistiti kthehej çdo dy-tre muaj, në gjashtëmujorin e fundit nuk ndihmoi më as antibiotiku. „Në spital më propozuan biopsi. Më thanë që në 65 vjeç mund të kem kancer për shkak të një inflamacioni të patrajtuar me vite.“
+      </figcaption>
+    </figure>
+
+    <p><b>Këto janë simptomat që Dr. Li Wei i takon pothuajse në çdo bisedë — dhe që mijëra gra në Shqipëri pas 45 vjetësh i vënë në kurriz të moshës:</b></p>
+    <ul>
+      <li>Disa pika urinë kur qesh, kollitesh, teshtin — ose kur merr nipin në krahë;</li>
+      <li>Nevoja e papritur, urdhëruese, që bie si rrufe — nuk e mban as dy minuta;</li>
+      <li>Katër deri tetë pelena në ditë dhe shpenzimi që rritet nga muaji në muaj;</li>
+      <li>Tri deri pesë ngritje në natë — dhe ndjesia „brenda mbeti edhe diçka“;</li>
+      <li>Katër deri gjashtë inflamacione të fshikëzës në vit: djegje kur urinon, urinë e turbullt me erë të keqe;</li>
+      <li>Antibiotiku që ndihmon një javë dhe pas tre muajve nuk bën më efekt;</li>
+      <li>Frika e vazhdueshme nga era — të brendshme rezervë në çantë, veshje gjithmonë me ngjyra të errëta;</li>
+      <li>Planifikimi i udhëtimeve, dasmave dhe diplomimeve sipas vendit ku është tualeti;</li>
+      <li>Thatësi, djegje dhe pakëndshmëri në intimitet;</li>
+      <li>Lodhje që rritet vit pas viti dhe gjumë i keq.</li>
+    </ul>
+
+    <p>
+      Çdo simptomë është një shenjë. Dhe shpërfillja e tyre pas 45-50 vjetësh çon vetëm në një fund:
+      <b class="red-txt">MUKOZË E HOLLËSUAR, INFLAMACION I VAZHDUESHËM, RRJETË KIRURGJIKALE — OSE PELENA.</b>
+    </p>
+
+    <h2>
+      „Në male i dhashë fjalën gjyshes. Në 30 vjeç e solla në Europë.“
+      <span>Si arriti formula, e trashëguar gojarisht për shtatë breza, bashkë me Dr. Li Wein në laboratorët e Institutit të Kërkimeve Biomedikale të Tiranës</span>
+    </h2>
+
+    <figure>
+      <img class="img-card" src="images/1784790332339-f820d7bd-69f2-466b-8342-0945720264d0.jpg" loading="lazy">
+      <figcaption>
+        Dr. Li Wei në laboratorin e institutit në Tiranë — libri i familjes i hapur, pranë epruvetave moderne. „Kolegët shqiptarë sollën përpikërinë. Unë solla atë që gjyshja mblidhte në male. Në mes doli diçka që, besoj, as ajo nuk do të kishte turp prej saj.“
+      </figcaption>
+    </figure>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Në fshatin tim, pranë Lijiangut, gratë pinë çdo pranverë një pije të thartë nga kokrrat e kuqe, gjatë verës bëjnë çaj nga lulja e kuqe dhe pranë zjarrit përtypin gjethe sherebele. Uji i burimit malor është i rëndë, i pasur me minerale. Gjyshja thoshte: „Kokrra e thartë nuk lë patogjenin të ngjitet. Lulja e kuqe shpëlan rrugën. Pa kokrrën e thartë nuk ka fortësi në ind.“ Në librin e familjes shkruhet sa, kur dhe me çfarë duhet marrë.
+    </p>
+    <p>
+      Në Tiranë bëmë atë që gjyshja nuk mundi: e vërtetuam. 11 muaj studim. 2100 analiza. Bimët kineze të recetës së vjetër i zëvendësuam me bimë europiane — me bimë që i njeh çdo grua këtu dhe që në Europë janë studiuar me qindra herë. I bashkuam të gjitha në një porcion të vetëm, në përpjesëtimin e saktë dhe sipas standardit europian, kështu që doza të jetë e njëjtë çdo mbrëmje.
+    </p>
+
+    <div class="heritage-note">
+      „Gjyshja thoshte: <b>«Shëruesi që e mban sekretin vetëm për vete nuk është shërues. Ai është koleksionist.»</b><br>Kjo formulë është përgjigjja që dhashë 25 vjet pas mësimit të saj në male.“
+    </div>
+
+    <div class="recept">
+      <p><b>Formula e Dr. Li Weit, e standardizuar në Tiranë, përmban:</b></p>
+      <ul class="my-ul-0-green size1">
+        <li><b>Ekstrakt i boronicës së kuqe amerikane (cranberry), 300 mg — „rojtari i portës“</b>
+          <font>Proantocianidinat nuk lënë bakteret patogjene të ngjiten në murin e fshikëzës. Ky nuk është antibiotik: nuk shkatërron çdo gjë pa dallim, vetëm pengon ngjitjen; kështu bakteret largohen natyrshëm me urinën</font>
+        </li>
+        <li><b>Ekstrakt hibiskusi, 200 mg — „shpëlarja e rrugës“</b>
+          <font>Antocianet dhe acidet frutore të hibiskusit e acidifikojnë lehtë urinën dhe e vështirësojnë shumëzimin e baktereve; ndihmojnë fshikëzën të zbrazet plotësisht, kështu që në urinën e mbetur nuk ka ku të zhvillohet asgjë
+          </font>
+        </li>
+        <li><b>Ekstrakt sherebele, 100 mg — „qetësimi i mukozës“</b>
+          <font>Sherebela përdoret me shekuj në mjekësinë popullore europiane si bimë e lehtë antiseptike dhe shtrënguese; qetëson mukozën e irrituar të fshikëzës, zvogëlon ndjesinë e djegjes dhe nevojën e vazhdueshme</font>
+        </li>
+        <li><b>Vitamina C, 80 mg — „fortësia e indit“</b>
+          <font>Pa vitaminë C trupi nuk mund të prodhojë kolagjen — pikërisht atë kolagjen që mban dyshemenë e pelvisit dhe murin e fshikëzës. Mbulon 100% të marrjes së rekomanduar ditore dhe mbështet funksionimin normal të sistemit imunitar</font>
+        </li>
+      </ul>
+    </div>
+
+    <p>
+      Për formulën boronica e kuqe mblidhet dhe përpunohet shpejt në ato pak javë të vjeshtës kur përmbajtja e proantocianidinave është më e lartë. Edhe lulja e hibiskusit dhe gjethja e sherebelës mblidhen vetëm në stinën e tyre. Pikërisht për këtë industria farmaceutike nuk e prodhon këtë formulë në seri: lënda e parë varet nga stina, jo nga porosia.
+    </p>
+
+    <h2>
+      Kështu u lind Cy-Relief — trashëgimia e një familjeje kineze, sjellë në Europë për gratë që sistemi i harroi
+    </h2>
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Emrin e zgjodhëm bashkë me institutin për tregun europian — i shkurtër dhe i kuptueshëm në çdo gjuhë. Formën e zgjodha unë. Në fshat stina e frutave zgjat tri-katër javë. Burimi është vetëm në male. Secili ha me gjykimin e syrit — një me pëllëmbë, një tjetër me dy kokrra. Këtu nuk ka stinë që mbaron dhe nuk ka „gjykim të syrit“: çdo kapsulë është e njëjtë, gjatë gjithë vitit.
+    </p>
+    <p>
+      Dy kapsula në ditë, në mbrëmje para gjumit, me pak ujë. Një kuti përmban 10 kapsula — kjo do të thotë pesë ditë, ndërsa kuri i plotë 30-ditor bëhet gjashtë kuti. Pa aditivë sintetikë. Jo antibiotik, jo hormon — nuk lodh stomakun, mëlçinë dhe veshkat, ndaj mund të merret për javë me radhë.
+    </p>
+
+    <img alt="Cy-Relief" src="https://static.joxi.pro/1795092103390-62f6b1b3-9270-4aa3-bb06-00e341926556.jpg"
+      style="margin:0 auto;display:block;max-width:420px;width:100%;margin-top:22px;margin-bottom:22px" loading="lazy">
+
+    <p class="pachino-ramka2">
+      Cy-Relief bashkon trashëgiminë e mjekësisë tradicionale kineze (7 breza në një familje mjekësore) me standardet moderne europiane të pastërtisë dhe dozimit (Instituti i Tiranës). Formula vepron njëkohësisht në katër pika — në mukozën e fshikëzës, në aciditetin e urinës, në qetësimin e irritimit dhe në kolagjenin e dyshemesë së pelvisit. Dhe më e rëndësishmja: vepron edhe në 70, 80, 85 vjeç.
+    </p>
+
+    <h2>
+      4 mekanizmat me të cilët Cy-Relief kujdeset për fshikëzën dhe dyshemenë e pelvisit — në çdo moshë
+    </h2>
+
+    <div class="obertk512">
+      <h1>4 efektet kryesore të „Cy-Relief“-it:</h1>
+      <div class="block-offer-actions-block">
+        <ol>
+          <li>
+            <font>Shkëputja e patogjenëve — parandalimi i cistitit</font>
+            <span>Në ditët e para proantocianidinat e boronicës së kuqe pengojnë ngjitjen e patogjenëve në murin e fshikëzës. Djegja dhe nevoja e shpeshtë fillojnë të zvogëlohen, inflamacioni kthehet më rrallë.</span>
+          </li>
+          <li>
+            <font>Shpëlarja e rrugës dhe acidifikimi i urinës</font>
+            <span>Hibiskusi e acidifikon lehtë urinën dhe ndihmon fshikëzën të zbrazet plotësisht — këtë nuk e bën as peceta, as antibiotiku. Pikërisht për këtë duhet kur i plotë: mukoza nuk qetësohet në një ditë. Brenda tri javësh numri i ngritjeve në natë zvogëlohet mesatarisht me një.</span>
+          </li>
+          <li>
+            <font>Qetësimi i mukozës së irrituar</font>
+            <span>Sherebela qetëson mukozën e irrituar të fshikëzës, zvogëlon djegjen dhe nevojën e vazhdueshme. Indi nuk qetësohet në një ditë, por përmirësimi matet javë pas jave.</span>
+          </li>
+          <li>
+            <font>Kolagjeni dhe mbrojtja afatgjatë</font>
+            <span>Vitamina C është e nevojshme për prodhimin e kolagjenit që mban dyshemenë e pelvisit dhe murin e fshikëzës. Pas kurit të plotë fshikëza dhe sfinkteri punojnë sërish vetë — pa peceta dhe pa një raund të ri antibiotikësh.</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <h2>
+      „Rezultatet e studimeve në Tiranë befasuan edhe kolegët e mi europianë“
+      <span>Studim klinik me 2340 gra në moshën 45-86 vjeç, me koordinimin e Institutit të Kërkimeve Biomedikale të Tiranës</span>
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Studimin e zgjeruam në të gjithë Shqipërinë, në 2340 gra — Tiranë, Durrës, Vlorë, Shkodër, Elbasan, Korçë. Gra nga 45 deri 86 vjeç, gjendja e të cilave për vite me radhë „mbahej“ me peceta dhe antibiotikë. Rezultatet kaluan edhe atë që kam parë në Junan — me gjasë sepse këtu doza është e saktë, ndërsa në fshat ndryshon nga pëllëmbë në pëllëmbë.
+    </p>
+
+    <div class="table-block">
+      <h1 class="title_h1">
+        Rezultatet e studimeve klinike të „Cy-Relief“-it — pjesëmarrëse: 2340 gra, 45-86 vjeç
+      </h1>
+      <table class="table">
+        <tbody>
+          <tr>
+            <td class="one">Ndalimi i ikjes së urinës gjatë kollitjes dhe të qeshurit</td>
+            <td class="two">96,2%</td>
+          </tr>
+          <tr>
+            <td class="one">Ndalimi i nevojës së papritur, urdhëruese</td>
+            <td class="two">94,7%</td>
+          </tr>
+          <tr>
+            <td class="one">Zvogëlimi i numrit të ngritjeve në natë</td>
+            <td class="two">98,1%</td>
+          </tr>
+          <tr>
+            <td class="one">Përsëritje më e rrallë e inflamacioneve të fshikëzës</td>
+            <td class="two">87,3%</td>
+          </tr>
+          <tr>
+            <td class="one">Ndalimi i djegjes dhe pakëndshmërisë gjatë urinimit</td>
+            <td class="two">91,5%</td>
+          </tr>
+          <tr>
+            <td class="one">Zvogëlimi i ndjesisë së nevojës së vazhdueshme</td>
+            <td class="two">89,4%</td>
+          </tr>
+          <tr>
+            <td class="one">Përmirësimi i tonusit të dyshemesë së pelvisit</td>
+            <td class="two">93,8%</td>
+          </tr>
+          <tr>
+            <td class="one">Kthimi i plotë i fuqisë dhe energjisë</td>
+            <td class="two">95,6%</td>
+          </tr>
+          <tr>
+            <td class="one">Ndalimi i zgjimeve rreth orës 3 të natës</td>
+            <td class="two">97%</td>
+          </tr>
+          <tr>
+            <td class="one">Rikthimi i gjumit normal</td>
+            <td class="two">94,3%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>
+      „Cy-Relief nuk thith vetëm — ai riparon indin“
+      <span>Çdo grua që pas 45 vjetësh ndien simptomat e para mund t’i shpëtojë viteve me peceta, antibiotikë dhe turp.</span>
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Kuri minimal zgjat 30 ditë, pra gjashtë kuti me 10 kapsula. Nëse gjendja vazhdon prej vitesh, mund të duhen edhe 2-3 muaj. Në çdo rast, së pari rrallohen ngritjet në natë, pastaj ndalojnë nevojat e papritura dhe numri i pecetave zvogëlohet gradualisht.
+    </p>
+    <p>
+      <b class="red-txt">
+        Në dy vitet që kalova në Shqipëri kam parë gra 80-vjeçare të shkojnë sërish në pazar pa pecetë. Kam parë gra që për vite planifikonin ditën sipas tualeteve të flenë sërish deri në mëngjes, të udhëtojnë, të marrin nipin në krahë, të veshin fustan me ngjyrë të hapur. Dhe çdo herë — lotët e gëzimit të grave që sistemi i harroi. Gjyshja do të krenohej.
+      </b>
+    </p>
+
+    <center>
+      <p><b>
+          Falë formulës së Dr. Li Weit, më shumë se 12 000 gra në Shqipëri kanë bërë diçka për shëndetin e fshikëzës së tyre.
+        </b></p>
+    </center>
+
+    <div id="overlay" style="display:none;opacity:0"></div>
+    <div id="popup3" style="display:none;opacity:0;transform:translate(-50%,-50%) scale(0.8)"></div>
+
+    <h2>
+      Pse Cy-Relief nuk gjendet në farmaci? Dhe si mund të sigurohet?
+    </h2>
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>Prodhimi i Cy-Relief varet nga vjelja e vjeshtës së boronicës së kuqe dhe nga mbledhja sezonale e hibiskusit e sherebelës — lëndët e para nuk kultivohen në shkallë industriale. Instituti i Tiranës prodhon vetëm një sasi të kufizuar çdo tre muaj. Nuk mund të mbulojmë kërkesën e të gjithë Europës.</p>
+    <p>Duhen të paktën 2-3 vjet që Cy-Relief të arrijë në farmacitë e Shqipërisë. Deri atëherë produkti shpërndahet vetëm përmes internetit, në kuadër të programeve të mbështetjes që hapen dy herë në vit. Në këto programe zbritja arrin deri në 50% — dhe kjo është jetike për gratë në pension në Shqipëri, pikërisht për ato gra për shkak të të cilave formula u soll në Europë.</p>
+    <p>
+      Ju lutem: MOS E HUMBNI PROGRAMIN E MBËSHTETJES. Jo vetëm për vete — por edhe për mamanë, gjyshen, ndoshta për njerëzit e tuaj të afërt që bien në shtrat çdo mbrëmje me pecetë dhe heshtin. Në fshatin tim do të ishte turp që një grua të mbetej vetëm me këtë. Bëhuni ju ajo që e refuzon këtë turp.
+    </p>
+
+    <p class="red-txt"><b>Për porosi përdorni formularin më poshtë.</b></p>
+
+    <h2>
+      Mundësia e fundit këtë vit për të marrë Cy-Relief — për vete ose për një njeri të afërt që vuan në heshtje
+    </h2>
+
+    <img alt="Cy-Relief" src="https://static.joxi.pro/1793001231752-fe74e93e-a0fd-4005-ad19-553025aacd99.jpg"
+      style="margin:0 auto;display:block;max-width:500px;width:100%;margin-top:26px;margin-bottom:22px" loading="lazy">
+
+    <p><b>Dr. Li Wei:</b></p>
+    <p>
+      — Bashkë me institutin arritëm të ndajmë 20 000 kuti vetëm për lexuesët e kësaj faqeje. Në Shqipëri çdo grua mbi 45 vjeç mund të marrë zbritje deri në 50%, por programi
+      <span>
+        <script>dtime_nums(0, true)</script>
+      </span> mbaron atë ditë.
+    </p>
+
+    <p>Mos pritni derisa peceta të bëhet pjesë e jetës tuaj të përditshme. Mos pritni derisa „mosha“ t’ju marrë dasmat, diplomimet dhe nipat. Efekti i Cy-Relief është kumulativ — pas kurit të plotë mjafton një kur në vit për parandalim.
+    </p>
+
+    <p>Shkruani emrin dhe numrin e telefonit. Një konsulent i Institutit të Tiranës do t’ju telefonojë, do të zgjedhë programin që i përshtatet gjendjes tuaj dhe brenda 2-3 ditëve të punës do të organizojë dorëzimin me korrier ose me postë, në një paketë plotësisht neutrale, në adresën që tregoni.</p>
+
+    <p><b>Me respekt — Dr. Li Wei. Kujdesuni për njerëzit e tuaj. Ndonjëherë e vetmja gjë që i duhet është të dinë se nuk janë të harruar.</b>
+    </p>
+
+    <p class="pachino-ramka">
+      <span class="ramka-title">Përditësuar: <span>
+          <script>dtime_nums(-3, true)</script>
+        </span>:</span>
+      Për shkak të interesit të madh dhe jehonës në media, stoqet mund të mbarojnë më shpejt nga sa pritej! Sot —
+      <font><span>
+          <script>dtime_nums(-1, true)</script>
+        </span> — dita e fundit e programit</font> ose derisa të mbarojnë stoqet e ndara.
+    </p>
+    <center><img src="images/product.png?=v1" style="max-width:200px;" loading="lazy"></center><br>
+    <center>
+      <p class="noclose-cta red-txt">
+        Kujdes! Mos e mbyllni dhe mos e rifreskoni faqen, përndryshe kutia e Cy-Relief e ndarë për ju do t’i jepet dikujt tjetër!
+      </p>
+      <span class="pre-cta">
+        Mund të përfitoni nga fushata — vendi juaj është i rezervuar:
+        <span class="nowrap">Nr. i radhës: <font class="number-me"
+            style="border-bottom:2px solid var(--color-danger);font-weight:700">19974</font></span>
+      </span>
+    </center>
+    <span id="form"></span>
+    <span id="oneform"></span>
+    <div class="pachinoform">
+      <div class="pachinoform_title">
+        <div class="pachinoform_title_logo">
+          <img alt="" src="images/56d9b0017d1d_d58505c9.png" loading="lazy">
+        </div>
+        <div class="pachinoform_title_text">
+          <b>Formulari zyrtar i porosisë</b>
+          Nr. i radhës: <font class="number-me nowrap">19974</font> / <font class="nowrap">20 000</font>
+        </div>
+      </div>
+      <div class="pachinoform_order">
+        <b>Për zbritjen 50%</b> shkruani emrin dhe numrin e telefonit në fushat më poshtë dhe shtypni butonin „POROSIT TANI“.
+      </div>
+      <div class="pachinoform_value">
+        Në stok:
+        <span class="blc-pck">
+          <strong class="pachinoform_value_current left-pack">26</strong>
+          <strong class="pachinoform_value_total"> / 20 000</strong>
+        </span>
+      </div>
+      <div class="pachinoform_price">
+        <div class="pachinoform_price_old"><span class="price_old">7980 Lekë</span></div>
+        <div class="pachinoform_price_new"><span class="price_main">3990 Lekë</span></div>
+      </div>
+      <form action="/order.php" method="post">
+        <input type="hidden" name="fbpx" value="{fbpx}">
+        <input type="hidden" name="utm_code" value="{subid}">
+        <input type="hidden" name="cid" value="{campaign_id}">
+        <input type="hidden" name="sid" value="6395">
+        <input type="hidden" name="hash" value="{hash}">
+        <input type="hidden" name="country" value="AL">
+        <div class="name-input">
+          <label for="name-input">Emri dhe mbiemri</label>
+          <input autocomplete="name" id="name-input" name="name" placeholder="Emri juaj" required="" type="text" value="">
+        </div>
+        <div class="phone-input">
+          <label for="phone-input">Telefoni</label>
+          <input autocomplete="tel" id="phone-input" maxlength="20" name="phone" pattern="^[\-+() 0-9]{8,20}$"
+            placeholder="Numri i telefonit" required="" type="tel" value="">
+        </div>
+        <button class="button-submit" type="submit">POROSIT TANI</button>
+      </form>
+      <div class="pachinoform_footer">
+        ✔️ Dorëzimi bëhet me korrier ose me postë<br> në adresën që tregoni
+        <br>
+        <img alt="" src="images/b0110a32ff2e_8322b1b5.png" style="width:auto" loading="lazy">
+      </div>
+    </div>
+
+    <!-- COMMENTS SECTION -->
+    <div class="comments comments-fb" id="pluginComments">
+      <div class="comments__header">
+        <div class="comments__left-box">
+          <p class="comments__header-title" style="color: #fff!important;">KOMENTET</p>
+        </div>
+      </div>
+
+      <div class="comments__item-list">
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7da17fc86c6c_2f1260d0.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Mirela Hoxha</p>
+              <p class="startdate" daysago="8" format="day/month/year">
+                <script>dtime_nums(-8, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">E lexova këtë artikull duke qarë. Mamaja është 71 vjeç, jeton vetëm në Lushnje dhe prej dy vjetësh përdor pesë peceta në ditë — nga pensioni i vet. Unë jam në Itali. Këtë mëngjes i porosita Cy-Relief. Shpresoj që trashëgimia e familjes së Dr. Lit të arrijë edhe tek mamaja.</p>
+          </div>
+        </div>
+
+        <div id="first-comment">
+          <div class="comments__item">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy" src="images/8ba73d45c164_4ede289a.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Arjeta Shehu</p>
+                <p class="startdate" daysago="7" format="day/month/year">
+                  <script>dtime_nums(-7, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Të premten e kaluar më erdhi Cy-Relief. Dy kapsula në mbrëmje, para gjumit. Pas 5 ditësh u ngrita vetëm një herë gjatë natës dhe mendimi i parë në mëngjes nuk ishte peceta. Sinqerisht, jam e shtangur. Një kinez 30-vjeçar më ndryshoi jetën.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/fa7f61c1431c_7946ff6c.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Vjollca Aliu</p>
+              <p class="startdate" daysago="6" format="day/month/year">
+                <script>dtime_nums(-6, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Jam 69 vjeç. Prej katër vjetësh nuk guxoja të qeshja me zë — në fillim ndodhte vetëm kur kollitesha, pastaj edhe kur ecja. Katër cistite në vit, çdo herë antibiotik më i fortë. Pas 3 javësh me Cy-Relief nevojat e papritura u ndalën, kalova në një pecetë në ditë. Shkoj vetë në pazar, gatuaj. E rimarra jetën. Faleminderit Dr. Lit dhe gjyshes së tij.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/dcc5cfe80d60_5aa7f8f7.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Besnik Kola</p>
+              <p class="startdate" daysago="5" format="day/month/year">
+                <script>dtime_nums(-5, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Shkruaj në emër të bashkëshortes. Për vite me radhë ngrihej katër herë çdo natë, çdo tre muaj vinte një antibiotik i ri. Mjeku thoshte vetëm „është menopauza“. Zgjodhëm Cy-Relief. Pas 5 javësh ngrihet një herë në natë dhe prej tre muajsh nuk ka pasur inflamacion.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/bcbe20e0b5d2_b241da99.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Agron Dervishi</p>
+              <p class="startdate" daysago="5" format="day/month/year">
+                <script>dtime_nums(-5, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Porosita 3 kuti — për bashkëshorten, për vjehrrën dhe për motrën që jeton vetëm në fshat dhe që edhe në autobus shikon ku është tualeti. Nuk mund t’i vizitojmë shpesh, por të pakën mund t’i dërgojmë atë që i duhet.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy"
+              src="https://static.joxi.pro/1786550091338-a57ba67c-4aa1-47be-a85a-c2b24cab4a00.webp">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Elona Rama</p>
+              <p class="startdate" daysago="4" format="day/month/year">
+                <script>dtime_nums(-4, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Po mendoj të porosit për mamanë. Është 78 vjeç, jeton vetëm — shtatë peceta në ditë, cistit të vazhdueshëm, nuk guxon më të dalë nga shtëpia. A mund të ndihmojë Cy-Relief edhe në këtë moshë?</p>
+          </div>
+        </div>
+
+        <div class="comm-obert-reply">
+          <div class="comments__item reply">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy"
+                src="https://static.joxi.pro/1786549699077-8d3f5574-7d05-437d-b2d8-88a86e73bfb5.webp">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Lumturi Çela</p>
+                <p class="startdate" daysago="4" format="day/month/year">
+                  <script>dtime_nums(-4, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Zonja Elona, mamaja ime është 82 vjeç! Vite me peceta, ngritje në natë, frika se do t’i ikte. Dy muaj mori Cy-Relief — tani shkon vetë në pazar dhe nuk mban rezervë në çantë. Nuk e teproj. Porositni pa e vrarë mendjen.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comm-obert-reply">
+          <div class="comments__item reply">
+            <div class="comments__item-header">
+              <img alt="" class="comments__item-avatar" loading="lazy"
+                src="https://static.joxi.pro/1786545123214-b125c78a-f76c-451f-8d70-22730ee77507.jpg">
+              <div class="comments__item-info">
+                <p class="comments__item-name">Fatjona Berisha</p>
+                <p class="startdate" daysago="3" format="day/month/year">
+                  <script>dtime_nums(-3, true)</script>
+                </p>
+              </div>
+            </div>
+            <div class="comments__item-body">
+              <p class="comments__item-content">Zonja Elona, porositni me gjithë zemër. Unë në 78 vjeç kisha dorëzuar — tetë peceta në ditë, ndërsa mjekët thoshin vetëm „është mosha“ dhe propozonin rrjetë. Cy-Relief më kthehu qetësinë. Mamaja juaj ka nevojë për këtë shumë më tepër nga sa mendoni.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/d61700bc0961_28c03d39.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Ilirjana Nika</p>
+              <p class="startdate" daysago="3" format="day/month/year">
+                <script>dtime_nums(-3, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">E përdor prej një jave. Nuk zgjohem më në 3 të natës. Nevoja e papritur u zvogëlua, djegja kaloi. Porosita edhe për fqinjën 73-vjeçare. Dr. Li, faleminderit!</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7db2eed8e880_6ecfd92a.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Shpresa Lleshi</p>
+              <p class="startdate" daysago="2" format="day/month/year">
+                <script>dtime_nums(-2, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Në 68 vjeç mendoja se nuk do të mund të shkoja në diplomimin e nipit — nuk e dija ku do të ishte tualeti. Cy-Relief ndryshoi gjithçka — pas 4 javësh e ndoqa të gjithë ceremoninë ulur, pastaj shkuam edhe për akullore.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy"
+              src="https://static.joxi.pro/1789399775531-3de4abab-b5e2-44ff-a460-ed002b160734.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Dhurata Gjoka</p>
+              <p class="startdate" daysago="2" format="day/month/year">
+                <script>dtime_nums(-2, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Jam 82 vjeç. Vitin e kaluar nuk guxoja më të hipja në autobus — me çdo tundje më ikte. Fëmijët kishin nisur të flasin për pelena. Pa shpresa të mëdha provova Cy-Relief. Dhe bën punë! Zbres vetë në pazar.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/7099c502f996_b89c4cc9.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Luan Prifti</p>
+              <p class="startdate" daysago="1" format="day/month/year">
+                <script>dtime_nums(-1, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Bashkëshortja nuk dilte më nga shtëpia — peceta, turpi dhe çdo vjeshtë një inflamacion i ri. Porosita Cy-Relief me zbritje. Pas 4 javësh, dje shkoi vetë në pazar dhe u kthye me lule në dorë.
+            </p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/47a8cb9cf088_09555b8e.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Edlira Zeneli</p>
+              <p class="startdate" daysago="1" format="day/month/year">
+                <script>dtime_nums(-1, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Porosita 4 kuti — për mamanë, për vjehrrën dhe 2 për vete (jam 55 vjeç, pas dy lindjeve më ikën edhe mua kur qesh). Historitë në artikull më tronditën. Në familje të gjithë blinin vetëm peceta, kurrkush nuk fliste për këtë.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy" src="images/f021e0a36f8b_7c282874.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Suela Kurti</p>
+              <p class="nowdate" daysago="0" format="day/month/year">
+                <script>dtime_nums(0, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">Më erdhi Cy-Relief — korrieri e sjelli për 2 ditë, në paketë neutrale, fqinjët nuk panë asgjë. I kam dhënë tashmë mamasë që jeton vetëm në Vlorë. Shpresoj me zemër. Artikullin po i dërgoj edhe motrës.</p>
+          </div>
+        </div>
+
+        <div class="comments__item">
+          <div class="comments__item-header">
+            <img alt="" class="comments__item-avatar" loading="lazy"
+              src="https://static.joxi.pro/1789399950254-ac76458f-9319-41c4-a702-201c564764df.jpg">
+            <div class="comments__item-info">
+              <p class="comments__item-name">Valbona Dedaj</p>
+              <p class="nowdate" daysago="0" format="day/month/year">
+                <script>dtime_nums(0, true)</script>
+              </p>
+            </div>
+          </div>
+          <div class="comments__item-body">
+            <p class="comments__item-content">E kërkova Cy-Relief në farmaci — nuk gjendet ende. Më shpjeguan se prodhohet në Tiranë në partite të vogla, nga vjelja e vjeshtës së boronicës së kuqe. Shpresoj se ka edhe. Vjehrra jeton prej vitesh me peceta dhe antibiotikë.</p>
+          </div>
+        </div>
+
+        <div class="custom-commetns-container"></div>
+
+        <a style="text-decoration: none;">
+          <div class="form-container">
+            <form class="custom-form" id="custom-form">
+              <div class="custom-form__top-field">
+                <div class="custom-form__ava-block">
+                  <input disabled="" class="custom-form__ava-input sf-hidden" id="avatar" name="avatar" type="file"
+                    value="">
+                  <label class="custom-form__ava-label"><span class="custom-form__ava-label_red-text">*</span>Shto foto profili</label>
+                </div>
+                <input disabled="" class="custom-form__name" placeholder="Emri juaj" required="" type="text" value="">
+              </div>
+              <textarea disabled="" class="custom-form__message" placeholder="Komenti juaj" required=""></textarea>
+              <div class="custom-form__bottom-field">
+                <div class="custom-form__photo-block">
+                  <input disabled="" class="custom-form__photo-input sf-hidden" id="photo" type="file" value="">
+                  <label class="custom-form__photo-label" for="photo">Shto foto</label>
+                </div>
+                <button disabled="" class="custom-form__btn">DËRGO</button>
+              </div>
+            </form>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+  </main>
+
+  <div class="trust-strip">
+    <div class="trust-item"><span class="trust-item-icon">❦</span> Formulë 100% natyrale</div>
+    <div class="trust-item"><span class="trust-item-icon">✚</span> 7 breza · Junan</div>
+    <div class="trust-item"><span class="trust-item-icon">◈</span> Standardizuar në Tiranë</div>
+    <div class="trust-item"><span class="trust-item-icon">✈</span> Dorëzim në 2-3 ditë</div>
+    <div class="trust-item"><span class="trust-item-icon">✓</span> Pa recetë</div>
+  </div>
+
+  <footer class="clinical-footer">
+    © Kronika Mjekësore Europiane — kontroll redaksional ·
+    <script>dtime_nums(0, true)</script><br>
+    Informacionet e publikuara në këtë faqe kanë karakter informues dhe nuk zëvendësojnë vizitën individuale te mjeku.<br>
+    Formula Cy-Relief® është zhvilluar nga Instituti i Kërkimeve Biomedikale i Tiranës dhe prodhohet sipas recetës tradicionale të familjes Li nga Junani.
+  </footer>
+
+  <div class="ffl ffl__anim sf-hidden" data-name="div-gc0zvidej" style="display:block"></div>
+
+  <script async="">
+    const LAZY = document.querySelectorAll('img');
+    for (let i = 0; i < LAZY.length; i++) { LAZY[i].setAttribute('loading', 'lazy'); }
+  </script>
+
+  <script>
+    $("a").on("touchend, click", function (e) {
+      e.preventDefault();
+      $('body,html').animate({ scrollTop: $('#oneform').offset().top }, 400);
+    });
+  </script>
+
+  <script>
+    $('[name="name"]').on("input", function () {
+      var val = $(this).val();
+
+      var cleaned = val
+        .replace(/[^\p{L}\s]/gu, "")
+        .replace(/^\s+/, "")
+        .replace(/\s\s+/, " ");
+
+      var parts = cleaned.split(" ");
+      if (parts.length > 2) {
+        cleaned = parts[0] + " " + parts[1];
+      }
+
+      $(this).val(cleaned);
+    });
+
+    $('[name="name"]').on("change blur", function () {
+      $(this).val($(this).val().trim());
+    });
+
+    $('[name="phone"]').on("input change", function (e) {
+      var val = $(this).val();
+      $(this).val(val.replace(/\D/g, ""));
+      $(e.currentTarget).attr("pattern", "[0-9]{6,}");
+    });
+  </script>
+  <p style="opacity: 0;">{_box:2sHZz2rc}</p>
+</body>
+
+</html>
