@@ -12,13 +12,26 @@ PROF = {
 def build(geo):
     p = PROF[geo]
     tr = {}
-    for f in sorted(glob.glob('off52/%s-*.json' % geo)):
+    for f in sorted(glob.glob('off52/%s-[0-9].json' % geo)):
         tr.update(json.load(open(f, encoding='utf-8')))
+    fx = 'off52/fix-%s.json' % geo
+    nfix = 0
+    if os.path.exists(fx):
+        f2 = json.load(open(fx, encoding='utf-8'))
+        nfix = len(f2)
+        tr.update(f2)
     doc = open(SRC + '/index.html', encoding='utf-8-sig').read()
     parts, sgs = S.segments(doc)
     out = S.apply(parts, sgs, tr)
     out = out.replace('<html lang="hu"', '<html lang="%s"' % p['lang'], 1)
     out = out.replace('name="country" value="HU"', 'name="country" value="%s"' % p['country'], 1)
+    if geo == 'mk':
+        for a, b in (('белите дробови', 'плуќата'), ('бели дробови', 'плуќа'),
+                     ('белиот дроб', 'плуќата'), ('БЕЛИТЕ ДРОБОВИ', 'ПЛУЌАТА'),
+                     ('дворник', 'троскот'), ('Дворник', 'Троскот'),
+                     ('ДВОРНИК', 'ТРОСКОТ'), ('саѓата', 'саѓите'),
+                     ('САЃАТА', 'САЃИТЕ'), ('попрлав', 'порапав')):
+            out = out.replace(a, b)
     d = 'omni-' + geo
     if not os.path.isdir(d):
         os.makedirs(d, exist_ok=True)
@@ -33,9 +46,10 @@ def build(geo):
     left_hu = [n for n, (i, k, v) in enumerate(S.segments(out)[1]) if hu.search(v)]
     def nums(d2):
         pp, ss = S.segments(d2)
-        return {(n, m.strip().rstrip('.,')) for n, (i, k, v) in enumerate(ss) for m in re.findall(r'\d[\d\s.,]*', v)}
+        return {(n, re.sub(r'[\s.,]', '', m)) for n, (i, k, v) in enumerate(ss)
+                for m in re.findall(r'\d[\d\s.]*\d|\d', v)}
     lost = sorted(nums(doc) - nums(out)); got = sorted(nums(out) - nums(doc))
-    print('%s: %d/%d | теги %s | код %s | венг.остатки %d | числа -%s +%s'
-          % (geo, len(tr), len(sgs), len(a) == len(b), ca == cb, len(left_hu), lost, got))
+    print('%s: %d/%d (+%d правок) | теги %s | код %s | венг.остатки %d | числа -%s +%s'
+          % (geo, len(tr), len(sgs), nfix, len(a) == len(b), ca == cb, len(left_hu), lost, got))
 if __name__ == '__main__':
     for g in sys.argv[1:]: build(g)

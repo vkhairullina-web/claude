@@ -15,6 +15,10 @@ FR = re.compile(r'\b(?:Nom|Numéro|boîtes?|Cliquez|Commandez|Répondre|Commenta
 for geo, p in PROF.items():
     parts, segs = segments(SRCDOC)
     tr = json.load(open(p['dic'], encoding='utf-8'))
+    fx = 'sed/fix-%s.json' % geo
+    nfix = 0
+    if os.path.exists(fx):
+        f2 = json.load(open(fx, encoding='utf-8')); nfix = len(f2); tr.update(f2)
     out = apply(parts, segs, tr)
     out = re.sub(r'<html lang="[^"]*"', '<html lang="%s"' % p['lang'], out, count=1)
     out = re.sub(r'(name="country" value=")[^"]*"', r'\g<1>%s"' % p['country'], out, count=1)
@@ -31,6 +35,6 @@ for geo, p in PROF.items():
     left = 0 if geo == 'be' else len(FR.findall(re.sub(r'<(script|style)\b.*?</\1>', '', out, flags=re.S)))
     from collections import Counter
     ca, cb = Counter(na), Counter(nb)
-    print('%s: %d/%d | теги %s | код %s | фр.остатки %d | числа -%s +%s' % (
-        geo, len(tr), len(segs), tags_a == tags_b, code_a == code_b, left,
+    print('%s: %d/%d (+%d правок) | теги %s | код %s | фр.остатки %d | числа -%s +%s' % (
+        geo, len(tr), len(segs), nfix, tags_a == tags_b, code_a == code_b, left,
         sorted((ca-cb).elements()), sorted((cb-ca).elements())))
