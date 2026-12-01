@@ -1,0 +1,36 @@
+import json, re, subprocess, sys, os
+sys.path.insert(0, 'scripts')
+from segs import segments, apply
+
+SRC = 'sed-src/index.html'
+PROF = {
+ 'be': dict(lang='fr', country='BE', video='fr_123.mp4', dic='sed/be.json'),
+ 'pl': dict(lang='pl', country='PL', video='pl_123.mp4', dic='sed/pl.json'),
+ 'pt': dict(lang='pt', country='PT', video='pt_123.mp4', dic='sed/pt.json'),
+ 'bd': dict(lang='bn', country='BD', video='bn_123.mp4', dic='sed/bd.json'),
+}
+SRCDOC = open(SRC, encoding='utf-8-sig').read()
+FR = re.compile(r'\b(?:Nom|Numéro|boîtes?|Cliquez|Commandez|Répondre|Commentaires|minutes|Se termine|REMÈDE|RÉDUCTION|MÉDIAS|DÉPÊCHEZ|Mise à jour|ENVOYER|J’aime|il y a)\b')
+
+for geo, p in PROF.items():
+    parts, segs = segments(SRCDOC)
+    tr = json.load(open(p['dic'], encoding='utf-8'))
+    out = apply(parts, segs, tr)
+    out = re.sub(r'<html lang="[^"]*"', '<html lang="%s"' % p['lang'], out, count=1)
+    out = re.sub(r'(name="country" value=")[^"]*"', r'\g<1>%s"' % p['country'], out, count=1)
+    out = out.replace('./fr_123.mp4', './' + p['video'])
+    d = 'sed-' + geo
+    os.makedirs(d, exist_ok=True)
+    open(d + '/index.html', 'w', encoding='utf-8').write(out)
+    # verification
+    tags_a = len(re.findall(r'<[^>]+>', SRCDOC)); tags_b = len(re.findall(r'<[^>]+>', out))
+    code_a = re.findall(r'<script\b[^>]*>(.*?)</script>|<style\b[^>]*>(.*?)</style>', SRCDOC, re.S)
+    code_b = re.findall(r'<script\b[^>]*>(.*?)</script>|<style\b[^>]*>(.*?)</style>', out, re.S)
+    na = re.findall(r'\d+', re.sub(r'<(script|style)\b.*?</\1>', '', SRCDOC, flags=re.S))
+    nb = re.findall(r'\d+', re.sub(r'<(script|style)\b.*?</\1>', '', out, flags=re.S))
+    left = 0 if geo == 'be' else len(FR.findall(re.sub(r'<(script|style)\b.*?</\1>', '', out, flags=re.S)))
+    from collections import Counter
+    ca, cb = Counter(na), Counter(nb)
+    print('%s: %d/%d | теги %s | код %s | фр.остатки %d | числа -%s +%s' % (
+        geo, len(tr), len(segs), tags_a == tags_b, code_a == code_b, left,
+        sorted((ca-cb).elements()), sorted((cb-ca).elements())))
