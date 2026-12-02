@@ -8,6 +8,7 @@ PROF = {
  'pl': dict(lang='pl', country='PL', video='pl_123.mp4', dic='sed/pl.json'),
  'pt': dict(lang='pt', country='PT', video='pt_123.mp4', dic='sed/pt.json'),
  'bd': dict(lang='bn', country='BD', video='bn_123.mp4', dic='sed/bd.json'),
+ 'cz': dict(lang='cs', country='CZ', video='cz_123.mp4', dic='sed/cz.json'),
 }
 SRCDOC = open(SRC, encoding='utf-8-sig').read()
 FR = re.compile(r'\b(?:Nom|Numéro|boîtes?|Cliquez|Commandez|Répondre|Commentaires|minutes|Se termine|REMÈDE|RÉDUCTION|MÉDIAS|DÉPÊCHEZ|Mise à jour|ENVOYER|J’aime|il y a)\b')
