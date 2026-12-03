@@ -1,19 +1,19 @@
 [0] Omnivix
-[1] NAJEFIKASNIJI DOMAĆI NAČIN PROTIV UTRNULOSTI, ŽARENJA I TRNACA U NOGAMA — U SAMO 4 SATA!
-[2] 94% LJUDI KOJI SU OVAJ VIDEO ODGLEDALI DO KRAJA OSLOBODILO SE NEUROPATSKIH BOLOVA U SAMO 4 SATA!
+[1] NAJEFIKASNIJE PRIRODNO RJEŠENJE ZA UTRNULOST, ŽARENJE I TRNCE U NOGAMA – U SAMO 4 SATA!
+[2] 94% LJUDI KOJI SU OVAJ VIDEO POGLEDALI DO KRAJA OSLOBODILO SE NEUROPATSKOG BOLA U SAMO 4 SATA!
 [3] Kliknite da nastavite gledati
-[4] Ostalo je samo 17 pakovanja Omnivixa.
+[4] Danas je ostalo samo 17 pakovanja Omnivixa.
 [5] Naručite sada!
-[6] Video je već počeo
+[6] Video je već u toku
 [7] Kliknite da uključite zvuk!
 [8] POŽURITE!
-[9] Pakovanja na popustu se brzo rasprodaju.
+[9] Pakovanja po sniženoj cijeni brzo se rasprodaju.
 [10] Posljednje ažuriranje:
 [11] Danas je ostalo samo
 [12] 17
 [13] pakovanja
 [14] .
-[15] POPUST 50%
+[15] 50% POPUSTA
 [16] 98
 [17] KM
 [18] 49
@@ -24,11 +24,11 @@
 [23] 00
 [24](placeholder) Ime i prezime
 [25](placeholder) Broj telefona
-[26] NARUČUJEM — PLAĆANJE POUZEĆEM
+[26] NARUČUJEM – PLAĆAM POUZEĆEM PRI DOSTAVI
 [27] PISALI SU O NAMA
 [28] Komentari
 [29] Fatima Hodžić
-[30] Omnivix zaista djeluje! Utrnulost i trnci su mi potpuno nestali iz nogu. Sada hodam bez ikakvih smetnji. Hvala vam!
+[30] Omnivix zaista djeluje! Utrnulost i trnci u nogama su mi potpuno prestali. Sada hodam bez ikakvih smetnji. Hvala vam!
 [31] Sviđa mi se
 [32] ·
 [33] Odgovori
@@ -36,7 +36,7 @@
 [35] 18
 [36] prije 3 minute
 [37] Hatidža Kurtović
-[38] Svima preporučujem! Bolovi u nogama od neuropatije su prošli i osjećam se mnogo bolje. Pravo olakšanje!
+[38] Svima preporučujem! Prošli su mi neuropatski bolovi u nogama i osjećam se mnogo bolje. Pravo olakšanje!
 [39] Sviđa mi se
 [40] ·
 [41] Odgovori
@@ -44,7 +44,7 @@
 [43] 17
 [44] prije 3 minute
 [45] Mirsada Delić
-[46] Nisam vjerovala da će mi toliko pomoći! Sada idem u šetnju s unucima bez bolova i bez utrnulosti. Hvala vam puno!
+[46] Nisam vjerovala da će mi toliko pomoći! Sada idem u šetnju s unucima bez bolova i utrnulosti. Puno vam hvala!
 [47] Sviđa mi se
 [48] ·
 [49] Odgovori
@@ -52,15 +52,15 @@
 [51] 15
 [52] prije 3 minute
 [53] Mehmed Imamović
-[54] Odličan proizvod! Trnci i neuropatski bolovi su potpuno nestali. Nisam očekivao da će pomoći tako brzo!
+[54] Odličan proizvod! Trnci i neuropatski bolovi su mi potpuno prošli. Nisam očekivao da će djelovati tako brzo!
 [55] Sviđa mi se
 [56] ·
 [57] Odgovori
 [58] ·
 [59] 8
 [60] prije 3 minute
-[61] Senad Kovačević
-[62] Utrnulost u nogama mi je nestala i ponovo mogu raditi ono što volim. Pravo spasenje!
+[61] Ivica Marić
+[62] Utrnulost u nogama mi je prošla i ponovo mogu raditi ono što volim. Kao da sam se preporodio!
 [63] Sviđa mi se
 [64] ·
 [65] Odgovori
@@ -68,7 +68,7 @@
 [67] 9
 [68] prije 3 minute
 [69] Branko Savić
-[70] Omnivix mi je zaista pomogao — bol u nogama je potpuno prošao. Hvala vam puno!
+[70] Omnivix mi je zaista pomogao, bol u nogama je potpuno prošao. Hvala vam od srca!
 [71] Sviđa mi se
 [72] ·
 [73] Odgovori
