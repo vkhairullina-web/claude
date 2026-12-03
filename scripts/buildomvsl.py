@@ -5,6 +5,7 @@ SRC = 'omvsl-src/index.html'
 PROF = {
  'cy': dict(lang='el', country='CY', video='CY789.mp4'),
  'ba': dict(lang='bs', country='BA', video='BA789.mp4'),
+ 'de': dict(lang='de', country='DE', video='DE789.mp4'),
 }
 PL = re.compile(r'[ąęłńóśźż]|\b(?:Imię|opakowań|Kliknij|Zamów|Odpowiedz|Komentarze|minuty|RABATU|MEDIA|POŚPIESZ|Aktualizacja|WYŚLIJ|Lubię)\b')
 strip = lambda t: re.sub(r'<(script|style)\b.*?</\1>', '', t, flags=re.S)
