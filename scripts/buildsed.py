@@ -9,6 +9,9 @@ PROF = {
  'pt': dict(lang='pt', country='PT', video='pt_123.mp4', dic='sed/pt.json'),
  'bd': dict(lang='bn', country='BD', video='bn_123.mp4', dic='sed/bd.json'),
  'cz': dict(lang='cs', country='CZ', video='cz_123.mp4', dic='sed/cz.json'),
+ 'gr': dict(lang='el', country='GR', video='gr_123.mp4', dic='sed/gr.json'),
+ 'mne': dict(lang='sr', country='ME', video='me_123.mp4', dic='sed/mne.json'),
+ 'es': dict(lang='es', country='ES', video='es_123.mp4', dic='sed/es.json'),
 }
 SRCDOC = open(SRC, encoding='utf-8-sig').read()
 FR = re.compile(r'\b(?:Nom|Numéro|boîtes?|Cliquez|Commandez|Répondre|Commentaires|minutes|Se termine|REMÈDE|RÉDUCTION|MÉDIAS|DÉPÊCHEZ|Mise à jour|ENVOYER|J’aime|il y a)\b')
