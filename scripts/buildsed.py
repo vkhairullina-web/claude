@@ -14,6 +14,8 @@ PROF = {
  'es': dict(lang='es', country='ES', video='es_123.mp4', dic='sed/es.json'),
  'tr': dict(lang='tr', country='TR', video='tr_123.mp4', dic='sed/tr.json'),
  'latam': dict(lang='es', country='{country}', video='latam_123.mp4', dic='sed/latam.json'),
+ 'py': dict(lang='es', country='PY', video='py_123.mp4', dic='sed/py.json'),
+ 'pa': dict(lang='es', country='PA', video='pa_123.mp4', dic='sed/pa.json'),
 }
 SRCDOC = open(SRC, encoding='utf-8-sig').read()
 FR = re.compile(r'\b(?:Nom|Numéro|boîtes?|Cliquez|Commandez|Répondre|Commentaires|minutes|Se termine|REMÈDE|RÉDUCTION|MÉDIAS|DÉPÊCHEZ|Mise à jour|ENVOYER|J’aime|il y a)\b')
