@@ -22,13 +22,13 @@
 [21] 10
 [22] :
 [23] 00
-[24](placeholder) Nombre completo
-[25](placeholder) Número de teléfono
+[24](placeholder) Nombre y apellido
+[25](placeholder) Número de celular
 [26] PEDIR AHORA — PAGO CONTRA ENTREGA
-[27] HABLAN DE NOSOTROS
+[27] LOS MEDIOS HABLAN DE SEDAMIN
 [28] Comentarios
 [29] Ramona Benítez
-[30] ¡Sedamin funciona de verdad! Se me quitó por completo el entumecimiento y el hormigueo en las piernas. Ahora camino sin ninguna molestia. ¡Gracias!
+[30] ¡Sedamin funciona de verdad! Se me fue por completo el hormigueo y ya no se me duermen las piernas. Ahora camino sin ninguna molestia. ¡Gracias!
 [31] Me gusta
 [32] ·
 [33] Responder
@@ -36,7 +36,7 @@
 [35] 18
 [36] hace 3 minutos
 [37] Juana Giménez
-[38] ¡Se lo recomiendo a todos! Al principio desconfiaba, pero el dolor de piernas que me daba la neuropatía bajó muchísimo y hoy me siento otra persona. ¡Un alivio de verdad!
+[38] ¡Se lo recomiendo a todos! Al principio desconfiaba, pero el dolor de piernas que me daba la neuropatía se me quitó y me siento mucho mejor. ¡Qué alivio más grande!
 [39] Me gusta
 [40] ·
 [41] Responder
@@ -44,7 +44,7 @@
 [43] 17
 [44] hace 3 minutos
 [45] Mercedes Villalba
-[46] ¡No creía que me fuera a ayudar tanto! Ahora salgo a caminar con mis nietos sin dolor y ya no se me duermen las piernas. ¡Muchísimas gracias!
+[46] ¡No creía que me fuera a ayudar tanto! Ahora salgo a caminar con mis nietos sin dolor y sin que se me duerman las piernas. ¡Muchísimas gracias!
 [47] Me gusta
 [48] ·
 [49] Responder
@@ -68,15 +68,15 @@
 [67] 9
 [68] hace 3 minutos
 [69] Gregorio Ayala
-[70] Sedamin me ayudó de verdad: se me quitaron las punzadas y el hormigueo en los pies y vuelvo a ir caminando al mercado como antes. ¡Muchas gracias de corazón!
+[70] Sedamin me ayudó de verdad: se me quitaron los pinchazos en los pies y camino nomás hasta la despensa como antes. ¡Muchas gracias de corazón!
 [71] Me gusta
 [72] ·
 [73] Responder
 [74] ·
 [75] 11
 [76] hace 3 minutos
-[77] Gloria Ortiz
-[78] ¡Sedamin le devolvió la vida normal a mi esposo! El entumecimiento de las piernas ya no lo molesta, y volvió a tener fuerzas. ¡Gracias! 😊
+[77] Gloria Riveros
+[78] ¡Sedamin le devolvió la vida normal a mi esposo! Ya no se le duermen las piernas y volvió a tener fuerzas. ¡Dios les pague! 😊
 [79] Me gusta
 [80] ·
 [81] Responder
