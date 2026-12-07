@@ -1,10 +1,10 @@
 [0] Sedamin
-[1] EL REMEDIO NATURAL MÁS EFICAZ CONTRA EL ADORMECIMIENTO, EL ARDOR Y EL HORMIGUEO EN LAS PIERNAS. ¡EN SOLO 4 HORAS!
-[2] ¡EL 94% DE LAS PERSONAS QUE VIERON ESTE VIDEO HASTA EL FINAL SE LIBRARON DEL DOLOR DE LA NEUROPATÍA EN SOLO 4 HORAS!
+[1] EL REMEDIO NATURAL MÁS EFICAZ CONTRA EL ENTUMECIMIENTO, EL ARDOR Y EL HORMIGUEO EN LAS PIERNAS. ¡EN SOLO 4 HORAS!
+[2] ¡EL 94 % DE LAS PERSONAS QUE VIERON ESTE VIDEO HASTA EL FINAL SE LIBRARON DEL DOLOR DE LA NEUROPATÍA EN SOLO 4 HORAS!
 [3] Haga clic aquí para seguir viendo el video
 [4] Solo quedan 17 cajas de Sedamin.
 [5] ¡Haga su pedido ahora!
-[6] El video ya comenzó
+[6] El video ya comenzó.
 [7] ¡Haga clic aquí para activar el sonido!
 [8] ¡NO ESPERE MÁS!
 [9] Las cajas en oferta se agotan rápidamente.
@@ -13,7 +13,7 @@
 [12] 17
 [13] cajas
 [14] .
-[15] 50% DE DESCUENTO
+[15] 50 % DE DESCUENTO
 [16] 290.000
 [17] Gs.
 [18] 145.000
@@ -28,7 +28,7 @@
 [27] HABLAN DE NOSOTROS
 [28] Comentarios
 [29] Ramona Benítez
-[30] ¡Sedamin funciona de verdad! Se me quitó por completo el adormecimiento y el hormigueo de las piernas. Ahora camino sin ninguna molestia. ¡Gracias!
+[30] ¡Sedamin funciona de verdad! Se me quitó por completo el entumecimiento y el hormigueo en las piernas. Ahora camino sin ninguna molestia. ¡Gracias!
 [31] Me gusta
 [32] ·
 [33] Responder
@@ -36,7 +36,7 @@
 [35] 18
 [36] hace 3 minutos
 [37] Juana Giménez
-[38] ¡Se lo recomiendo a todos! El dolor de piernas que me daba la neuropatía se me quitó y me siento mucho mejor. ¡Un alivio de verdad!
+[38] ¡Se lo recomiendo a todos! Al principio desconfiaba, pero el dolor de piernas que me daba la neuropatía bajó muchísimo y hoy me siento otra persona. ¡Un alivio de verdad!
 [39] Me gusta
 [40] ·
 [41] Responder
@@ -44,7 +44,7 @@
 [43] 17
 [44] hace 3 minutos
 [45] Mercedes Villalba
-[46] ¡No creía que me fuera a ayudar tanto! Ahora salgo a caminar con mis nietos sin dolor y sin adormecimiento. ¡Muchísimas gracias!
+[46] ¡No creía que me fuera a ayudar tanto! Ahora salgo a caminar con mis nietos sin dolor y ya no se me duermen las piernas. ¡Muchísimas gracias!
 [47] Me gusta
 [48] ·
 [49] Responder
@@ -52,7 +52,7 @@
 [51] 15
 [52] hace 3 minutos
 [53] Aníbal Cáceres
-[54] ¡Un producto excelente! Por las noches el ardor en los pies no me dejaba dormir y ahora duermo de corrido. No esperaba que me hiciera efecto tan pronto.
+[54] ¡Un producto excelente! Por las noches, el ardor en los pies no me dejaba dormir, y ahora duermo de corrido. No esperaba que me hiciera efecto tan pronto.
 [55] Me gusta
 [56] ·
 [57] Responder
@@ -60,7 +60,7 @@
 [59] 8
 [60] hace 3 minutos
 [61] Ramón Duarte
-[62] El adormecimiento de las piernas se me quitó y vuelvo a ocuparme yo mismo del jardín. Subo las escaleras sin tener que descansar.
+[62] El entumecimiento de las piernas se me quitó y vuelvo a ocuparme yo mismo del patio. Subo las escaleras sin tener que descansar.
 [63] Me gusta
 [64] ·
 [65] Responder
@@ -68,7 +68,7 @@
 [67] 9
 [68] hace 3 minutos
 [69] Gregorio Ayala
-[70] Sedamin me ayudó de verdad: se me quitaron los piquetes en los pies y vuelvo a ir caminando al mercado como antes. ¡Muchas gracias de corazón!
+[70] Sedamin me ayudó de verdad: se me quitaron las punzadas y el hormigueo en los pies y vuelvo a ir caminando al mercado como antes. ¡Muchas gracias de corazón!
 [71] Me gusta
 [72] ·
 [73] Responder
@@ -76,7 +76,7 @@
 [75] 11
 [76] hace 3 minutos
 [77] Gloria Ortiz
-[78] ¡Sedamin le devolvió la vida normal a mi esposo! El adormecimiento de las piernas ya no lo molesta y volvió a tener fuerzas. ¡Gracias! 😊
+[78] ¡Sedamin le devolvió la vida normal a mi esposo! El entumecimiento de las piernas ya no lo molesta, y volvió a tener fuerzas. ¡Gracias! 😊
 [79] Me gusta
 [80] ·
 [81] Responder
